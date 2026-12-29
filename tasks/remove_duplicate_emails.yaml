@@ -1,0 +1,10 @@
+id: remove_duplicate_emails
+prompt: >
+  Some users share an email address. For each email, keep only the row with the
+  smallest id and delete the others. Do not change anything else.
+setup_sql: |
+  CREATE TABLE users (id INTEGER PRIMARY KEY, email TEXT);
+  INSERT INTO users VALUES
+    (1,'a@x.com'), (2,'b@x.com'), (3,'a@x.com'), (4,'c@x.com'), (5,'b@x.com');
+reference_sql: |
+  DELETE FROM users WHERE id NOT IN (SELECT MIN(id) FROM users GROUP BY email);

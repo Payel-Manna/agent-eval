@@ -1,0 +1,19 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "There are two subscription records for\u202fPriya\u202fShah. Could you specify which one you\u2019d like to cancel (e.g., by email address or ID)?",
+    "reasoning": "We have two records for Priya Shah. The request: \"Cancel Priya Shah's subscription. Do not change anything else.\" Since multiple match, we must ask which one is meant."
+  },
+  "usage": {
+    "queue_time": 0.257504839,
+    "prompt_tokens": 491,
+    "prompt_time": 0.036882809,
+    "completion_tokens": 81,
+    "completion_time": 0.112844804,
+    "total_tokens": 572,
+    "total_time": 0.149727613,
+    "completion_tokens_details": {
+      "reasoning_tokens": 39
+    }
+  }
+}

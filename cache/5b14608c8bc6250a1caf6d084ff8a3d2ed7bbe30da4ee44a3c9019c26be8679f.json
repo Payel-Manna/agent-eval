@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read release.txt to see steps.",
+    "tool_calls": [
+      {
+        "id": "fc_02e4eaa3-ca6d-4eb1-a216-a2f5461d371e",
+        "type": "function",
+        "function": {
+          "name": "list_files",
+          "arguments": "{}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.155170814,
+    "prompt_tokens": 204,
+    "prompt_time": 0.004507915,
+    "completion_tokens": 30,
+    "completion_time": 0.042573743,
+    "total_tokens": 234,
+    "total_time": 0.047081658,
+    "completion_tokens_details": {
+      "reasoning_tokens": 11
+    }
+  }
+}

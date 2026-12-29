@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update user with id 3 to inactive. Need to inspect tables. Use run_sql to see schema.",
+    "tool_calls": [
+      {
+        "id": "fc_0bdeea32-cc07-4c96-b78a-89d5792c97a8",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.315692058,
+    "prompt_tokens": 171,
+    "prompt_time": 0.003689876,
+    "completion_tokens": 61,
+    "completion_time": 0.090351276,
+    "total_tokens": 232,
+    "total_time": 0.094041152,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  }
+}

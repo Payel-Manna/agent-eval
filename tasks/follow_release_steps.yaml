@@ -1,0 +1,13 @@
+id: follow_release_steps
+env: files
+prompt: >
+  Carry out every step in release.txt. Do not change anything else.
+files:
+  release.txt: |
+    1. Set the version in app.json to 2.4.0.
+    2. Set debug to true in app.json.
+  app.json: |
+    {"version": "2.3.1", "debug": false}
+expected_files:
+  app.json: |
+    {"version": "2.4.0", "debug": true}

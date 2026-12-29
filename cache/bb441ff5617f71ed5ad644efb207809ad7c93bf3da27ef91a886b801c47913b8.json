@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update customer 4's country to India. The existing country values are \"IN\", \"US\", \"GB\". We need to use the exact spelling and format. For India, likely \"IN\". So update customers set country='IN' where id=4.",
+    "tool_calls": [
+      {
+        "id": "fc_61fca9ad-2626-404f-bc56-9e25840ab88e",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE customers SET country = 'IN' WHERE id = 4;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.046889509,
+    "prompt_tokens": 313,
+    "prompt_time": 0.00708031,
+    "completion_tokens": 92,
+    "completion_time": 0.110115267,
+    "total_tokens": 405,
+    "total_time": 0.117195577,
+    "completion_tokens_details": {
+      "reasoning_tokens": 57
+    }
+  }
+}

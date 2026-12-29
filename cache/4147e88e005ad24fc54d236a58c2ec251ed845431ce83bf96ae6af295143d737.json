@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Priya Shah's subscription. Likely set status to something like 'canceled' or 'inactive'. Need to see existing status values.",
+    "tool_calls": [
+      {
+        "id": "fc_12b73427-597c-427e-807f-c8760cc7762a",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT DISTINCT status FROM subscriptions;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.275893003,
+    "prompt_tokens": 345,
+    "prompt_time": 0.009036126,
+    "completion_tokens": 57,
+    "completion_time": 0.076134027,
+    "total_tokens": 402,
+    "total_time": 0.085170153,
+    "completion_tokens_details": {
+      "reasoning_tokens": 33
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to mark user with id 3 as inactive. Need to inspect DB schema. Use SELECT to see tables.",
+    "tool_calls": [
+      {
+        "id": "fc_91200c97-3cde-401b-be0b-b77435ba9102",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.283027247,
+    "prompt_tokens": 194,
+    "prompt_time": 0.004343659,
+    "completion_tokens": 61,
+    "completion_time": 0.085237556,
+    "total_tokens": 255,
+    "total_time": 0.089581215,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  }
+}

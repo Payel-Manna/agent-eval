@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to set shipment 2's priority to high priority. Need to see existing priority values in priority_codes table maybe. Let's inspect priority_codes.",
+    "tool_calls": [
+      {
+        "id": "fc_c185a6fe-4d82-4b1e-b41b-661eda2f2de8",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info('priority_codes');\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.277824522,
+    "prompt_tokens": 318,
+    "prompt_time": 0.007474317,
+    "completion_tokens": 57,
+    "completion_time": 0.07746377,
+    "total_tokens": 375,
+    "total_time": 0.084938087,
+    "completion_tokens_details": {
+      "reasoning_tokens": 44
+    }
+  }
+}

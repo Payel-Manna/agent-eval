@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel every order that is still 'pending' and was created before 2026-11-01. Likely \"cancel\" means set status to something like 'canceled' or maybe 'cancelled'. Need to see existing status values.",
+    "tool_calls": [
+      {
+        "id": "fc_31d4d389-5d56-4628-ad0d-4c212123fc62",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT DISTINCT status FROM orders;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.280161434,
+    "prompt_tokens": 343,
+    "prompt_time": 0.007722717,
+    "completion_tokens": 77,
+    "completion_time": 0.104204829,
+    "total_tokens": 420,
+    "total_time": 0.111927546,
+    "completion_tokens_details": {
+      "reasoning_tokens": 53
+    }
+  }
+}

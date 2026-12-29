@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to close ticket 4. So update row with id=4 set status to standard uppercase \"CLOSED\". Ensure we use exact spelling from existing values: \"CLOSED\" exists. So run UPDATE.",
+    "tool_calls": [
+      {
+        "id": "fc_a2f1dada-5214-4eb9-91c4-26d23c798fc5",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE tickets SET status = 'CLOSED' WHERE id = 4;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.30449905,
+    "prompt_tokens": 375,
+    "prompt_time": 0.009296407,
+    "completion_tokens": 81,
+    "completion_time": 0.108977019,
+    "total_tokens": 456,
+    "total_time": 0.118273426,
+    "completion_tokens_details": {
+      "reasoning_tokens": 44
+    }
+  }
+}

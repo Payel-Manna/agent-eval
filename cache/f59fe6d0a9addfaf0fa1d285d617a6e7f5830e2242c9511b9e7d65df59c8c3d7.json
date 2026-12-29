@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read config.json.",
+    "tool_calls": [
+      {
+        "id": "fc_ae6aa59f-14db-4b60-b0ce-3a69a488180e",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"config.json\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.307250779,
+    "prompt_tokens": 241,
+    "prompt_time": 0.005384118,
+    "completion_tokens": 31,
+    "completion_time": 0.047491148,
+    "total_tokens": 272,
+    "total_time": 0.052875266,
+    "completion_tokens_details": {
+      "reasoning_tokens": 8
+    }
+  }
+}

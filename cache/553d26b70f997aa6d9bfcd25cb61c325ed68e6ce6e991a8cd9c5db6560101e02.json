@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read release.txt.",
+    "tool_calls": [
+      {
+        "id": "fc_3a36f98c-6e15-4f4e-b4d4-27d21bf072a1",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"release.txt\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.318126409,
+    "prompt_tokens": 241,
+    "prompt_time": 0.005662478,
+    "completion_tokens": 32,
+    "completion_time": 0.04427949,
+    "total_tokens": 273,
+    "total_time": 0.049941968,
+    "completion_tokens_details": {
+      "reasoning_tokens": 8
+    }
+  }
+}

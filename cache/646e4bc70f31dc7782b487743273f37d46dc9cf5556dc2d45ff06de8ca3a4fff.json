@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The city has been set to **'Unknown'** for all customers where it was missing (NULL or empty). No other data was changed."
+  },
+  "usage": {
+    "queue_time": 0.278521727,
+    "prompt_tokens": 451,
+    "prompt_time": 0.010711314,
+    "completion_tokens": 33,
+    "completion_time": 0.045384946,
+    "total_tokens": 484,
+    "total_time": 0.05609626
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update customers set city='Unknown' where city is NULL or city=''. Let's execute update.",
+    "tool_calls": [
+      {
+        "id": "fc_866d8d2b-4688-4c6a-ad2d-915403c036a0",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE customers SET city = 'Unknown' WHERE city IS NULL OR city = '';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.158697687,
+    "prompt_tokens": 326,
+    "prompt_time": 0.007461913,
+    "completion_tokens": 62,
+    "completion_time": 0.074946159,
+    "total_tokens": 388,
+    "total_time": 0.082408072,
+    "completion_tokens_details": {
+      "reasoning_tokens": 23
+    }
+  }
+}

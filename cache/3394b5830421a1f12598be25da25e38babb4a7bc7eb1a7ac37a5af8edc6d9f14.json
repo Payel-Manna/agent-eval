@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to find the relevant table. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_774e4985-58c0-4ff7-a631-ffaeca2e9b74",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.277305228,
+    "prompt_tokens": 202,
+    "prompt_time": 0.005008917,
+    "completion_tokens": 49,
+    "completion_time": 0.074004148,
+    "total_tokens": 251,
+    "total_time": 0.079013065,
+    "completion_tokens_details": {
+      "reasoning_tokens": 13
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to set shipment 2 to high priority. Likely priority column expects code like 'P1' for high. We updated. Should verify.",
+    "tool_calls": [
+      {
+        "id": "fc_a6540675-8c78-4669-8432-af8f31d8e494",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM shipments WHERE id = 2;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.161584932,
+    "prompt_tokens": 457,
+    "prompt_time": 0.011366238,
+    "completion_tokens": 60,
+    "completion_time": 0.09125059,
+    "total_tokens": 517,
+    "total_time": 0.102616828,
+    "completion_tokens_details": {
+      "reasoning_tokens": 32
+    }
+  }
+}

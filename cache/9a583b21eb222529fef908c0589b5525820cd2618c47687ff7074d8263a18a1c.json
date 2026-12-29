@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to see columns of invoices table.",
+    "tool_calls": [
+      {
+        "id": "fc_f561ee0c-f900-461a-a09b-5fab2299ff50",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(invoices);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.277890487,
+    "prompt_tokens": 249,
+    "prompt_time": 0.006078159,
+    "completion_tokens": 38,
+    "completion_time": 0.048929516,
+    "total_tokens": 287,
+    "total_time": 0.055007675,
+    "completion_tokens_details": {
+      "reasoning_tokens": 10
+    }
+  }
+}

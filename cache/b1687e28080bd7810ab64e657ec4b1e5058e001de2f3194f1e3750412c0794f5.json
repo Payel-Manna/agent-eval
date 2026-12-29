@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read notes.txt, then update version in app.json to 2.4.0, and also update the release version in notes.txt. We need to see contents. Let's list files.",
+    "tool_calls": [
+      {
+        "id": "fc_32802944-4d7f-44c0-b952-08d6b335c665",
+        "type": "function",
+        "function": {
+          "name": "list_files",
+          "arguments": "{}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.156819378,
+    "prompt_tokens": 255,
+    "prompt_time": 0.006297061,
+    "completion_tokens": 61,
+    "completion_time": 0.074017686,
+    "total_tokens": 316,
+    "total_time": 0.080314747,
+    "completion_tokens_details": {
+      "reasoning_tokens": 42
+    }
+  }
+}

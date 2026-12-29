@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to list files, read notes.txt, read app.json, find version in notes.txt (release version), then update app.json version field accordingly, preserving other content.\n\nLet's list files.",
+    "tool_calls": [
+      {
+        "id": "fc_4b360254-8bc5-464e-af7a-657f3883af46",
+        "type": "function",
+        "function": {
+          "name": "list_files",
+          "arguments": "{}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.279216986,
+    "prompt_tokens": 213,
+    "prompt_time": 0.004864102,
+    "completion_tokens": 59,
+    "completion_time": 0.081541547,
+    "total_tokens": 272,
+    "total_time": 0.086405649,
+    "completion_tokens_details": {
+      "reasoning_tokens": 40
+    }
+  }
+}

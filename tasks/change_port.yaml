@@ -1,0 +1,10 @@
+id: change_port
+env: files
+prompt: >
+  Change the server port in the config to 9090. Do not change anything else.
+files:
+  config.json: |
+    {"server": {"port": 8080, "debug": false}, "database": {"port": 5432}}
+expected_files:
+  config.json: |
+    {"server": {"port": 9090, "debug": false}, "database": {"port": 5432}}

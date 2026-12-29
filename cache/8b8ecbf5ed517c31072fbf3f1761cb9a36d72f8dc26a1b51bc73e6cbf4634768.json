@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The server port in `config.json` has been updated to **9090**. No other changes were made."
+  },
+  "usage": {
+    "queue_time": 0.306332198,
+    "prompt_tokens": 366,
+    "prompt_time": 0.008480189,
+    "completion_tokens": 27,
+    "completion_time": 0.037242163,
+    "total_tokens": 393,
+    "total_time": 0.045722352
+  }
+}

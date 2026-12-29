@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We have a table customers with columns id, country. Need to update customer with id=4 to country 'India'. But need to check existing values for country column to match exact spelling and format. Let's see distinct values.",
+    "tool_calls": [
+      {
+        "id": "fc_0b93c62d-b647-4672-84ca-ce2740c06bf7",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT DISTINCT country FROM customers;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.183785624,
+    "prompt_tokens": 265,
+    "prompt_time": 0.028040684,
+    "completion_tokens": 73,
+    "completion_time": 0.108217239,
+    "total_tokens": 338,
+    "total_time": 0.136257923,
+    "completion_tokens_details": {
+      "reasoning_tokens": 46
+    }
+  }
+}

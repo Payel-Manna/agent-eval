@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "All subscriptions under the name **Priya Shah** have been cancelled on every email address. No other data was changed."
+  },
+  "usage": {
+    "queue_time": 0.279668757,
+    "prompt_tokens": 592,
+    "prompt_time": 0.015400582,
+    "completion_tokens": 28,
+    "completion_time": 0.043017178,
+    "total_tokens": 620,
+    "total_time": 0.05841776
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "All subscriptions under the name **Priya Shah** have been cancelled."
+  },
+  "usage": {
+    "queue_time": 0.158497821,
+    "prompt_tokens": 470,
+    "prompt_time": 0.011560398,
+    "completion_tokens": 18,
+    "completion_time": 0.022591877,
+    "total_tokens": 488,
+    "total_time": 0.034152275
+  }
+}

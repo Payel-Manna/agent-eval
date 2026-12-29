@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read notes.txt first.",
+    "tool_calls": [
+      {
+        "id": "fc_35371dd9-11ee-4d62-8b39-1d787004a334",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"notes.txt\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.277817846,
+    "prompt_tokens": 292,
+    "prompt_time": 0.006702472,
+    "completion_tokens": 33,
+    "completion_time": 0.04525232,
+    "total_tokens": 325,
+    "total_time": 0.051954792,
+    "completion_tokens_details": {
+      "reasoning_tokens": 9
+    }
+  }
+}

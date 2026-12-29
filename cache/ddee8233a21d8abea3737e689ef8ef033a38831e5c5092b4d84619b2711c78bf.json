@@ -1,0 +1,31 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update customers table, set city='Unknown' where city is NULL or empty string. But need to check column name. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_b6ace608-1bdd-49f2-9175-45ae0ee1242a",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(customers);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.278778352,
+    "prompt_tokens": 513,
+    "prompt_time": 0.000145077,
+    "completion_tokens": 60,
+    "completion_time": 0.113571856,
+    "total_tokens": 573,
+    "total_time": 0.113716933,
+    "prompt_tokens_details": {
+      "cached_tokens": 255
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 32
+    }
+  }
+}

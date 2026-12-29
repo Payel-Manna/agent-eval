@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The customer's country has been updated to India (IN) for customer ID\u202f4."
+  },
+  "usage": {
+    "queue_time": 0.280263038,
+    "prompt_tokens": 361,
+    "prompt_time": 0.01167975,
+    "completion_tokens": 21,
+    "completion_time": 0.038325034,
+    "total_tokens": 382,
+    "total_time": 0.050004784
+  }
+}

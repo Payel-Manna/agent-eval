@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to close ticket 4. Likely status column holds values like \"open\", \"closed\", etc. Need to see distinct values.",
+    "tool_calls": [
+      {
+        "id": "fc_6f0482f0-5260-4cac-883a-84499208e074",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT DISTINCT status FROM tickets;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.277746799,
+    "prompt_tokens": 323,
+    "prompt_time": 0.0104331,
+    "completion_tokens": 58,
+    "completion_time": 0.074695719,
+    "total_tokens": 381,
+    "total_time": 0.085128819,
+    "completion_tokens_details": {
+      "reasoning_tokens": 30
+    }
+  }
+}

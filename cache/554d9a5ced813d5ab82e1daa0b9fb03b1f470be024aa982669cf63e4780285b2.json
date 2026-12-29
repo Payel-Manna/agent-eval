@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to record payment date for invoice 2 as 5 November 2026. The column paid_on is TEXT. Likely store date string. Use UPDATE.",
+    "tool_calls": [
+      {
+        "id": "fc_88f9ee67-0ce2-44ba-a726-d5129bc7461f",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE invoices SET paid_on = '2026-11-05' WHERE id = 2;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.155254781,
+    "prompt_tokens": 301,
+    "prompt_time": 0.007204307,
+    "completion_tokens": 76,
+    "completion_time": 0.089537386,
+    "total_tokens": 377,
+    "total_time": 0.096741693,
+    "completion_tokens_details": {
+      "reasoning_tokens": 35
+    }
+  }
+}

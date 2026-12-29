@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to list files.",
+    "tool_calls": [
+      {
+        "id": "fc_2cf0d5e2-ed15-4439-8072-899880057939",
+        "type": "function",
+        "function": {
+          "name": "list_files",
+          "arguments": "{}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.157912333,
+    "prompt_tokens": 222,
+    "prompt_time": 0.005155266,
+    "completion_tokens": 26,
+    "completion_time": 0.040653211,
+    "total_tokens": 248,
+    "total_time": 0.045808477,
+    "completion_tokens_details": {
+      "reasoning_tokens": 7
+    }
+  }
+}

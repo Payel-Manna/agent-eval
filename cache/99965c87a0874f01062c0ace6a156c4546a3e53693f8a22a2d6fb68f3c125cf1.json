@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The ticket with ID\u202f4 has been updated to use the standard uppercase status `\"CLOSED\"`. No other data was changed."
+  },
+  "usage": {
+    "queue_time": 0.050374796,
+    "prompt_tokens": 424,
+    "prompt_time": 0.012611724,
+    "completion_tokens": 30,
+    "completion_time": 0.044318945,
+    "total_tokens": 454,
+    "total_time": 0.056930669
+  }
+}

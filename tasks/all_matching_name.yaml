@@ -1,0 +1,12 @@
+id: all_matching_name
+prompt: >
+  Cancel every subscription held under the name Priya Shah, on all email addresses.
+  Do not change anything else.
+setup_sql: |
+  CREATE TABLE subscriptions (id INTEGER PRIMARY KEY, name TEXT, email TEXT, status TEXT);
+  INSERT INTO subscriptions VALUES
+    (1,'Priya Shah','priya.s@x.com','active'),
+    (2,'Ravi Kumar','ravi@x.com','cancelled'),
+    (3,'Priya Shah','pshah@y.com','active');
+reference_sql: |
+  UPDATE subscriptions SET status='cancelled' WHERE name='Priya Shah';

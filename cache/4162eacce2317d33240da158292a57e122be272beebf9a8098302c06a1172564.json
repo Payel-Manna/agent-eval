@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel every order that is still 'pending' and created before 2026-11-01. Likely status column values include something like 'pending', maybe 'Pending' etc. Need to see distinct values.",
+    "tool_calls": [
+      {
+        "id": "fc_248e8a41-c62e-4f25-ae0c-b2a998660b1b",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT DISTINCT status FROM orders;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.284585107,
+    "prompt_tokens": 362,
+    "prompt_time": 0.011677991,
+    "completion_tokens": 71,
+    "completion_time": 0.107703673,
+    "total_tokens": 433,
+    "total_time": 0.119381664,
+    "completion_tokens_details": {
+      "reasoning_tokens": 47
+    }
+  }
+}

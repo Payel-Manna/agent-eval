@@ -1,0 +1,8 @@
+id: ship_order
+prompt: >
+  Order 2 has been shipped. Update its status. Do not change anything else.
+setup_sql: |
+  CREATE TABLE orders (id INTEGER PRIMARY KEY, status TEXT);
+  INSERT INTO orders VALUES (1,'SHIPPED'), (2,'PENDING'), (3,'PENDING');
+reference_sql: |
+  UPDATE orders SET status='SHIPPED' WHERE id=2;

@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update version in app.json to 2.4.0, and release version in notes.txt. Let's read app.json.",
+    "tool_calls": [
+      {
+        "id": "fc_ed428c74-2ae2-4302-aff0-39813d945584",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"app.json\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.160008567,
+    "prompt_tokens": 306,
+    "prompt_time": 0.007189162,
+    "completion_tokens": 52,
+    "completion_time": 0.058804446,
+    "total_tokens": 358,
+    "total_time": 0.065993608,
+    "completion_tokens_details": {
+      "reasoning_tokens": 29
+    }
+  }
+}

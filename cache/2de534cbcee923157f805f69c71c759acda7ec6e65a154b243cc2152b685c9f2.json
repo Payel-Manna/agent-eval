@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update customer 4's country to India. Let's inspect current data.",
+    "tool_calls": [
+      {
+        "id": "fc_e3658570-bcc5-44b3-8618-ce197160575b",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM customers WHERE id = 4;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.277753226,
+    "prompt_tokens": 219,
+    "prompt_time": 0.005389732,
+    "completion_tokens": 50,
+    "completion_time": 0.064400179,
+    "total_tokens": 269,
+    "total_time": 0.069789911,
+    "completion_tokens_details": {
+      "reasoning_tokens": 18
+    }
+  }
+}

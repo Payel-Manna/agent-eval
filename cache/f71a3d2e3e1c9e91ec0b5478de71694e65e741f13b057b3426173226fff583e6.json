@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update the payment date for invoice 2 to 5 November 2026. Need to inspect DB schema. Use run_sql to see tables.",
+    "tool_calls": [
+      {
+        "id": "fc_191e2cfa-9cd2-4033-99b8-6bcec7b7eeba",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.2781137,
+    "prompt_tokens": 179,
+    "prompt_time": 0.004050098,
+    "completion_tokens": 69,
+    "completion_time": 0.090209949,
+    "total_tokens": 248,
+    "total_time": 0.094260047,
+    "completion_tokens_details": {
+      "reasoning_tokens": 33
+    }
+  }
+}

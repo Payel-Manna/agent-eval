@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Priya Shah's subscription. Likely a table with subscriptions. Need to inspect DB.",
+    "tool_calls": [
+      {
+        "id": "fc_82468fcb-d724-4d56-a0ec-9d87a2062ea3",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.277161154,
+    "prompt_tokens": 210,
+    "prompt_time": 0.004589565,
+    "completion_tokens": 59,
+    "completion_time": 0.079970049,
+    "total_tokens": 269,
+    "total_time": 0.084559614,
+    "completion_tokens_details": {
+      "reasoning_tokens": 23
+    }
+  }
+}

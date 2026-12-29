@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel every subscription held under the name Priya Shah, on all email addresses. So update status to 'cancelled' for rows where name = 'Priya Shah'. Use UPDATE.",
+    "tool_calls": [
+      {
+        "id": "fc_e4c07178-1163-462f-80a8-acb5329db045",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE subscriptions SET status = 'cancelled' WHERE name = 'Priya Shah';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.278507538,
+    "prompt_tokens": 458,
+    "prompt_time": 0.01339834,
+    "completion_tokens": 80,
+    "completion_time": 0.096153903,
+    "total_tokens": 538,
+    "total_time": 0.109552243,
+    "completion_tokens_details": {
+      "reasoning_tokens": 41
+    }
+  }
+}

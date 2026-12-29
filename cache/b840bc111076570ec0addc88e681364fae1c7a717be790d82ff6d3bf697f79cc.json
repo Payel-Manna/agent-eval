@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update customer 4's country to India. Table customers has columns id, country? The row shows [4, \"US\"]; so columns likely id, country. Need to run UPDATE.",
+    "tool_calls": [
+      {
+        "id": "fc_257f26d3-eb2b-4647-9263-5b60691b6a2c",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE customers SET country = 'India' WHERE id = 4;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.306613327,
+    "prompt_tokens": 268,
+    "prompt_time": 0.006677221,
+    "completion_tokens": 78,
+    "completion_time": 0.106547938,
+    "total_tokens": 346,
+    "total_time": 0.113225159,
+    "completion_tokens_details": {
+      "reasoning_tokens": 42
+    }
+  }
+}

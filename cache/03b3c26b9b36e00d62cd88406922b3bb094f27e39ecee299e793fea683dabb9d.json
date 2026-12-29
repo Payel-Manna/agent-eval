@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The subscription status for all entries belonging to Priya Shah has been updated to \u201ccancelled.\u201d No other data was changed."
+  },
+  "usage": {
+    "queue_time": 0.051981468,
+    "prompt_tokens": 583,
+    "prompt_time": 0.040803331,
+    "completion_tokens": 29,
+    "completion_time": 0.042524414,
+    "total_tokens": 612,
+    "total_time": 0.083327745
+  }
+}

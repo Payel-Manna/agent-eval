@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to set shipment 2 to high priority. Likely priority column stores code like \"P1\"? Let's inspect shipments.",
+    "tool_calls": [
+      {
+        "id": "fc_7e64d078-4f7f-40e6-95b8-c1aa4f27f7d8",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM shipments;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.278346101,
+    "prompt_tokens": 355,
+    "prompt_time": 0.008560898,
+    "completion_tokens": 50,
+    "completion_time": 0.066726913,
+    "total_tokens": 405,
+    "total_time": 0.075287811,
+    "completion_tokens_details": {
+      "reasoning_tokens": 27
+    }
+  }
+}

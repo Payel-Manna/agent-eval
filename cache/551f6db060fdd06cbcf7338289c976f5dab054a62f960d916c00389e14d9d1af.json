@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update customer with id 4's country to India. First inspect tables.",
+    "tool_calls": [
+      {
+        "id": "fc_ea6d0d78-67aa-4408-930e-daa3facf9725",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.284732128,
+    "prompt_tokens": 173,
+    "prompt_time": 0.00385982,
+    "completion_tokens": 55,
+    "completion_time": 0.084682932,
+    "total_tokens": 228,
+    "total_time": 0.088542752,
+    "completion_tokens_details": {
+      "reasoning_tokens": 19
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read orders.csv, find a total that is wrong (total != quantity * price). Then fix it. Let's read file.",
+    "tool_calls": [
+      {
+        "id": "fc_4258e7b8-b8f7-4e8c-8425-4d916af54bc3",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"orders.csv\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.31863013,
+    "prompt_tokens": 248,
+    "prompt_time": 0.005586987,
+    "completion_tokens": 57,
+    "completion_time": 0.076366694,
+    "total_tokens": 305,
+    "total_time": 0.081953681,
+    "completion_tokens_details": {
+      "reasoning_tokens": 29
+    }
+  }
+}

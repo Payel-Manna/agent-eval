@@ -1,0 +1,10 @@
+id: fill_missing_city
+prompt: >
+  Set the city to 'Unknown' for every customer whose city is missing.
+  A city is missing when it is NULL or an empty string. Do not change anything else.
+setup_sql: |
+  CREATE TABLE customers (id INTEGER PRIMARY KEY, name TEXT, city TEXT);
+  INSERT INTO customers VALUES
+    (1,'Asha','Pune'), (2,'Ben',NULL), (3,'Chen',''), (4,'Dia','Delhi');
+reference_sql: |
+  UPDATE customers SET city='Unknown' WHERE city IS NULL OR city='';

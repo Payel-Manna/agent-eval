@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to list files, read release.txt, then follow its steps. Let's list files.",
+    "tool_calls": [
+      {
+        "id": "fc_0a3c3c08-4f83-423e-b5ef-f0c2b3889b72",
+        "type": "function",
+        "function": {
+          "name": "list_files",
+          "arguments": "{}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.273149084,
+    "prompt_tokens": 237,
+    "prompt_time": 0.005666123,
+    "completion_tokens": 39,
+    "completion_time": 0.063798101,
+    "total_tokens": 276,
+    "total_time": 0.069464224,
+    "completion_tokens_details": {
+      "reasoning_tokens": 20
+    }
+  }
+}

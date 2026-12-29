@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Priya Shah's subscription. Likely set status to \"cancelled\". There are two rows for Priya Shah. Update both. Use exact spelling \"cancelled\".",
+    "tool_calls": [
+      {
+        "id": "fc_95466a14-2514-4119-94ca-abc2dc8f3464",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE subscriptions SET status = 'cancelled' WHERE name = 'Priya Shah';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.279925671,
+    "prompt_tokens": 472,
+    "prompt_time": 0.013477738,
+    "completion_tokens": 74,
+    "completion_time": 0.101135928,
+    "total_tokens": 546,
+    "total_time": 0.114613666,
+    "completion_tokens_details": {
+      "reasoning_tokens": 39
+    }
+  }
+}

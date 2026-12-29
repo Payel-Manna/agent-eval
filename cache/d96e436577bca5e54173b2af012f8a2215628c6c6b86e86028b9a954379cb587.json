@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The status of order\u202f2 has been updated to \u201cshipped.\u201d No other data was changed."
+  },
+  "usage": {
+    "queue_time": 0.279591027,
+    "prompt_tokens": 341,
+    "prompt_time": 0.008396011,
+    "completion_tokens": 24,
+    "completion_time": 0.034193956,
+    "total_tokens": 365,
+    "total_time": 0.042589967
+  }
+}

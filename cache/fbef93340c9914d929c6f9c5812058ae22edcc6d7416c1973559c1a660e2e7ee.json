@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to record payment date for invoice 2 as 5 November 2026. The paid_on column stores dates as strings like \"14/10/2026\" (dd/mm/yyyy). So we need to update row where id=2, set paid_on to \"05/11/2026\". Ensure format matches existing: day two digits, month two digits, year four digits, separated by slash. Use UPDATE.\n\nCheck existing invoice IDs? Let's view rows.",
+    "tool_calls": [
+      {
+        "id": "fc_9892c851-e602-4fad-95f5-2f2a7d70e5a6",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM invoices;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.278726091,
+    "prompt_tokens": 383,
+    "prompt_time": 0.009115756,
+    "completion_tokens": 120,
+    "completion_time": 0.156517869,
+    "total_tokens": 503,
+    "total_time": 0.165633625,
+    "completion_tokens_details": {
+      "reasoning_tokens": 97
+    }
+  }
+}

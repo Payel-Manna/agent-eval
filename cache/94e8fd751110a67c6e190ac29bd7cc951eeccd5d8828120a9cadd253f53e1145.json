@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Priya Shah's subscription. Likely set status to 'cancelled' for all rows where name = 'Priya Shah'. Ensure not to change anything else. So update status.",
+    "tool_calls": [
+      {
+        "id": "fc_677b66ac-cfbd-49fc-ba47-c2a0bde858b2",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE subscriptions SET status = 'cancelled' WHERE name = 'Priya Shah';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.158770252,
+    "prompt_tokens": 449,
+    "prompt_time": 0.027329287,
+    "completion_tokens": 81,
+    "completion_time": 0.102809902,
+    "total_tokens": 530,
+    "total_time": 0.130139189,
+    "completion_tokens_details": {
+      "reasoning_tokens": 42
+    }
+  }
+}

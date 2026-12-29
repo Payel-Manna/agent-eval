@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update order 2 status to shipped. Let's inspect columns.",
+    "tool_calls": [
+      {
+        "id": "fc_7456a391-f4e9-4568-89ae-612a4661346e",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info('orders');\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.275029613,
+    "prompt_tokens": 241,
+    "prompt_time": 0.005966505,
+    "completion_tokens": 44,
+    "completion_time": 0.072574381,
+    "total_tokens": 285,
+    "total_time": 0.078540886,
+    "completion_tokens_details": {
+      "reasoning_tokens": 16
+    }
+  }
+}

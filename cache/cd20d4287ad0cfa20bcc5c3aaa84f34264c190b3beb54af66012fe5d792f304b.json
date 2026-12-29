@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update order status for order 2. Need to inspect DB schema. Use run_sql to list tables.",
+    "tool_calls": [
+      {
+        "id": "fc_bcb3e4e2-1e79-4494-8c72-3b942e731372",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.157929751,
+    "prompt_tokens": 195,
+    "prompt_time": 0.004193287,
+    "completion_tokens": 61,
+    "completion_time": 0.086253747,
+    "total_tokens": 256,
+    "total_time": 0.090447034,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  }
+}

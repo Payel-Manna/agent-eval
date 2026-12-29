@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to set shipment 2 priority to high. Need to inspect DB schema. Use run_sql to list tables.",
+    "tool_calls": [
+      {
+        "id": "fc_75e60352-c0ec-4c36-ac7f-b6132ece8082",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.155025288,
+    "prompt_tokens": 192,
+    "prompt_time": 0.004348886,
+    "completion_tokens": 61,
+    "completion_time": 0.084860815,
+    "total_tokens": 253,
+    "total_time": 0.089209701,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  }
+}

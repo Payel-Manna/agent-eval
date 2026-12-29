@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update customers table. Need to inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_62c91397-6dde-4810-90d8-6a78b4d36f29",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.284343709,
+    "prompt_tokens": 189,
+    "prompt_time": 0.00450164,
+    "completion_tokens": 49,
+    "completion_time": 0.076360656,
+    "total_tokens": 238,
+    "total_time": 0.080862296,
+    "completion_tokens_details": {
+      "reasoning_tokens": 13
+    }
+  }
+}

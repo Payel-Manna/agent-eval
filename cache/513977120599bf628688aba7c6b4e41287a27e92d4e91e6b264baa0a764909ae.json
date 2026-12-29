@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to set shipment 2 to high priority. Need to see schema.",
+    "tool_calls": [
+      {
+        "id": "fc_cbf3b404-5488-4778-945a-2d619529a586",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info('shipments');\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.279289524,
+    "prompt_tokens": 220,
+    "prompt_time": 0.005287301,
+    "completion_tokens": 46,
+    "completion_time": 0.05845411,
+    "total_tokens": 266,
+    "total_time": 0.063741411,
+    "completion_tokens_details": {
+      "reasoning_tokens": 17
+    }
+  }
+}

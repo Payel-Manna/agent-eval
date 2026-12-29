@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read notes.txt to find release version. Then read app.json, update version field to that version, write back. Let's read notes.txt.",
+    "tool_calls": [
+      {
+        "id": "fc_772494fc-7c12-4b83-bba1-d202eacc4a03",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"notes.txt\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.319165433,
+    "prompt_tokens": 283,
+    "prompt_time": 0.007668109,
+    "completion_tokens": 60,
+    "completion_time": 0.083567799,
+    "total_tokens": 343,
+    "total_time": 0.091235908,
+    "completion_tokens_details": {
+      "reasoning_tokens": 32
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to carry out every step in release.txt. Steps: modify app.json: set version to 2.4.0, set debug to true. Let's read app.json.",
+    "tool_calls": [
+      {
+        "id": "fc_ab7abb65-8647-473e-b81e-3c11af3df401",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"app.json\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.158204499,
+    "prompt_tokens": 338,
+    "prompt_time": 0.00792868,
+    "completion_tokens": 61,
+    "completion_time": 0.071415648,
+    "total_tokens": 399,
+    "total_time": 0.079344328,
+    "completion_tokens_details": {
+      "reasoning_tokens": 38
+    }
+  }
+}

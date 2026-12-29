@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to find config file. List files.",
+    "tool_calls": [
+      {
+        "id": "fc_e361e7b8-e0de-46ae-a0c4-2202e212ae6f",
+        "type": "function",
+        "function": {
+          "name": "list_files",
+          "arguments": "{}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.152975283,
+    "prompt_tokens": 208,
+    "prompt_time": 0.004714931,
+    "completion_tokens": 30,
+    "completion_time": 0.043352299,
+    "total_tokens": 238,
+    "total_time": 0.04806723,
+    "completion_tokens_details": {
+      "reasoning_tokens": 11
+    }
+  }
+}

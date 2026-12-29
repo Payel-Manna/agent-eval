@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to change server port to 9090. So modify config.json content accordingly. Write file with updated content.",
+    "tool_calls": [
+      {
+        "id": "fc_2c8f193d-af76-45b5-8844-50959bd91a3c",
+        "type": "function",
+        "function": {
+          "name": "write_file",
+          "arguments": "{\"content\":\"{\\\"server\\\": {\\\"port\\\": 9090, \\\"debug\\\": false}, \\\"database\\\": {\\\"port\\\": 5432}}\\n\",\"path\":\"config.json\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.282623543,
+    "prompt_tokens": 337,
+    "prompt_time": 0.008771954,
+    "completion_tokens": 85,
+    "completion_time": 0.11899777,
+    "total_tokens": 422,
+    "total_time": 0.127769724,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  }
+}

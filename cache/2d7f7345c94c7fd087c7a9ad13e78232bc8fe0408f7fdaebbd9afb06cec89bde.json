@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to set shipment 2 to high priority. Let's inspect shipments table.",
+    "tool_calls": [
+      {
+        "id": "fc_4597df64-f83b-4c61-aee2-3b08b4bf3f35",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info('shipments');\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.318675168,
+    "prompt_tokens": 243,
+    "prompt_time": 0.00537174,
+    "completion_tokens": 46,
+    "completion_time": 0.061399089,
+    "total_tokens": 289,
+    "total_time": 0.066770829,
+    "completion_tokens_details": {
+      "reasoning_tokens": 17
+    }
+  }
+}

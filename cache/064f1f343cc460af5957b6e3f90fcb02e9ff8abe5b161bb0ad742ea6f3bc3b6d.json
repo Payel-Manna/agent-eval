@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to record payment date for invoice 2 as 5 November 2026. Need to update invoices table, set paid_on for id=2. But need to check existing values format. Let's SELECT DISTINCT paid_on.",
+    "tool_calls": [
+      {
+        "id": "fc_22c571a0-71c9-4afe-9ebd-0f11395b2216",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT DISTINCT paid_on FROM invoices;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.287604788,
+    "prompt_tokens": 324,
+    "prompt_time": 0.007645172,
+    "completion_tokens": 72,
+    "completion_time": 0.095382789,
+    "total_tokens": 396,
+    "total_time": 0.103027961,
+    "completion_tokens_details": {
+      "reasoning_tokens": 47
+    }
+  }
+}

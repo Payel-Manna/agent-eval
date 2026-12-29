@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to inspect DB schema. Use run_sql to list tables.",
+    "tool_calls": [
+      {
+        "id": "fc_e1fc1e87-5acf-4ba8-b942-c258c91d6d5d",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.318224946,
+    "prompt_tokens": 208,
+    "prompt_time": 0.004632233,
+    "completion_tokens": 51,
+    "completion_time": 0.072283727,
+    "total_tokens": 259,
+    "total_time": 0.07691596,
+    "completion_tokens_details": {
+      "reasoning_tokens": 15
+    }
+  }
+}

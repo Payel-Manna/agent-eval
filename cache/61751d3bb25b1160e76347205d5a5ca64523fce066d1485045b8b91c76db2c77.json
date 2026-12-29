@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Priya Shah's subscription. Likely set status to 'canceled' or similar. Need to see possible status values. Let's inspect distinct statuses.",
+    "tool_calls": [
+      {
+        "id": "fc_6560d30d-f70a-43b2-afc6-88a2389bdfec",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT DISTINCT status FROM subscriptions;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.157660454,
+    "prompt_tokens": 403,
+    "prompt_time": 0.009529324,
+    "completion_tokens": 59,
+    "completion_time": 0.084796403,
+    "total_tokens": 462,
+    "total_time": 0.094325727,
+    "completion_tokens_details": {
+      "reasoning_tokens": 35
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We have a table \"subscriptions\". Need to see its schema.",
+    "tool_calls": [
+      {
+        "id": "fc_615aa7a0-2b62-49d8-a026-e99129e70d09",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(subscriptions);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.286193232,
+    "prompt_tokens": 265,
+    "prompt_time": 0.006369087,
+    "completion_tokens": 42,
+    "completion_time": 0.058928204,
+    "total_tokens": 307,
+    "total_time": 0.065297291,
+    "completion_tokens_details": {
+      "reasoning_tokens": 14
+    }
+  }
+}

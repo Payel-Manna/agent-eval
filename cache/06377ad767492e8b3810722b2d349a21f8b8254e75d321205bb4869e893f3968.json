@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel every subscription held under the name Priya Shah, on all email addresses. Likely there is a table 'subscriptions' with columns maybe name, email, status, etc. Need to inspect columns.",
+    "tool_calls": [
+      {
+        "id": "fc_6c6e6747-ef2e-49d3-8bc4-654e64780f7c",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(subscriptions);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.319373701,
+    "prompt_tokens": 246,
+    "prompt_time": 0.07666079,
+    "completion_tokens": 73,
+    "completion_time": 0.103598687,
+    "total_tokens": 319,
+    "total_time": 0.180259477,
+    "completion_tokens_details": {
+      "reasoning_tokens": 45
+    }
+  }
+}

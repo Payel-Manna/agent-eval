@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The duplicate email rows have been removed, keeping only the row with the smallest `id` for each email."
+  },
+  "usage": {
+    "queue_time": 0.316045555,
+    "prompt_tokens": 357,
+    "prompt_time": 0.009392974,
+    "completion_tokens": 26,
+    "completion_time": 0.034929179,
+    "total_tokens": 383,
+    "total_time": 0.044322153
+  }
+}

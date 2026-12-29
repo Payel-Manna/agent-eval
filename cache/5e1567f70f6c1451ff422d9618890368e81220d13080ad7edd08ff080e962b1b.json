@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel every subscription held under the name Priya Shah, on all email addresses. Likely set status to something like 'canceled' or similar. Need to see existing status values.",
+    "tool_calls": [
+      {
+        "id": "fc_952660a6-55ac-4a8d-b289-8792c72f368c",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT DISTINCT status FROM subscriptions;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.156193904,
+    "prompt_tokens": 373,
+    "prompt_time": 0.008804393,
+    "completion_tokens": 65,
+    "completion_time": 0.084998413,
+    "total_tokens": 438,
+    "total_time": 0.093802806,
+    "completion_tokens_details": {
+      "reasoning_tokens": 41
+    }
+  }
+}

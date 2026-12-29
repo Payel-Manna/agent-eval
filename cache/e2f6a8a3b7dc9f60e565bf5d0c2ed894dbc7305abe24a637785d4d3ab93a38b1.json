@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel every order that is still 'pending' and created before 2026-11-01. So update orders set status = 'cancelled' where status='pending' and created_at < '2026-11-01'. Need to ensure date format matches stored format; likely ISO string. Use UPDATE.",
+    "tool_calls": [
+      {
+        "id": "fc_80362f32-2ccb-4a6b-87fa-b774377527e1",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE orders SET status = 'cancelled' WHERE status = 'pending' AND created_at \\u003c '2026-11-01';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.15662069,
+    "prompt_tokens": 393,
+    "prompt_time": 0.009395379,
+    "completion_tokens": 115,
+    "completion_time": 0.141583155,
+    "total_tokens": 508,
+    "total_time": 0.150978534,
+    "completion_tokens_details": {
+      "reasoning_tokens": 67
+    }
+  }
+}

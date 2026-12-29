@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel every order that is still 'pending' and created before 2026-11-01. Likely there is an orders table with status column and created_at. Need to update status to 'canceled' where status='pending' and created_at < '2026-11-01'. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_0c0513c2-6aad-4dff-be40-e2efe53477c6",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.155758893,
+    "prompt_tokens": 182,
+    "prompt_time": 0.003895056,
+    "completion_tokens": 104,
+    "completion_time": 0.141236788,
+    "total_tokens": 286,
+    "total_time": 0.145131844,
+    "completion_tokens_details": {
+      "reasoning_tokens": 68
+    }
+  }
+}

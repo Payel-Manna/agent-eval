@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read orders.csv, find the row where total != quantity * price, fix total. Let's read file.",
+    "tool_calls": [
+      {
+        "id": "fc_5e2b216b-c6f2-477b-85c0-80d1958f1a21",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"orders.csv\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.316691439,
+    "prompt_tokens": 281,
+    "prompt_time": 0.009847658,
+    "completion_tokens": 49,
+    "completion_time": 0.070870117,
+    "total_tokens": 330,
+    "total_time": 0.080717775,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  }
+}

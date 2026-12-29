@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel subscriptions for name Priya Shah across all email addresses. Need to inspect DB schema. Use run_sql to list tables.",
+    "tool_calls": [
+      {
+        "id": "fc_9869755a-6526-4913-a82c-73d686ed38e7",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.158060146,
+    "prompt_tokens": 177,
+    "prompt_time": 0.003840823,
+    "completion_tokens": 65,
+    "completion_time": 0.092795954,
+    "total_tokens": 242,
+    "total_time": 0.096636777,
+    "completion_tokens_details": {
+      "reasoning_tokens": 29
+    }
+  }
+}

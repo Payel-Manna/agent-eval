@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to set shipment 2 to high priority. Need to see priority_codes table maybe mapping.",
+    "tool_calls": [
+      {
+        "id": "fc_673a4b4c-075f-4ef4-a55f-5f00271c1385",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM priority_codes;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.279673476,
+    "prompt_tokens": 295,
+    "prompt_time": 0.022150587,
+    "completion_tokens": 45,
+    "completion_time": 0.066436771,
+    "total_tokens": 340,
+    "total_time": 0.088587358,
+    "completion_tokens_details": {
+      "reasoning_tokens": 21
+    }
+  }
+}

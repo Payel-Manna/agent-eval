@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update customer 4's country to India. Need to inspect tables. Use SELECT to see customers table.",
+    "tool_calls": [
+      {
+        "id": "fc_9480de1e-914b-4740-8b29-975aa508deb1",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.153205752,
+    "prompt_tokens": 196,
+    "prompt_time": 0.004365887,
+    "completion_tokens": 61,
+    "completion_time": 0.084046078,
+    "total_tokens": 257,
+    "total_time": 0.088411965,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  }
+}

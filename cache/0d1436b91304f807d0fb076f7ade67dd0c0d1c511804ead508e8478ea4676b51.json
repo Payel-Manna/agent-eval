@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The country for customer 4 has been successfully updated to India."
+  },
+  "usage": {
+    "queue_time": 0.284730298,
+    "prompt_tokens": 316,
+    "prompt_time": 0.00774098,
+    "completion_tokens": 17,
+    "completion_time": 0.02531842,
+    "total_tokens": 333,
+    "total_time": 0.0330594
+  }
+}

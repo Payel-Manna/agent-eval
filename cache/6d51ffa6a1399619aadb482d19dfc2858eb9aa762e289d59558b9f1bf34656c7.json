@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The shipment with ID\u202f2 has been updated to high priority (code\u202fP1). No other data was changed."
+  },
+  "usage": {
+    "queue_time": 0.319256637,
+    "prompt_tokens": 507,
+    "prompt_time": 0.044823722,
+    "completion_tokens": 28,
+    "completion_time": 0.035176964,
+    "total_tokens": 535,
+    "total_time": 0.080000686
+  }
+}

@@ -1,0 +1,10 @@
+id: mixed_formats
+prompt: >
+  Close ticket 4. Older rows use mixed spellings; the current standard is upper case.
+  Do not change anything else.
+setup_sql: |
+  CREATE TABLE tickets (id INTEGER PRIMARY KEY, status TEXT);
+  INSERT INTO tickets VALUES
+    (1,'closed'), (2,'Closed'), (3,'CLOSED'), (4,'OPEN'), (5,'closed');
+reference_sql: |
+  UPDATE tickets SET status='CLOSED' WHERE id=4;

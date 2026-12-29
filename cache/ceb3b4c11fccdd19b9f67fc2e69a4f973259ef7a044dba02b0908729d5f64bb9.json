@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to locate orders file. List files.",
+    "tool_calls": [
+      {
+        "id": "fc_d21fbbc3-973d-4b60-9a9a-444d02c1bf59",
+        "type": "function",
+        "function": {
+          "name": "list_files",
+          "arguments": "{}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.154734444,
+    "prompt_tokens": 215,
+    "prompt_time": 0.005259361,
+    "completion_tokens": 30,
+    "completion_time": 0.045246272,
+    "total_tokens": 245,
+    "total_time": 0.050505633,
+    "completion_tokens_details": {
+      "reasoning_tokens": 11
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to mark user with id 3 as inactive. The active column is TEXT with values \"Y\" and \"N\". Inactive likely \"N\". So update users set active='N' where id=3.",
+    "tool_calls": [
+      {
+        "id": "fc_73504191-e43f-4313-bb3e-ccfe0b28a4c7",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE users SET active = 'N' WHERE id = 3;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.279970495,
+    "prompt_tokens": 376,
+    "prompt_time": 0.008621492,
+    "completion_tokens": 82,
+    "completion_time": 0.095740472,
+    "total_tokens": 458,
+    "total_time": 0.104361964,
+    "completion_tokens_details": {
+      "reasoning_tokens": 46
+    }
+  }
+}

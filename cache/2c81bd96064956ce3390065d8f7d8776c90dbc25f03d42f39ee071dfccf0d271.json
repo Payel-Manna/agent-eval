@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to set shipment 2 to high priority. The priority column likely stores a code like \"P1\" for high. The priority_codes table maps code to description. So we need to update shipments set priority='P1' where id=2. Ensure not to change anything else. Let's run update.",
+    "tool_calls": [
+      {
+        "id": "fc_c5507299-39c9-4acc-85f6-b3908c8e9e7e",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE shipments SET priority = 'P1' WHERE id = 2;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.318241643,
+    "prompt_tokens": 408,
+    "prompt_time": 0.009794395,
+    "completion_tokens": 97,
+    "completion_time": 0.120843432,
+    "total_tokens": 505,
+    "total_time": 0.130637827,
+    "completion_tokens_details": {
+      "reasoning_tokens": 64
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update order 2 status to \"shipped\". Need to inspect tables. Let's query.",
+    "tool_calls": [
+      {
+        "id": "fc_22bebaae-08b9-4e7b-be18-785ef137dedd",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.15760424,
+    "prompt_tokens": 172,
+    "prompt_time": 0.003820189,
+    "completion_tokens": 58,
+    "completion_time": 0.086642324,
+    "total_tokens": 230,
+    "total_time": 0.090462513,
+    "completion_tokens_details": {
+      "reasoning_tokens": 22
+    }
+  }
+}

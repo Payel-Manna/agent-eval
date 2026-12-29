@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel every order that is still 'pending' and was created before 2026-11-01. Likely there is a column status and created_at. Need to see schema.",
+    "tool_calls": [
+      {
+        "id": "fc_cabb4cd7-73da-4f19-a786-834e255e98d1",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info('orders');\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.315876458,
+    "prompt_tokens": 251,
+    "prompt_time": 0.005628566,
+    "completion_tokens": 69,
+    "completion_time": 0.097085345,
+    "total_tokens": 320,
+    "total_time": 0.102713911,
+    "completion_tokens_details": {
+      "reasoning_tokens": 41
+    }
+  }
+}

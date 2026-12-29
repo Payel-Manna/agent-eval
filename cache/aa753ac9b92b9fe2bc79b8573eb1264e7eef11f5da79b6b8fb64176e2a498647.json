@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to close ticket 4. Likely there is a tickets table with status column. Need to see schema. Use run_sql to inspect tables.",
+    "tool_calls": [
+      {
+        "id": "fc_98fd8af2-f3ac-4487-b478-04568e77fb46",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.258407094,
+    "prompt_tokens": 203,
+    "prompt_time": 0.011270525,
+    "completion_tokens": 68,
+    "completion_time": 0.101108678,
+    "total_tokens": 271,
+    "total_time": 0.112379203,
+    "completion_tokens_details": {
+      "reasoning_tokens": 32
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel every subscription held under the name Priya Shah, on all email addresses. So update status to \"cancelled\" where name = 'Priya Shah'. Ensure we use exact spelling of status values: \"cancelled\". So run UPDATE.",
+    "tool_calls": [
+      {
+        "id": "fc_61d6888e-f2b7-4b17-9c40-ddc60cb30184",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE subscriptions SET status = 'cancelled' WHERE name = 'Priya Shah';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.282783034,
+    "prompt_tokens": 400,
+    "prompt_time": 0.009977015,
+    "completion_tokens": 88,
+    "completion_time": 0.105418345,
+    "total_tokens": 488,
+    "total_time": 0.11539536,
+    "completion_tokens_details": {
+      "reasoning_tokens": 53
+    }
+  }
+}

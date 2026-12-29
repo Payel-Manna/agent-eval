@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update payment date for invoice 2. Let's inspect table schema.",
+    "tool_calls": [
+      {
+        "id": "fc_872e018b-d12a-4177-bf02-d96a9d8668de",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(invoices);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.156407697,
+    "prompt_tokens": 226,
+    "prompt_time": 0.005799641,
+    "completion_tokens": 46,
+    "completion_time": 0.059044769,
+    "total_tokens": 272,
+    "total_time": 0.06484441,
+    "completion_tokens_details": {
+      "reasoning_tokens": 17
+    }
+  }
+}

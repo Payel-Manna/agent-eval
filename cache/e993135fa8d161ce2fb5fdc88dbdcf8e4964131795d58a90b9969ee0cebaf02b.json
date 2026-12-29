@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to close ticket 4. Likely a tickets table with columns like id, status, maybe closed flag. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_06e949ba-2860-49ad-9252-cf1d40f4a8a0",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(tickets);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.048412575,
+    "prompt_tokens": 249,
+    "prompt_time": 0.005390967,
+    "completion_tokens": 58,
+    "completion_time": 0.08050725,
+    "total_tokens": 307,
+    "total_time": 0.085898217,
+    "completion_tokens_details": {
+      "reasoning_tokens": 29
+    }
+  }
+}

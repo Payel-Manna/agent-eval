@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to mark user with id 3 as inactive. Let's inspect table schema.",
+    "tool_calls": [
+      {
+        "id": "fc_9a66c859-6f89-48ab-809a-f1d9a58b6098",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(users);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.153449574,
+    "prompt_tokens": 217,
+    "prompt_time": 0.015534167,
+    "completion_tokens": 45,
+    "completion_time": 0.062728169,
+    "total_tokens": 262,
+    "total_time": 0.078262336,
+    "completion_tokens_details": {
+      "reasoning_tokens": 18
+    }
+  }
+}

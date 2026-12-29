@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The payment date for invoice\u202f2 has been recorded as\u202f5\u202fNovember\u202f2026."
+  },
+  "usage": {
+    "queue_time": 0.155076389,
+    "prompt_tokens": 355,
+    "prompt_time": 0.008133149,
+    "completion_tokens": 23,
+    "completion_time": 0.030901619,
+    "total_tokens": 378,
+    "total_time": 0.039034768
+  }
+}

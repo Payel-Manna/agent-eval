@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to set shipment 2 to high priority. The shipments table has id and priority (TEXT). We need to set priority to the exact spelling/format used in priority_codes for high priority. The priority_codes table shows code \"P1\" label \"high\". So likely priority column stores code like \"P1\". We need to check existing values maybe null currently. So we should update shipments set priority='P1' where id=2. Ensure we use exact string 'P1'. Let's do update.",
+    "tool_calls": [
+      {
+        "id": "fc_595dadf0-fce8-4a65-8dfa-717d39c37ea0",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE shipments SET priority = 'P1' WHERE id = 2;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.158678853,
+    "prompt_tokens": 495,
+    "prompt_time": 0.015289216,
+    "completion_tokens": 142,
+    "completion_time": 0.217856081,
+    "total_tokens": 637,
+    "total_time": 0.233145297,
+    "completion_tokens_details": {
+      "reasoning_tokens": 105
+    }
+  }
+}

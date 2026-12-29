@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The pending orders created before 2026-11-01 have been cancelled. No other data was changed."
+  },
+  "usage": {
+    "queue_time": 0.290148029,
+    "prompt_tokens": 457,
+    "prompt_time": 0.01353778,
+    "completion_tokens": 26,
+    "completion_time": 0.033484713,
+    "total_tokens": 483,
+    "total_time": 0.047022493
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update order 2 status to \"shipped\". Let's run update.",
+    "tool_calls": [
+      {
+        "id": "fc_5493d7ef-78fb-4ce2-b4df-e429286057e7",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE orders SET status = 'shipped' WHERE id = 2;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.158291463,
+    "prompt_tokens": 292,
+    "prompt_time": 0.010047415,
+    "completion_tokens": 54,
+    "completion_time": 0.061369906,
+    "total_tokens": 346,
+    "total_time": 0.071417321,
+    "completion_tokens_details": {
+      "reasoning_tokens": 18
+    }
+  }
+}

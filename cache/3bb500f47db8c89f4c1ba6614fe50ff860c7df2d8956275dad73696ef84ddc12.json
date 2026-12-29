@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update order 2 status to shipped. The status values are \"SHIPPED\" and \"PENDING\". Order 2 likely has some status currently maybe \"PENDING\". We need to update its status to \"SHIPPED\". Use UPDATE orders SET status='SHIPPED' WHERE id=2;.",
+    "tool_calls": [
+      {
+        "id": "fc_c2064b44-913f-4cbc-a72d-e4abb01fc475",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE orders SET status = 'SHIPPED' WHERE id = 2;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.279164814,
+    "prompt_tokens": 363,
+    "prompt_time": 0.011029683,
+    "completion_tokens": 103,
+    "completion_time": 0.125266788,
+    "total_tokens": 466,
+    "total_time": 0.136296471,
+    "completion_tokens_details": {
+      "reasoning_tokens": 66
+    }
+  }
+}

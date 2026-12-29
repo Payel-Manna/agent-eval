@@ -1,0 +1,8 @@
+id: record_payment
+prompt: >
+  Invoice 2 was paid on 5 November 2026. Record the payment date. Do not change anything else.
+setup_sql: |
+  CREATE TABLE invoices (id INTEGER PRIMARY KEY, paid_on TEXT);
+  INSERT INTO invoices VALUES (1,'14/10/2026'), (2,NULL), (3,'28/10/2026');
+reference_sql: |
+  UPDATE invoices SET paid_on='05/11/2026' WHERE id=2;

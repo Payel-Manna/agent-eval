@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to inspect the users table schema.",
+    "tool_calls": [
+      {
+        "id": "fc_c651fdd0-465e-43ab-b789-d4fd5d9995f5",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info('users');\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.15555563,
+    "prompt_tokens": 231,
+    "prompt_time": 0.005370899,
+    "completion_tokens": 39,
+    "completion_time": 0.05041081,
+    "total_tokens": 270,
+    "total_time": 0.055781709,
+    "completion_tokens_details": {
+      "reasoning_tokens": 10
+    }
+  }
+}

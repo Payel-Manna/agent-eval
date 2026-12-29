@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update customers table, set city='Unknown' where city is NULL or city=''. Let's inspect columns.",
+    "tool_calls": [
+      {
+        "id": "fc_d6bb059e-0194-4131-a488-21adc19fa34d",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(customers);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.155161995,
+    "prompt_tokens": 235,
+    "prompt_time": 0.010048405,
+    "completion_tokens": 54,
+    "completion_time": 0.070624901,
+    "total_tokens": 289,
+    "total_time": 0.080673306,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Priya Shah's subscription. Likely a column indicating active status. Let's inspect table schema.",
+    "tool_calls": [
+      {
+        "id": "fc_90c54c3e-680e-4ec9-b28c-18b0940540ff",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(subscriptions);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.276504343,
+    "prompt_tokens": 256,
+    "prompt_time": 0.005624622,
+    "completion_tokens": 52,
+    "completion_time": 0.068130732,
+    "total_tokens": 308,
+    "total_time": 0.073755354,
+    "completion_tokens_details": {
+      "reasoning_tokens": 24
+    }
+  }
+}

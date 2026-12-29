@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to set shipment 2's priority to high priority. Need to see existing priority values to match exact spelling/format. Let's query distinct priorities.",
+    "tool_calls": [
+      {
+        "id": "fc_657e86af-3bed-4631-be2b-7023d0dace76",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT DISTINCT priority FROM shipments;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.279652371,
+    "prompt_tokens": 393,
+    "prompt_time": 0.008999477,
+    "completion_tokens": 56,
+    "completion_time": 0.071300945,
+    "total_tokens": 449,
+    "total_time": 0.080300422,
+    "completion_tokens_details": {
+      "reasoning_tokens": 32
+    }
+  }
+}

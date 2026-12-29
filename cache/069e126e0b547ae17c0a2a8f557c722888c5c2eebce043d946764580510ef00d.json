@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to record payment date for invoice 2 as 5 November 2026. Need to update paid_on column for id=2. Must use same format as existing values: they are \"dd/mm/yyyy\". So \"05/11/2026\". Use UPDATE.",
+    "tool_calls": [
+      {
+        "id": "fc_1408c969-c709-4013-9f48-6d44a286ee6f",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE invoices SET paid_on = '05/11/2026' WHERE id = 2;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.051188554,
+    "prompt_tokens": 448,
+    "prompt_time": 0.039989965,
+    "completion_tokens": 99,
+    "completion_time": 0.134362111,
+    "total_tokens": 547,
+    "total_time": 0.174352076,
+    "completion_tokens_details": {
+      "reasoning_tokens": 57
+    }
+  }
+}

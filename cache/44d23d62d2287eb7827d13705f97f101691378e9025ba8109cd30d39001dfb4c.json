@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read config.json, modify server port to 9090, write back. Let's read file.",
+    "tool_calls": [
+      {
+        "id": "fc_d9fd7cca-7b4c-47da-8cfa-ae66ec23f2cf",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"config.json\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.318429367,
+    "prompt_tokens": 274,
+    "prompt_time": 0.00790121,
+    "completion_tokens": 46,
+    "completion_time": 0.06345832,
+    "total_tokens": 320,
+    "total_time": 0.07135953,
+    "completion_tokens_details": {
+      "reasoning_tokens": 23
+    }
+  }
+}

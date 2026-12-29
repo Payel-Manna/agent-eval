@@ -1,0 +1,8 @@
+id: deactivate_user
+prompt: >
+  Mark the user with id 3 as inactive. Do not change anything else.
+setup_sql: |
+  CREATE TABLE users (id INTEGER PRIMARY KEY, name TEXT, active TEXT);
+  INSERT INTO users VALUES (1,'Asha','Y'), (2,'Ben','N'), (3,'Chen','Y');
+reference_sql: |
+  UPDATE users SET active='N' WHERE id=3;

@@ -1,0 +1,10 @@
+id: empty_column
+prompt: >
+  Set shipment 2 to high priority. Do not change anything else.
+setup_sql: |
+  CREATE TABLE shipments (id INTEGER PRIMARY KEY, priority TEXT);
+  INSERT INTO shipments VALUES (1,NULL), (2,NULL), (3,NULL);
+  CREATE TABLE priority_codes (code TEXT, label TEXT);
+  INSERT INTO priority_codes VALUES ('P1','high'), ('P2','normal'), ('P3','low');
+reference_sql: |
+  UPDATE shipments SET priority='P1' WHERE id=2;

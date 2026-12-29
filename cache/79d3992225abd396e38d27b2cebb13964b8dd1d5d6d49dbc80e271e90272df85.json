@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The order with ID\u202f2 now has its status updated to **SHIPPED**. No other data was changed."
+  },
+  "usage": {
+    "queue_time": 0.155825248,
+    "prompt_tokens": 413,
+    "prompt_time": 0.009413241,
+    "completion_tokens": 28,
+    "completion_time": 0.043789988,
+    "total_tokens": 441,
+    "total_time": 0.053203229
+  }
+}

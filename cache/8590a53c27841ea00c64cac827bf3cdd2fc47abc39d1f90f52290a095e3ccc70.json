@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The user with id\u202f3 has been marked as inactive. No other changes were made."
+  },
+  "usage": {
+    "queue_time": 0.277759373,
+    "prompt_tokens": 424,
+    "prompt_time": 0.010351394,
+    "completion_tokens": 22,
+    "completion_time": 0.031219698,
+    "total_tokens": 446,
+    "total_time": 0.041571092
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "All tickets have been updated to use the standard uppercase spelling \u201cCLOSED,\u201d and ticket\u202f4 is now closed. No other data was changed."
+  },
+  "usage": {
+    "queue_time": 0.281450753,
+    "prompt_tokens": 544,
+    "prompt_time": 0.015238866,
+    "completion_tokens": 33,
+    "completion_time": 0.046041191,
+    "total_tokens": 577,
+    "total_time": 0.061280057
+  }
+}

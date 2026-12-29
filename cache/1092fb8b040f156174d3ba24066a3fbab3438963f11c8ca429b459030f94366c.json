@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Priya Shah's subscription. Likely a table with subscription info. Let's inspect columns.",
+    "tool_calls": [
+      {
+        "id": "fc_7d06a25f-e522-41d8-aad3-f2862390fc1c",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(subscriptions);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.2773403,
+    "prompt_tokens": 237,
+    "prompt_time": 0.005474979,
+    "completion_tokens": 51,
+    "completion_time": 0.064816544,
+    "total_tokens": 288,
+    "total_time": 0.070291523,
+    "completion_tokens_details": {
+      "reasoning_tokens": 23
+    }
+  }
+}

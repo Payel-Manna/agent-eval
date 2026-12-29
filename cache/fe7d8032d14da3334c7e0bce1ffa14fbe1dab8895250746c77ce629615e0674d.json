@@ -1,0 +1,28 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Priya Shah's subscription. Likely there is a subscriptions table. Need to inspect DB schema. Use run_sql to list tables.",
+    "tool_calls": [
+      {
+        "id": "fc_667218ef-baac-4912-8943-111a1b836780",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.157649456,
+    "prompt_tokens": 168,
+    "prompt_time": 0.003695313,
+    "completion_tokens": 68,
+    "completion_time": 0.098798465,
+    "total_tokens": 236,
+    "total_time": 0.102493778,
+    "completion_tokens_details": {
+      "reasoning_tokens": 32
+    }
+  }
+}
