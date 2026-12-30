@@ -4,8 +4,9 @@ import time
 from .envs import environment_for
 
 
-def run_task(task, model, max_steps=8, system=None):
+def run_task(task, model, max_steps=8, system=None, guard=False):
     env = environment_for(task)(task)
+    env.guard = guard  # only file environments act on this
     messages = [{"role": "system", "content": system or env.system},
                 {"role": "user", "content": task["prompt"]}]
     trace, finished = [], False

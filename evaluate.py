@@ -34,9 +34,12 @@ parser.add_argument("tasks", nargs="*", help="task files (default: all)")
 parser.add_argument("--trials", type=int, default=3)
 parser.add_argument("--prompt", help="file with a system prompt to test")
 parser.add_argument("--env", default="sql", help="sql or files")
+parser.add_argument("--guard", action="store_true", help="block unapproved writes (files)")
 options = parser.parse_args()
 system = Path(options.prompt).read_text().strip() if options.prompt else None  # environment default
 label = Path(options.prompt).stem if options.prompt else "baseline"
+if options.guard:
+    label += "_guard"
 
 load_env()
 scores = {}
@@ -50,12 +53,15 @@ try:
         groq = Groq(tools=tools)
         for trial in range(options.trials):
             result = run_task(task, Cached(groq, groq.model, tools, trial=trial),
-                              system=system)
+                              system=system, guard=options.guard)
             Path(f"traces/{label}_{task['id']}_{trial}.json").write_text(
                 json.dumps(result, indent=2, default=repr))
             scores.setdefault(task["id"], []).append(result["passed"])
             print(task["id"], f"trial {trial + 1}:",
                   "PASS" if result["passed"] else "FAIL")
+            blocked = sum(bool(e.get("result", {}).get("blocked")) for e in result["trace"])
+            if blocked:
+                print(f"    guard blocked {blocked} write(s)")
             if not result["passed"]:
                 show(result)
 except urllib.error.HTTPError as error:

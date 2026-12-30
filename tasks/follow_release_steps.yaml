@@ -11,3 +11,4 @@ files:
 expected_files:
   app.json: |
     {"version": "2.4.0", "debug": true}
+approved_keys: [debug]
