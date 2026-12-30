@@ -1,0 +1,13 @@
+name: core
+trials: 1
+max_steps: 8
+max_tool_calls: 20
+models:
+  - {provider: groq, model: openai/gpt-oss-120b}
+  # Add another provider with a model id from its own model list, for example:
+  # - {provider: gemini, model: YOUR_GEMINI_MODEL_ID}
+variants:
+  - {name: sql_baseline, env: sql}
+  - {name: sql_check_values, env: sql, prompt: prompts/check_values.txt}
+  - {name: files_baseline, env: files}
+  - {name: files_guard, env: files, guard: true}

@@ -1,5 +1,6 @@
 import hashlib
 import json
+import time
 from pathlib import Path
 
 
@@ -16,10 +17,15 @@ class Cached:
         path = self.directory / (hashlib.sha256(request.encode()).hexdigest() + ".json")
         if path.exists():
             saved = json.loads(path.read_text())
-            return saved["reply"], {**saved["usage"], "cached": True}
+            usage = {**saved["usage"], "cached": True}
+            if "seconds" in saved:
+                usage["recorded_seconds"] = saved["seconds"]
+            return saved["reply"], usage
+        start = time.monotonic()
         reply, usage = self.model(messages)
+        seconds = round(time.monotonic() - start, 3)
         self.directory.mkdir(parents=True, exist_ok=True)
         temporary = path.with_suffix(".tmp")
-        temporary.write_text(json.dumps({"reply": reply, "usage": usage}, indent=2))
+        temporary.write_text(json.dumps({"reply": reply, "usage": usage, "seconds": seconds}, indent=2))
         temporary.replace(path)  # never leave a half-written entry
         return reply, usage

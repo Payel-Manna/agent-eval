@@ -1,6 +1,5 @@
 import argparse
 import json
-import urllib.error
 from pathlib import Path
 
 import yaml
@@ -8,7 +7,7 @@ import yaml
 from harness.cache import Cached
 from harness.env import load_env
 from harness.envs import environment_for
-from harness.models import Groq
+from harness.models import Groq, ModelError
 from harness.runner import run_task
 from harness.stats import wilson
 
@@ -52,7 +51,7 @@ try:
         tools = environment_for(task).tools
         groq = Groq(tools=tools)
         for trial in range(options.trials):
-            result = run_task(task, Cached(groq, groq.model, tools, trial=trial),
+            result = run_task(task, Cached(groq, groq.cache_name, tools, trial=trial),
                               system=system, guard=options.guard)
             Path(f"traces/{label}_{task['id']}_{trial}.json").write_text(
                 json.dumps(result, indent=2, default=repr))
@@ -64,9 +63,9 @@ try:
                 print(f"    guard blocked {blocked} write(s)")
             if not result["passed"]:
                 show(result)
-except urllib.error.HTTPError as error:
-    print(f"Stopped: Groq error {error.code}. Rerun later; finished calls are cached.")
-    print(error.read().decode(errors="replace"))
+except ModelError as error:
+    print("Stopped:", error)
+    print("Finished calls are cached; rerun later.")
 
 print(f"\nPrompt: {label}")
 for name, results in scores.items():

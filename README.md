@@ -75,6 +75,12 @@ python evaluate.py --env files --trials 1 --guard
 
 For new model calls, put `GROQ_API_KEY=...` in `.env`.
 
+To run every prompt and guard variant and save the configuration with the results:
+
+```bash
+python -m harness.experiment experiments/core.yaml
+```
+
 ## Limitations
 
 - Few, small, hand-written tasks, and one model.

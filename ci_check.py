@@ -25,10 +25,11 @@ def offline(messages):
 
 def replay(task, prompt, trial, model, directory="cache"):
     """True or False for a fully cached run, None if any reply is missing."""
+    prompt, _, guard = prompt.partition("+")  # "baseline+guard" replays with the guard on
     system = None if prompt == "baseline" else Path(f"prompts/{prompt}.txt").read_text().strip()
     cached = Cached(offline, model, environment_for(task).tools, directory, trial)
     try:
-        return run_task(task, cached, system=system)["passed"]
+        return run_task(task, cached, system=system, guard=bool(guard))["passed"]
     except CacheMiss:
         return None
 
@@ -37,7 +38,8 @@ def collect(tasks, model, directory="cache"):
     prompts = ["baseline"] + sorted(p.stem for p in Path("prompts").glob("*.txt"))
     results = {}
     for name, task in tasks.items():
-        for prompt in prompts:
+        guarded = [p + "+guard" for p in prompts] if task.get("env") == "files" else []
+        for prompt in prompts + guarded:
             for trial in range(5):
                 passed = replay(task, prompt, trial, model, directory)
                 if passed is not None:

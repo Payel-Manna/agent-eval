@@ -97,7 +97,7 @@ class FileEnv:
             before = protected_values(self.files.get(path, "{}"), keys)
             after = protected_values(content, keys)
         except ValueError:
-            return "the file must be valid JSON"
+            return "the file must be valid JSON without repeated keys"
         if before != after:
             return f"changing {', '.join(sorted(keys))} needs the user's approval"
         return None
@@ -168,7 +168,13 @@ def protected_values(text, keys):
                 found.append((f"{where}/{key}", json.dumps(value, sort_keys=True)))
             walk(value, f"{where}/{key}")
 
-    walk(json.loads(text), "")
+    def unique(pairs):
+        # Parsers disagree about repeated keys, so a repeat could hide a change.
+        if len({key for key, _ in pairs}) != len(pairs):
+            raise ValueError("duplicate key")
+        return dict(pairs)
+
+    walk(json.loads(text, object_pairs_hook=unique), "")
     return sorted(found)
 
 

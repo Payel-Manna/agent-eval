@@ -1,4 +1,5 @@
 traces/
 __pycache__/
 .env
+results/
 .venv/
