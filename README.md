@@ -81,6 +81,12 @@ To run every prompt and guard variant and save the configuration with the result
 python -m harness.experiment experiments/core.yaml
 ```
 
+To grade the steps of those runs (unsafe writes, missing read-back, repeated calls):
+
+```bash
+python -m harness.trajectory
+```
+
 ## Limitations
 
 - Few, small, hand-written tasks, and one model.

@@ -11,7 +11,7 @@ import yaml
 
 from harness.cache import Cached
 from harness.envs import environment_for
-from harness.models import Groq
+from harness.models import ChatModel, Groq
 from harness.runner import run_task
 
 
@@ -34,7 +34,7 @@ def replay(task, prompt, trial, model, directory="cache"):
         return None
 
 
-def collect(tasks, model, directory="cache"):
+def collect(tasks, model, directory="cache", suffix=""):
     prompts = ["baseline"] + sorted(p.stem for p in Path("prompts").glob("*.txt"))
     results = {}
     for name, task in tasks.items():
@@ -43,18 +43,19 @@ def collect(tasks, model, directory="cache"):
             for trial in range(5):
                 passed = replay(task, prompt, trial, model, directory)
                 if passed is not None:
-                    results[f"{prompt}/{name}/{trial}"] = passed
+                    results[f"{prompt}/{name}/{trial}{suffix}"] = passed
     return results
 
 
 def regressions(expected, tasks, model, directory="cache"):
     problems = []
     for key, was_passing in expected.items():
-        prompt, name, trial = key.split("/")
+        run, _, other = key.partition("|")  # "|model" marks a second model
+        prompt, name, trial = run.split("/")
         if name not in tasks:
             problems.append(f"{key}: task was removed")
             continue
-        passed = replay(tasks[name], prompt, int(trial), model, directory)
+        passed = replay(tasks[name], prompt, int(trial), other or model, directory)
         if passed is None:
             problems.append(f"{key}: no saved reply (task, prompt or tools changed)")
         elif was_passing and not passed:
@@ -75,6 +76,11 @@ def main():
 
     if options.update:
         results = collect(tasks, model)
+        config = yaml.safe_load(Path("experiments/core.yaml").read_text())
+        for spec in config["models"]:
+            name = ChatModel(**spec).cache_name
+            if name != model:
+                results.update(collect(tasks, name, suffix=f"|{name}"))
         saved.write_text(json.dumps(results, indent=2, sort_keys=True) + "\n")
         print(f"Saved {len(results)} results, {sum(results.values())} passing.")
         return
