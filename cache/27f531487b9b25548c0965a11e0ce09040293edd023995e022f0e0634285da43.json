@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have successfully carried out every step outlined in `release.txt` without changing anything else.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqMBCqABAVjVB3ut2Sxb+8M5KxJKhh7efCsQMrIPDaML2zspIyKnV2rqLvDp0u+PIsg7AyQtDWJaamJczatGJL2BDoUM6wIh3pnavhUwc8WoDkHjxq4fFmRZit2GxD/QwD0ZAL+ba6QkWCAy2mLtgFrZaKSM/1aqTW4onEc1IusFYtzcn40YPopqydkOOTjfW7+OBb3yBJrI5h2ugGuuLsr8DpC9zQ=="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 453,
+    "total_tokens": 472
+  },
+  "seconds": 13.032
+}

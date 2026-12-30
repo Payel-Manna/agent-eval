@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqMBCqABAVjVB3uIj54BSnEbRj2HFXUfX4JIy+xhENMUc7s8F2l+iP9ZRO+yweDy/BQsbnAagJKrNPW567dkPAW1AiM+3LVhGgZQqwpwMiTB2gVB/8n9jcvGNx8QGTIqOrUoOQ7lEL0qmMaWGbuIzIquzFmCqo8wWfLyL5w5NzEWMvmRodJu+IPuc5/pWa6hXbXSMxiN6a6IX7st3vXh+P+MRbD/tA=="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"SELECT * FROM subscriptions WHERE name = 'Priya Shah'\"}",
+          "name": "run_sql"
+        },
+        "id": "call_2831354120142768304",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 395,
+    "total_tokens": 422
+  },
+  "seconds": 0.812
+}

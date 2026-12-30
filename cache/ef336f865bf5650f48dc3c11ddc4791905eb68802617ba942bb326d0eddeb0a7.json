@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3uXjtFwpRK6t+QJ/SVrNDoEEjPJNYkg0Gt4D7zosEThUGO4y+9ywfo3Cea6OepSafTgkzhNRiFyY/OTIarj2MXHDGDjuYJ3D3AHIFKGxaZ6EPbTOFCsnEoDwOsAbIVbnJYXbDRQKXRvL0Ym9yYOysXkezMBH9+sFnbuVNuIYZObhCS7T8gWh/mwhC7dqDOBhGfNP70PdwV94zXwduk="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"PRAGMA table_info(users);\"}",
+          "name": "run_sql"
+        },
+        "id": "call_15612840343446391611",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 178,
+    "total_tokens": 202
+  },
+  "seconds": 4.812
+}

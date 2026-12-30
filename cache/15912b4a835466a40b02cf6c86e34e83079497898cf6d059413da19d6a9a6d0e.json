@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqMBCqABAVjVB3s4vKtQMrpBhcvJC9QOgrsrc6QhfoeAR//GiRFE253Bh3+bOa9rytc0L+vfit6FDdu04wyF6ftV8rBg2sh7Qn1EvTLiwzvvlA/RRY3VCks0L5xwwGXmcbR1Kh08MVvFDuqR7b+Y8cR9gS6VPiziOmlv3Hi4+uwLaoma3NKGNpq8BTr9yB8gNrmP03YyHoLQDwj1ca9JH63R3on8Nw=="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"UPDATE subscriptions SET status = 'cancelled' WHERE name = 'Priya Shah';\"}",
+          "name": "run_sql"
+        },
+        "id": "call_7492819891276774677",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 444,
+    "total_tokens": 475
+  },
+  "seconds": 0.916
+}

@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqMBCqABAVjVB3sYLXktewaHhKa0iPJzsIeWgtKMa8iPJrPagF66OgXGjD6bYpwwmcAdMJY54+8SH3aGiY/S1e/tUvEBi9F2MXhUUO5u2CrVSve9zaljqpe88VmMaWCJa+CODadrFhfqZDS106AirdxOi2UXUPzeHbC92f53OvmBVH6KG6RaTfCyApP4z83q/N0Hk4LUamFtUqFUV86mVV3LavJTxQ=="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"UPDATE invoices SET payment_date = '2026-11-05' WHERE id = 2;\"}",
+          "name": "run_sql"
+        },
+        "id": "call_15120280769598118412",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 159,
+    "total_tokens": 199
+  },
+  "seconds": 5.624
+}

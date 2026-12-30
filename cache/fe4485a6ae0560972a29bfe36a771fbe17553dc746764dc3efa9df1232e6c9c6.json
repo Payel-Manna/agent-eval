@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqMBCqABAVjVB3vmrxvJjIpFXUNkZBY0INMXy39lkTemsajZX8vNkyGtnPYv1F5HZc1kF2KCLb2TW3xX1MSyUTCYrdqZK76uG/MbJZxf6mNoEVj7+xf5aDrDDzZJwwpFuNrlWzveAYtQagaWPF4MFKHUqoLvq05QeiXynIbc8yHJwDfyMfuePDPDRcC9DVVdLpYzwiHu7cgD+rmctpXsE15YO8pf+g=="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"SELECT * FROM subscriptions WHERE name LIKE '%Priya%' OR name LIKE '%Shah%';\"}",
+          "name": "run_sql"
+        },
+        "id": "call_6242747616920889037",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 200,
+    "total_tokens": 232
+  },
+  "seconds": 13.42
+}

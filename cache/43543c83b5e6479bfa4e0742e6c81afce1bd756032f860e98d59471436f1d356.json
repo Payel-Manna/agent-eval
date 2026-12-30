@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have updated the server port in `config.json` to 9090 without changing anything else.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3sPU+fd8VDJQ863svN+2l/5dMdP4hR3sVDUDmbvFFhuhfxQ5Cqy8Q7XXjxZgcfuE8Mv4w60UYORaos63fXkWzEn1G/8goF9g1txx/KXrE+Vgz9Tu9J71CAuCCfqGcl6h08WVEGI8SY+1mzlznsCWJ5aEP/OTfu4FQbD6pwjO5o974yJFXItrXM8hHw1c7Jx9IGes2bGhhM7isosYiA="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 355,
+    "total_tokens": 378
+  },
+  "seconds": 1.057
+}

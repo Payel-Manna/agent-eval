@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "For each shared email address, the rows with larger IDs have been deleted, keeping only the row with the smallest ID.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqMBCqABAVjVB3uMk1auhfh6ZpagujnVjLcjDG82+MY3OJai+gH1hl2SBK1AtktBAWInb81/dquTpx0TZ8zz8tDbzbV7/IJVKGwqPQzmx3TNVU1D5ROVllCr1zWa5g3oknykVwqZTvFk9XhftpV9S6PG18Z6A7C3AY9MO98kzOeNQZW2Yt7FVM/qJhD+r7B5Kk39G+0Es6r3LgIn9vNeYw1UBW6M5Q=="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 464,
+    "total_tokens": 488
+  },
+  "seconds": 0.954
+}

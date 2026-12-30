@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Shipment 2 has been updated to high priority.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqMBCqABAVjVB3t8b51cNh+PlLIucvw4zBS8OJHksTDq9CLQ7R5/eZIac0Sc1gfG8PXlU6nTPMhqcAHNiwryMhNdTowKyTzqRfLeqRn5DPlGQdPoawWN6acBnzkM9Jn8ZM6hGlwP72+Xk7uZGIIirlhqieW7u9G0RSEj4hoWUjxA/UsOQvzcWvm+uarPqQyf34PRzECMh22jrh3dqZ3v8AuCJbk88w=="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 11,
+    "prompt_tokens": 414,
+    "total_tokens": 425
+  },
+  "seconds": 1.188
+}

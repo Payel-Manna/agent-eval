@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have marked the user with ID 3 as inactive.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3tcyoNzLM7MGGIKNycSP3mwbKbr7U8c07a1ojGD2Xo5gsZlX0WU66UakHd9c1RNXh20qykTyLWc5WsS/wsZ/X3uXSTZzsL16Czd4q6/aWzNrQtsLs4/aHl1+bZOMk27dTnWxZIQ+JnsCNgjhPElVwJYp7/lR86GO95TDHNUBYLKPmKsGzsz5ywn2J7CE2xuQldFCB2h69s+iliVvtc="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 12,
+    "prompt_tokens": 415,
+    "total_tokens": 427
+  },
+  "seconds": 0.859
+}

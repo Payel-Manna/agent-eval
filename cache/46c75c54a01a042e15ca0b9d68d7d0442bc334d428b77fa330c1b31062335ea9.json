@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3ttxLB758xmG/sE/TpFkjqgCsFtBIhe/a2HfpQ/wfvDnEBJOVzNicvSrK41cz1R9ymdDc+XH0InmN1Go8AMEiJ5multlnsPp2PP2yWUIurnbVQauvI6HpSfnaLOv1XuZ2KDezZ1WWwLX4zbpH+nSn4nqD9MsdDAvWkNw8eLv2fgb0jRrgBjPZXjsg7vYFLKvvJ+kDfO7vZb/lXe32E="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"UPDATE customers SET city = 'Unknown' WHERE city IS NULL OR city = ''\"}",
+          "name": "run_sql"
+        },
+        "id": "call_9678556018931893229",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 261,
+    "total_tokens": 292
+  },
+  "seconds": 0.92
+}

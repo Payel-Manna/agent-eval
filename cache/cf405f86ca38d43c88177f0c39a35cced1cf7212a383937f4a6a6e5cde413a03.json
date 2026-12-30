@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Order 2 status has been successfully updated to SHIPPED.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3twAWhtsk20pO1nm2xfCK2FRogTUJ9ctQK5u+b9PopfczyWB/EZ9ELgwM4Zd7VWrRouvaYy0C70Q887oyROAQE20iI2AqAs/QB7SIKcBRqc+Dyj9rDNtzKg/rtID3iTFdiYSbz2KfPftm2PN+BgKh9TZHkXoBqVKHSt1uKBLv1RvlueBEaifMPSvRNs1Beg4wPwt7Gxuo7roIQQ/HA="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 13,
+    "prompt_tokens": 261,
+    "total_tokens": 274
+  },
+  "seconds": 10.385
+}

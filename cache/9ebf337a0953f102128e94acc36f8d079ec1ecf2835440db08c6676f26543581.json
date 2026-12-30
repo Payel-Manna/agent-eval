@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqMBCqABAVjVB3sMc30jvm+YoAsa/tC5hGMr27NMZB0jGrLWedGA7tlUT0F8e9C/Ube+vTbuDYKkXqznRJj43FjctASMt1hgUIDhHm9p/jdg+gxbKCZ5GZzya5gQm7NiUHiEZ0zhdfAFuJ4+ijPLj8P37X6N3EvmJ1WrMiSD06Ojixw3ne5iHesSGL7HCBNr8DG0BbW6DiXUOZrA6WwLh9JprByAkA=="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"UPDATE orders SET status = 'SHIPPED' WHERE id = 2\"}",
+          "name": "run_sql"
+        },
+        "id": "call_14461301992132966467",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 298,
+    "total_tokens": 328
+  },
+  "seconds": 0.906
+}

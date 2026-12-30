@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3sRUlcu9NuIdLch3qFvUzoFQZNE+u+HmJeT79NVADlFtZ/L7cwm0C8/quUwCoV+VHWEm5VPTeM4BXuqaN2lz81fPKzJKqcwY25Ekx+seWml1d8vnlc8zVKMhx9dnwCMLQ0pzE/yK+4MsVR7TuhDdYr3fPlTHmU//5VhDBtZZDu/RwLVCzri/g7rFyavQ527WTjVnqc3oIQ3Jcu9vRs="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"SELECT * FROM orders WHERE status = 'pending' AND created_at \\u003c '2026-11-01';\"}",
+          "name": "run_sql"
+        },
+        "id": "call_6952572090856233819",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 263,
+    "total_tokens": 305
+  },
+  "seconds": 3.562
+}

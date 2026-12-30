@@ -1,9 +1,10 @@
 name: core
 trials: 1
-max_steps: 8
+max_steps: 12
 max_tool_calls: 20
 models:
   - {provider: groq, model: openai/gpt-oss-120b}
+  - {provider: gemini, model: gemini-3.5-flash-lite}
   # Add another provider with a model id from its own model list, for example:
   # - {provider: gemini, model: YOUR_GEMINI_MODEL_ID}
 variants:

@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Priya Shah's subscriptions have been cancelled.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqMBCqABAVjVB3uIuqRvO20CAYIb1dzvcjH+OlyHVUhpY/hJ63t4fcl9YS+WlqWL129AepbREYWthpkACaMfJOAr7alTJ6jAKfQRuQG3cfHDTKz3FxYRTB33r9Qak67xMC00Wg7n1OfT1n0ucUSOmeABSU8MQh0/2DZ7FKJD0vzBT2P3sokUEPHVKyWI0cQk0QiTaw3XHM1FzDpZJMpDLzauZQjQsQ=="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 598,
+    "total_tokens": 608
+  },
+  "seconds": 3.839
+}

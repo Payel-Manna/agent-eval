@@ -71,7 +71,7 @@ def run_experiment(config, output="results", cache="cache", make_model=ChatModel
                             result = run_task(
                                 task, Cached(call, model.cache_name, tools, cache, trial),
                                 system=variant["system"], guard=variant.get("guard", False),
-                                max_steps=config.get("max_steps", 8),
+                                max_steps=config.get("max_steps", 12),
                                 max_tool_calls=config.get("max_tool_calls", 20))
                         except ModelError as error:
                             row["error"] = str(error)
@@ -80,8 +80,9 @@ def run_experiment(config, output="results", cache="cache", make_model=ChatModel
                             row.update(result)
                             counts[0] += result["passed"]
                             counts[1] += 1
-                        out.write(json.dumps(row, default=repr) + "\\n")
+                        out.write(json.dumps(row, default=repr) + "\n")
                         out.flush()
+                        print(label, variant["name"], task["id"], row.get("passed", "not run"), flush=True)
     return folder, summary
 
 

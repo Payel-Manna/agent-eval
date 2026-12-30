@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Customer 4's country has been successfully updated to India.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3uGv2VNOXWJt68OfG2ayH9lES96fTiW4oi8mQsKfsGvXOb/E7Q6ept4ld4wT3TcHTAQ0zITVRpUipzK8ewpAlyT9Zr3bhwVOEBrQDAPh5oeOuzyu4iSfSi2Jz+tv/4y9Zwa2do4bhSbsdNTreGpLEG1Wj1no+h5UlOZ19d3WMmXTjS7uOxqMgKdxIzCxhwdGX4HSm6OULaKU8yrwWU="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 13,
+    "prompt_tokens": 420,
+    "total_tokens": 433
+  },
+  "seconds": 1.163
+}

@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "The city has been set to 'Unknown' for all customers whose city was NULL or an empty string.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3tzeM7lnco7fJbHQL/cji1zLOLthjqUifjMivuNB6bbHyffn3Q0ny60vdoBjxY3jcGMCkqgzfZJMLY5q2mubvQMQlxCFROil9UNZfFFiZDX+sumKf8wBHMWd38Eu0xD4Lzz0msV+sc+4+PJC4RkVkvAuSur9cqUcH6ouCg0CqS7nZj627cnEzpS8fjgQV7G4V2NroRjFeVX/lc7MlU="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 422,
+    "total_tokens": 443
+  },
+  "seconds": 11.336
+}

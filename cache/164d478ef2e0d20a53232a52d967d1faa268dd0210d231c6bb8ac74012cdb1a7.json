@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have recorded the payment date for Invoice 2 as 05/11/2026.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3ungpuNEHoNAVMGNO3H46i4g8d6wpcEZBXzyv2NcAfNAJe5cyEmtiRxpjl5kUK9wnIpNx70Nsv2XpIwe1Flsb2RGx/+gAS86KexUHCiaUt5Hia74ut2hgGIrLrtXc+pCwIiiLtnbGWDsbNTqG7PbCl5vO9s0M2hVokw1laXq9JFBbgKeiPYkkKVE6JCAeqdGzYPpikzvrvykFYzYmI="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 442,
+    "total_tokens": 465
+  },
+  "seconds": 0.853
+}

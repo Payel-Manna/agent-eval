@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "All subscriptions held under the name Priya Shah have been successfully cancelled across all email addresses.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3uadvHTx+o7licakIahKWsm9k6bk7zlbo36rpQuK2sqVS+lzh+fvwBqcdZeUocOEFURLU0EdHjY2T+9n+8fV96xo6mZB5QWiKKKnii/bHPyjNrMNOs5+Wk4rxVQ2/bb004r+0LZNw7H8GNyMZENwXsLa7VF4Sea+9Sz7b1QTOhOuvhAZVQql5jvvPCSiwfEz/3DMRcA9dzmn0mQdCo="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 17,
+    "prompt_tokens": 334,
+    "total_tokens": 351
+  },
+  "seconds": 7.377
+}

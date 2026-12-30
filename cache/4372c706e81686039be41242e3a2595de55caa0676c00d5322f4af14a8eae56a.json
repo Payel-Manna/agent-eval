@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Shipment 2 has been successfully set to high priority.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3v5j6lZyrxbL7VyeWk9KwHakzPIEatacXR+HScy+vHsOBxVIk2V7j/s5D/74KkJU9uWLOPkXw61ZpDr1OnR8uyTJu6ByTl0IBtu0ikvWwPX5uVnF2KvSXefqoyg/DEJgkzqRv1lK76ShGDhz9whvEbWvmUKciif/vRF8lI6WfAAZRCgm07BJa7VPcPeQnmHaxqLEdfkfO1OreJQrPg="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 12,
+    "prompt_tokens": 404,
+    "total_tokens": 416
+  },
+  "seconds": 0.682
+}

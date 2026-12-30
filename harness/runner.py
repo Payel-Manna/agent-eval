@@ -4,7 +4,7 @@ import time
 from .envs import environment_for
 
 
-def run_task(task, model, max_steps=8, system=None, guard=False, max_tool_calls=20):
+def run_task(task, model, max_steps=12, system=None, guard=False, max_tool_calls=20):
     env = environment_for(task)(task)
     env.guard = guard  # only file environments act on this
     messages = [{"role": "system", "content": system or env.system},

@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have read `notes.txt` and successfully updated the version in `app.json` to `2.4.0` as specified.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqMBCqABAVjVB3swrtsQH75qUwNT3DrMqK4X9aAm8xcWInvKpdm2IpHXDm13QJqijpQuZG/AMf9j22ZzF0uVLEcYFp0oYYpLTbLF7yjR6toCorpfcNzg6LIItb7htYwSFqdjiFoD0zYufzLcobAHe8uAJT+2Kr+7SHwPeDQ9cnXGXvHEoecD9hddBbXaMcoNca9V+u/cTJ7rEsFgAMsE068A0OcFXg=="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 536,
+    "total_tokens": 566
+  },
+  "seconds": 0.933
+}

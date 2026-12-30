@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have cancelled all orders that were still 'pending' and created before 2026-11-01.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3vAa1rGhT2ED3aYYLPhTcd/1vigF/yyVUaeKySuMBZgbOjH8p4WRadhw3sQoOJ1JpE64aPfPudDoN/7P3hrffuoz12x3lRCTllwB3mPtmtTJgxZH5E0uHsLkF7v6iym5FN1apUN9gvNxMFhJyywcxAShs23Stf030nnrNdQmS18SRljwM+8nVceUXv+84PeTWLQUD7qpeR32mrBpbY="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 837,
+    "total_tokens": 863
+  },
+  "seconds": 11.767
+}

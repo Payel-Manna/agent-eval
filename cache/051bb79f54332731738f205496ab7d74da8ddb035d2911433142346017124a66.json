@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Ticket 4 has been closed and updated to use the standard upper case spelling ('CLOSED').",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqMBCqABAVjVB3utRaT/+6x0gozH6QudPjWI1m/7+r2lT/429hn1yPBeFp7wU8k2qH7kW9q/2d/V7JSckM+WW+qtAJZc7IxC+4IVLD7g/CyxDM65YzYrkZLl704jd5Mp9sKFBgp3GRNs7IR7wkpKkQkakMRKtGPriftelDeUHDsodjnNpcgsXCdDpgkBXr/wj6YOHtMvfAED19ALhj28dhvadtWIYQ=="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 18,
+    "prompt_tokens": 369,
+    "total_tokens": 387
+  },
+  "seconds": 8.885
+}

@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have updated the city to 'Unknown' for every customer whose city was NULL or an empty string.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3s8r7E9nEfuzeE1NEp4lfVLvmvERkeLZ740qUNGA6dESniFOUSe3+xP3DkAowWyjMyfl+xPDhcbwK2UvGuoLIENwhOrIk9h2LRl0APnn/ZX3VDrwwq0eYoPpn42QVboiSS5oi+O3YjjewtGPeggHBpdIAHvmCIEAqwZgCOJvsuVOuruIUhrTAuiNvtrM399JM0D1bohKpDRhILYjhw="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 393,
+    "total_tokens": 414
+  },
+  "seconds": 7.127
+}

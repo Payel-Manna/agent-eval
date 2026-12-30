@@ -56,7 +56,7 @@ class ChatModel:
                     data = json.load(response)
                 return data["choices"][0]["message"], data.get("usage", {})
             except urllib.error.HTTPError as error:
-                wait = float(error.headers.get("retry-after") or 2 ** attempt)
+                wait = float(error.headers.get("retry-after") or (20 if error.code == 429 else 2 ** attempt))
                 # Retry short rate limits and server errors; give up on daily limits.
                 if last or wait > 120 or not (error.code == 429 or error.code >= 500):
                     detail = error.read().decode(errors="replace")
