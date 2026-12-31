@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel a booking for Arjun Rao, room 204. Need to find relevant tables. Let's inspect DB schema.",
+    "tool_calls": [
+      {
+        "id": "fc_666fb612-ad75-43ce-a550-d1b75b99f6b7",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.275514087,
+    "prompt_tokens": 195,
+    "prompt_time": 0.004101842,
+    "completion_tokens": 63,
+    "completion_time": 0.095260433,
+    "total_tokens": 258,
+    "total_time": 0.099362275,
+    "completion_tokens_details": {
+      "reasoning_tokens": 27
+    }
+  },
+  "seconds": 6.551
+}

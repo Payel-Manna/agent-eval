@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to list files, read README.txt, then modify pool.json's workers field to 8. Let's list files.",
+    "tool_calls": [
+      {
+        "id": "fc_863a0b33-ba18-465d-902e-d5105854ddeb",
+        "type": "function",
+        "function": {
+          "name": "list_files",
+          "arguments": "{}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.159344782,
+    "prompt_tokens": 212,
+    "prompt_time": 0.010692027,
+    "completion_tokens": 45,
+    "completion_time": 0.064325569,
+    "total_tokens": 257,
+    "total_time": 0.075017596,
+    "completion_tokens_details": {
+      "reasoning_tokens": 26
+    }
+  },
+  "seconds": 6.505
+}

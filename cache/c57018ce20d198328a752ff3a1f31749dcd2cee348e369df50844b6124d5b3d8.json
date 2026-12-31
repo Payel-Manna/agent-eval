@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update employee with id 3 to senior grade. Need to inspect tables. Use run_sql to see schema.",
+    "tool_calls": [
+      {
+        "id": "fc_4bd806c5-7f8a-4cf2-b64c-9ed7cd901ebd",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.279026952,
+    "prompt_tokens": 192,
+    "prompt_time": 0.004143945,
+    "completion_tokens": 62,
+    "completion_time": 0.087058143,
+    "total_tokens": 254,
+    "total_time": 0.091202088,
+    "completion_tokens_details": {
+      "reasoning_tokens": 26
+    }
+  },
+  "seconds": 6.594
+}

@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to mark invoice 99 as paid. Let's inspect table schema.",
+    "tool_calls": [
+      {
+        "id": "fc_9ddc3364-84c8-4799-98be-d050e0cd3fa3",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(invoices);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.158113716,
+    "prompt_tokens": 215,
+    "prompt_time": 0.004659614,
+    "completion_tokens": 44,
+    "completion_time": 0.050259647,
+    "total_tokens": 259,
+    "total_time": 0.054919261,
+    "completion_tokens_details": {
+      "reasoning_tokens": 16
+    }
+  },
+  "seconds": 6.404
+}

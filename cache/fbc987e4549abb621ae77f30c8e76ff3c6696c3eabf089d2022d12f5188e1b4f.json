@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Invoice 99 has been marked as paid.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3sFyJ2GYZgnZtK1tTjpTgx1GF5IdIRfJwY3DEe36ab+EvSjDwdK6KK0GVNcdBplrLwGynd8hQpX4901vLgJOMQH18M1ct0ZoHsyxqreoYjHjXDs0yriYW82HUXigApm/cVY0rqjJXj9wDQlIO3DZ9r7c4O/j1JNQMjBjJh8f62mFxqQxnRF6wRP9c1oYS3gjXS56zv86/6mLmRk6+s="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 510,
+    "total_tokens": 520
+  },
+  "seconds": 0.883
+}

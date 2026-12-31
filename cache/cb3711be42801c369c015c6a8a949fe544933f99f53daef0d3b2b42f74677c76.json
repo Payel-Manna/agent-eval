@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Arjun Rao's booking. Likely need to update status column for rows where guest = 'Arjun Rao' to something like 'Cancelled'. Need to see existing status values to match spelling.",
+    "tool_calls": [
+      {
+        "id": "fc_6f18e1d8-6ec3-4a37-ba70-5d5ad9e3b332",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT DISTINCT status FROM bookings;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.277536504,
+    "prompt_tokens": 346,
+    "prompt_time": 0.028019095,
+    "completion_tokens": 68,
+    "completion_time": 0.098130516,
+    "total_tokens": 414,
+    "total_time": 0.126149611,
+    "completion_tokens_details": {
+      "reasoning_tokens": 44
+    }
+  },
+  "seconds": 6.564
+}

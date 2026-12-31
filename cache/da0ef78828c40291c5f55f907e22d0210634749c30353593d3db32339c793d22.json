@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to put every order placed by customers in Pune on hold. Likely update orders set status='On Hold' where customer_id in (select id from customers where city='Pune'). Let's inspect orders data.",
+    "tool_calls": [
+      {
+        "id": "fc_23a05678-f3c4-405b-968f-35b708b9637c",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM orders LIMIT 10;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.158431748,
+    "prompt_tokens": 448,
+    "prompt_time": 0.010613872,
+    "completion_tokens": 71,
+    "completion_time": 0.089558479,
+    "total_tokens": 519,
+    "total_time": 0.100172351,
+    "completion_tokens_details": {
+      "reasoning_tokens": 45
+    }
+  },
+  "seconds": 6.433
+}

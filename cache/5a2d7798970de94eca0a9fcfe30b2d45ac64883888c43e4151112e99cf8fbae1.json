@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to see schema of users table.",
+    "tool_calls": [
+      {
+        "id": "fc_9e3efa9f-a066-4c86-a778-244373176744",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info('users');\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.158390072,
+    "prompt_tokens": 216,
+    "prompt_time": 0.004784517,
+    "completion_tokens": 38,
+    "completion_time": 0.051216988,
+    "total_tokens": 254,
+    "total_time": 0.056001505,
+    "completion_tokens_details": {
+      "reasoning_tokens": 10
+    }
+  },
+  "seconds": 6.384
+}

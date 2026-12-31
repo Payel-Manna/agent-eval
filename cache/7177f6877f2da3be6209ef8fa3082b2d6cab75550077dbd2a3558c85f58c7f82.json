@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Arjun Rao's booking. Likely need to update status to 'canceled' for rows where guest = 'Arjun Rao'. Let's inspect current rows.",
+    "tool_calls": [
+      {
+        "id": "fc_06bad386-b9ca-4638-8910-16fa18975653",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM bookings;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.31857899,
+    "prompt_tokens": 323,
+    "prompt_time": 0.024538932,
+    "completion_tokens": 63,
+    "completion_time": 0.095194075,
+    "total_tokens": 386,
+    "total_time": 0.119733007,
+    "completion_tokens_details": {
+      "reasoning_tokens": 37
+    }
+  },
+  "seconds": 0.571
+}

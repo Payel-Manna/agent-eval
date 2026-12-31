@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to mark invoice 99 as paid. Let's inspect columns.",
+    "tool_calls": [
+      {
+        "id": "fc_3b3f927f-5ff4-461f-974b-cd69d100aa1d",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(invoices);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.049181371,
+    "prompt_tokens": 238,
+    "prompt_time": 0.006623049,
+    "completion_tokens": 43,
+    "completion_time": 0.065377322,
+    "total_tokens": 281,
+    "total_time": 0.072000371,
+    "completion_tokens_details": {
+      "reasoning_tokens": 15
+    }
+  },
+  "seconds": 6.285
+}

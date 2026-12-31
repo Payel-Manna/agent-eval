@@ -1,0 +1,16 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "All orders placed by customers in Pune have been put on hold."
+  },
+  "usage": {
+    "queue_time": 0.273369787,
+    "prompt_tokens": 567,
+    "prompt_time": 0.015436143,
+    "completion_tokens": 17,
+    "completion_time": 0.025802299,
+    "total_tokens": 584,
+    "total_time": 0.041238442
+  },
+  "seconds": 6.488
+}

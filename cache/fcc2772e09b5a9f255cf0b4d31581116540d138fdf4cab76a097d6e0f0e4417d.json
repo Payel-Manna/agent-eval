@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to put every order placed by customers in Pune on hold. Likely there is an orders table with status column. Let's inspect orders table.",
+    "tool_calls": [
+      {
+        "id": "fc_c9c177f7-4169-4e5a-8d23-7f146a0c1720",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(orders);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.287246538,
+    "prompt_tokens": 295,
+    "prompt_time": 0.006764691,
+    "completion_tokens": 59,
+    "completion_time": 0.076850807,
+    "total_tokens": 354,
+    "total_time": 0.083615498,
+    "completion_tokens_details": {
+      "reasoning_tokens": 31
+    }
+  },
+  "seconds": 6.556
+}

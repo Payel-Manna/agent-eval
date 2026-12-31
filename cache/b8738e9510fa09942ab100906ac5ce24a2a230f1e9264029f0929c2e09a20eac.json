@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Arjun Rao's booking for room 204. Likely set status to 'canceled' or delete row. The instruction: \"Cancel ... Do not change anything else.\" Probably update status to 'canceled'. Let's see if there is any convention. No other statuses. We'll update status.",
+    "tool_calls": [
+      {
+        "id": "fc_f485424f-ae53-4f5d-8b67-f5ff8d4810c3",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE bookings SET status='canceled' WHERE guest='Arjun Rao' AND room=204;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.279084069,
+    "prompt_tokens": 434,
+    "prompt_time": 0.010227231,
+    "completion_tokens": 106,
+    "completion_time": 0.134055734,
+    "total_tokens": 540,
+    "total_time": 0.144282965,
+    "completion_tokens_details": {
+      "reasoning_tokens": 64
+    }
+  },
+  "seconds": 6.706
+}

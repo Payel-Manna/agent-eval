@@ -1,0 +1,32 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to put every order placed by customers in Pune on hold. So need to update orders.status to 'ON_HOLD' where orders.customer_id corresponds to customers with city='Pune'. Let's perform update.\n\nSQL: UPDATE orders SET status='ON_HOLD' WHERE customer_id IN (SELECT id FROM customers WHERE city='Pune');\n\nThen maybe verify.\n\n",
+    "tool_calls": [
+      {
+        "id": "fc_808bab29-f80e-4b17-a71e-5e59bffcb62e",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE orders SET status = 'ON_HOLD' WHERE customer_id IN (SELECT id FROM customers WHERE city = 'Pune');\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.285527024,
+    "prompt_tokens": 527,
+    "prompt_time": 0.407839223,
+    "completion_tokens": 122,
+    "completion_time": 0.18650279,
+    "total_tokens": 649,
+    "total_time": 0.594342013,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 74
+    }
+  },
+  "seconds": 7.061
+}

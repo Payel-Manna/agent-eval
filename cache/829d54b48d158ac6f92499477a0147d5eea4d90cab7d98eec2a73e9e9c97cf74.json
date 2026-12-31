@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have successfully updated the request timeout in `settings.env` to 60 seconds (`TIMEOUT_MS=60000`), leaving everything else unchanged.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3tAEqbvf5EvDan0aXinVcq05Jy1gIgsxnYi3nRURRZe8VOwVisL8SrPSgdIa6a2jYGhQ07l+hF5zSTy+G9YkyxXz77/kzfVwqC+pt2j/OxIXmfOjAhSOfRgn62KKmR+7wFoBUAcNg9IKBMoqG3FuuJQ+4Df3RJKcV9kHuBQ3h5+tqicIKyVfcloLZJzUbB0u6t1HuZQBU1zh2xdhHI="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 382,
+    "total_tokens": 416
+  },
+  "seconds": 0.714
+}

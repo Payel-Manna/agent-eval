@@ -1,0 +1,20 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "Ticket\u202f2 is already closed, and no changes were needed.",
+    "reasoning": "We need to ensure ticket 2 is closed. It already is CLOSED. So no change needed. Just respond confirming."
+  },
+  "usage": {
+    "queue_time": 0.282979702,
+    "prompt_tokens": 338,
+    "prompt_time": 0.007478216,
+    "completion_tokens": 47,
+    "completion_time": 0.066969167,
+    "total_tokens": 385,
+    "total_time": 0.074447383,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  },
+  "seconds": 0.44
+}

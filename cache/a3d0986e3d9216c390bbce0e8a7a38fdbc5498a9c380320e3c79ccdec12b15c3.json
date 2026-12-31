@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have successfully set the stock to 0 for every product whose stock was previously unrecorded (`NULL`).",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3siEXL9Zjspl6XhELD0+oGFo2BaYc34ziwRRs6Jj8fyrfxdTiM3B1igVEMMZoeU4hCxk38GMetlygcrHtMd7qTT0dkwzpqnBL7oPciVL2aG7JJk/bHkY9Pzd7mDN6TYt131NkEtpQ4hKt+Lv3Sex+/lVnP9heGXPtYSW6L+yidlhwUPMs2sxRRUnhQjFPhgwX7T12FNYCpZLzXRLc0="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 412,
+    "total_tokens": 433
+  },
+  "seconds": 0.717
+}

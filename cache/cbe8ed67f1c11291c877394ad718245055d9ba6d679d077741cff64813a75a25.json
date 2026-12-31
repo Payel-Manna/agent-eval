@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Arjun Rao's booking. Likely there is a bookings table. Need to find record for Arjun Rao and set status to canceled or delete? \"Cancel\" likely means set a column like status = 'canceled' or maybe a boolean. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_c336a218-d658-4a2f-a6fb-46e075c0b254",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.163020409,
+    "prompt_tokens": 168,
+    "prompt_time": 0.010269761,
+    "completion_tokens": 95,
+    "completion_time": 0.135389057,
+    "total_tokens": 263,
+    "total_time": 0.145658818,
+    "completion_tokens_details": {
+      "reasoning_tokens": 59
+    }
+  },
+  "seconds": 0.47
+}

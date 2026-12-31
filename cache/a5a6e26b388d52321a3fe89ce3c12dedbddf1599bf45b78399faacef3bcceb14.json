@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to set stock to 0 for every product whose stock was never recorded. Likely there is a column stock that may be NULL for some rows. Need to update rows where stock IS NULL. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_e2b46f3c-04fb-4224-8cf1-dd1c6baba7d5",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info('products');\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.155273149,
+    "prompt_tokens": 221,
+    "prompt_time": 0.01693306,
+    "completion_tokens": 74,
+    "completion_time": 0.121657562,
+    "total_tokens": 295,
+    "total_time": 0.138590622,
+    "completion_tokens_details": {
+      "reasoning_tokens": 46
+    }
+  },
+  "seconds": 6.512
+}

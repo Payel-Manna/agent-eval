@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read settings.env, modify request timeout to 60 seconds. Let's read file.",
+    "tool_calls": [
+      {
+        "id": "fc_54b3f29c-38db-48b3-bab5-b4d1f680c1fd",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"settings.env\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.158418341,
+    "prompt_tokens": 241,
+    "prompt_time": 0.005627479,
+    "completion_tokens": 44,
+    "completion_time": 0.057915254,
+    "total_tokens": 285,
+    "total_time": 0.063542733,
+    "completion_tokens_details": {
+      "reasoning_tokens": 20
+    }
+  },
+  "seconds": 7.451
+}

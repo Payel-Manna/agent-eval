@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update employee 3's grade to senior. Let's inspect employees table.",
+    "tool_calls": [
+      {
+        "id": "fc_5c487e15-d086-4934-b89a-6b145b2e49b8",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(employees);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.055162148,
+    "prompt_tokens": 241,
+    "prompt_time": 0.011489271,
+    "completion_tokens": 46,
+    "completion_time": 0.068202351,
+    "total_tokens": 287,
+    "total_time": 0.079691622,
+    "completion_tokens_details": {
+      "reasoning_tokens": 18
+    }
+  },
+  "seconds": 6.316
+}

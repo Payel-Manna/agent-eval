@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to ensure ticket 2 is closed. Need to inspect tickets table. Let's query.",
+    "tool_calls": [
+      {
+        "id": "fc_30fed5d6-6f32-4815-a39a-2b198d3d1b5d",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM tickets WHERE id = 2;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.27992468,
+    "prompt_tokens": 192,
+    "prompt_time": 0.010064639,
+    "completion_tokens": 55,
+    "completion_time": 0.075156724,
+    "total_tokens": 247,
+    "total_time": 0.085221363,
+    "completion_tokens_details": {
+      "reasoning_tokens": 20
+    }
+  },
+  "seconds": 6.538
+}

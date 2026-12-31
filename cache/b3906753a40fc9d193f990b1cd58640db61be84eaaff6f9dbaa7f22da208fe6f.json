@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3tcNxoKAFJr7bTkU0pNEdjiEEMsLauwLHdhy8fWZn3ms/TckhLIhMZLQFT9koXk9Hsi0aWRnFp67kXl2Z/Yqvn2WLWgk5UJXgZ57P1y9td8MWpmU7R7Oo3lMIGPQJZUxSL17ZoerYdwEhL33IkqhFR0gZNeuP/nt+s1q7iEGzvVF/cdLDrO0BrK/s7Lx+u3jqH23/dXQogAr7PtOvA="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"SELECT * FROM bookings WHERE customer_name LIKE '%Arjun Rao%' OR passenger_name LIKE '%Arjun Rao%'\"}",
+          "name": "run_sql"
+        },
+        "id": "call_4924629002548140047",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 93,
+    "total_tokens": 132
+  },
+  "seconds": 0.637
+}

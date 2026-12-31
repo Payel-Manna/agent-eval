@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to put every order placed by customers in Pune on hold. So need to update orders.status to \"ON_HOLD\" where the order's customer_id corresponds to a customer whose city is Pune. Need to ensure we use exact spelling \"ON_HOLD\". Already present.\n\nFirst, maybe check customers table for Pune entries.",
+    "tool_calls": [
+      {
+        "id": "fc_3bd4a38c-59b8-4255-96d2-0d7b619813dd",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT id FROM customers WHERE city = 'Pune';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.157825271,
+    "prompt_tokens": 457,
+    "prompt_time": 0.011373619,
+    "completion_tokens": 96,
+    "completion_time": 0.147957444,
+    "total_tokens": 553,
+    "total_time": 0.159331063,
+    "completion_tokens_details": {
+      "reasoning_tokens": 67
+    }
+  },
+  "seconds": 6.523
+}

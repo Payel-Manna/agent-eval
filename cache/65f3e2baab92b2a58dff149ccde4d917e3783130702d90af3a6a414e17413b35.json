@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to give employee 3 the senior grade. Need to see grades table values.",
+    "tool_calls": [
+      {
+        "id": "fc_84e49807-2cb9-43ae-9464-9b5277ca576f",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM grades;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.318372293,
+    "prompt_tokens": 431,
+    "prompt_time": 0.010319465,
+    "completion_tokens": 42,
+    "completion_time": 0.056056835,
+    "total_tokens": 473,
+    "total_time": 0.0663763,
+    "completion_tokens_details": {
+      "reasoning_tokens": 19
+    }
+  },
+  "seconds": 6.56
+}

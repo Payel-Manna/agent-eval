@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to turn email notifications off for user 2. Need to inspect DB schema. Use run_sql to list tables.",
+    "tool_calls": [
+      {
+        "id": "fc_97ff6938-2665-41e0-a018-96a395c03857",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.155960097,
+    "prompt_tokens": 193,
+    "prompt_time": 0.004234952,
+    "completion_tokens": 62,
+    "completion_time": 0.080157106,
+    "total_tokens": 255,
+    "total_time": 0.084392058,
+    "completion_tokens_details": {
+      "reasoning_tokens": 26
+    }
+  },
+  "seconds": 6.411
+}

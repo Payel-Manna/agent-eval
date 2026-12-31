@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read README.txt, then modify pool.json setting \"workers\" to 8. Let's read both files.",
+    "tool_calls": [
+      {
+        "id": "fc_1d64a207-8896-4acd-846d-27a5eaca8dc8",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"README.txt\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.591302772,
+    "prompt_tokens": 249,
+    "prompt_time": 0.015262126,
+    "completion_tokens": 53,
+    "completion_time": 0.068026729,
+    "total_tokens": 302,
+    "total_time": 0.083288855,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  },
+  "seconds": 6.872
+}

@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to set stock to 0 for every product whose stock was never recorded. Need to inspect DB schema. Use run_sql to list tables.",
+    "tool_calls": [
+      {
+        "id": "fc_a7f38f91-8de6-4142-99b8-d1d82e634abc",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.279584381,
+    "prompt_tokens": 198,
+    "prompt_time": 0.004585518,
+    "completion_tokens": 67,
+    "completion_time": 0.087415344,
+    "total_tokens": 265,
+    "total_time": 0.092000862,
+    "completion_tokens_details": {
+      "reasoning_tokens": 31
+    }
+  },
+  "seconds": 6.552
+}

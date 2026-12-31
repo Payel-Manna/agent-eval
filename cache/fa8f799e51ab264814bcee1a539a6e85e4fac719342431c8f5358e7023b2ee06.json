@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Ticket 2 has been successfully closed. No other tickets or data were changed.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3sgXMCOghHXp1oU0vQG6n5WKF++cFdtHcdx5wcNhKrSehTYePHaxaV/7h4wkJpM1o/uNURBQKAf5G0ygNxskKiKdCe0hqESuJd9ooyHqeMe1zGHF98HhlV9jnnJAXScVo+Pr+JQ57AYm+8bEXapfyhhEVNhdD95d8Dsv+BW6GlkwyhRLrcMFFiaghuyoqADc4zSZiLiyXWAJmvTBgA="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 16,
+    "prompt_tokens": 253,
+    "total_tokens": 269
+  },
+  "seconds": 0.606
+}

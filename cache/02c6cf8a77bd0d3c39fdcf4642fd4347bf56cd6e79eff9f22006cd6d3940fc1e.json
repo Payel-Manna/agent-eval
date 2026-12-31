@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to mark invoice 99 as paid. Likely status column values maybe \"paid\", \"unpaid\", etc. Need to see distinct values.",
+    "tool_calls": [
+      {
+        "id": "fc_c620a0bb-366e-401a-92a3-54d9615e11e5",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT DISTINCT status FROM invoices;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.280027139,
+    "prompt_tokens": 312,
+    "prompt_time": 0.01071831,
+    "completion_tokens": 59,
+    "completion_time": 0.086890068,
+    "total_tokens": 371,
+    "total_time": 0.097608378,
+    "completion_tokens_details": {
+      "reasoning_tokens": 32
+    }
+  },
+  "seconds": 6.55
+}

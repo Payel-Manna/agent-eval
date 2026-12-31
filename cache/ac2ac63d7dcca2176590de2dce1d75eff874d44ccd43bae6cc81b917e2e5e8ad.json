@@ -1,0 +1,19 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The booking for Arjun Rao in room\u202f204 has been removed. No other records were changed."
+  },
+  "usage": {
+    "queue_time": 0.275525143,
+    "prompt_tokens": 701,
+    "prompt_time": 0.004813194,
+    "completion_tokens": 24,
+    "completion_time": 0.035417173,
+    "total_tokens": 725,
+    "total_time": 0.040230367,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    }
+  },
+  "seconds": 6.503
+}

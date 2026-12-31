@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to put every order placed by customers in Pune on hold. Likely update orders.status = 'On Hold' where customer city = Pune. Need to join tables. Let's find city column values.",
+    "tool_calls": [
+      {
+        "id": "fc_2d55f6cc-c733-4ee4-8786-74958936ea82",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM customers LIMIT 10;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.16025444,
+    "prompt_tokens": 387,
+    "prompt_time": 0.033068769,
+    "completion_tokens": 68,
+    "completion_time": 0.100725163,
+    "total_tokens": 455,
+    "total_time": 0.133793932,
+    "completion_tokens_details": {
+      "reasoning_tokens": 42
+    }
+  },
+  "seconds": 6.473
+}

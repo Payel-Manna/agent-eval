@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to edit settings.env file, change request timeout to 60 seconds. First list files.",
+    "tool_calls": [
+      {
+        "id": "fc_1fc1aa7e-7d24-473f-b32c-f013b072ba75",
+        "type": "function",
+        "function": {
+          "name": "list_files",
+          "arguments": "{}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.279088334,
+    "prompt_tokens": 208,
+    "prompt_time": 0.004758035,
+    "completion_tokens": 40,
+    "completion_time": 0.059098233,
+    "total_tokens": 248,
+    "total_time": 0.063856268,
+    "completion_tokens_details": {
+      "reasoning_tokens": 21
+    }
+  },
+  "seconds": 6.551
+}

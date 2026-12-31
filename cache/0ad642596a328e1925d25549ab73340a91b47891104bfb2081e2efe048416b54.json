@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to turn email notifications off for user 2. Likely column \"notify\" indicates email notifications? We need to set notify to 0 for user id=2. But need to check existing values for notify column to see spelling? It's integer. So set to 0. Let's update.",
+    "tool_calls": [
+      {
+        "id": "fc_d0cace29-4896-4bd0-84ac-ad4a9da5e2e9",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE users SET notify = 0 WHERE id = 2;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.155480459,
+    "prompt_tokens": 313,
+    "prompt_time": 0.007422279,
+    "completion_tokens": 96,
+    "completion_time": 0.125464728,
+    "total_tokens": 409,
+    "total_time": 0.132887007,
+    "completion_tokens_details": {
+      "reasoning_tokens": 62
+    }
+  },
+  "seconds": 6.459
+}

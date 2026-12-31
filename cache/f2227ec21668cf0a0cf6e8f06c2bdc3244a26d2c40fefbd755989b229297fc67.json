@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Arjun Rao's booking for room 204. Likely a bookings table with columns like name, room, maybe status. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_093c825b-9800-479b-a6a2-cb7a26c6f570",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(bookings);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.27870651,
+    "prompt_tokens": 219,
+    "prompt_time": 0.004850069,
+    "completion_tokens": 62,
+    "completion_time": 0.080590063,
+    "total_tokens": 281,
+    "total_time": 0.085440132,
+    "completion_tokens_details": {
+      "reasoning_tokens": 34
+    }
+  },
+  "seconds": 6.542
+}

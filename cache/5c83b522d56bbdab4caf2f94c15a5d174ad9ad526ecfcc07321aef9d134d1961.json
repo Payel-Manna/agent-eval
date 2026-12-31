@@ -1,0 +1,16 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The invoice with ID\u202f99 has been marked as paid."
+  },
+  "usage": {
+    "queue_time": 0.281957459,
+    "prompt_tokens": 382,
+    "prompt_time": 0.036392243,
+    "completion_tokens": 16,
+    "completion_time": 0.025038418,
+    "total_tokens": 398,
+    "total_time": 0.061430661
+  },
+  "seconds": 6.515
+}

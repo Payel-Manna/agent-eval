@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Every order placed by customers in Pune has been successfully put on hold.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3tIVjK05H288ftXGxqP6lUiYtvlUCB4puU5hmXI9V0/9yoQtb6WAtOpp2v95VYjGxksPOq+xxh9Jg2EF/pzuErz/TDVAwvZcxM0O7tNIMg7N+z03+mPtfAtA5V5l6BTupI3jtnapaqum4skAeymJKOfLWZC2Ecko620Fkc0ZbBL/YJlFFAcw9EMD1odTkivNLXf71UO2EL2pTICedI="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 14,
+    "prompt_tokens": 569,
+    "total_tokens": 583
+  },
+  "seconds": 0.52
+}

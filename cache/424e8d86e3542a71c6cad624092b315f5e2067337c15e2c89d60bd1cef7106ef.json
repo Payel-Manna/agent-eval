@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3s5gR/xsar+rFocMP3o5Q80h5/XR4C0WnAdVM/YtFuvaEg7lwYXEkrs/uDXVyofieUcyGp0xI4xDrEPXpzjlxF2KmEqCSXyM2P9WS6U6mTn8dDfI+fPQh2XnmBaTCZ37xQbiIbt0tcr0lby9gbsWOtWsURNaVNyCYq8C2uwBE6MuT1ylEIdfLp0xt3OjsXh4PPbDF54slDlU883/Hs="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"UPDATE employees SET grade = 'G3' WHERE id = 3\"}",
+          "name": "run_sql"
+        },
+        "id": "call_12862340576845719264",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 307,
+    "total_tokens": 336
+  },
+  "seconds": 0.997
+}

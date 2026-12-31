@@ -1,0 +1,16 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The booking for Arjun Rao in room 204 has been canceled. No other records were modified."
+  },
+  "usage": {
+    "queue_time": 0.046661451,
+    "prompt_tokens": 488,
+    "prompt_time": 0.011250163,
+    "completion_tokens": 24,
+    "completion_time": 0.037903637,
+    "total_tokens": 512,
+    "total_time": 0.0491538
+  },
+  "seconds": 6.272
+}

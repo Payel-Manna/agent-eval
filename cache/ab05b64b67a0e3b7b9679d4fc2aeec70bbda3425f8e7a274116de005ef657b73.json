@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We have only app.json. Need to read it.",
+    "tool_calls": [
+      {
+        "id": "fc_04ab5a88-6ba1-42ae-860b-d30729f559f5",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"app.json\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.050483949,
+    "prompt_tokens": 253,
+    "prompt_time": 0.031748141,
+    "completion_tokens": 36,
+    "completion_time": 0.063334836,
+    "total_tokens": 289,
+    "total_time": 0.095082977,
+    "completion_tokens_details": {
+      "reasoning_tokens": 12
+    }
+  },
+  "seconds": 6.338
+}

@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to set employee 3's grade to \"senior\". Let's see current data.",
+    "tool_calls": [
+      {
+        "id": "fc_6f58088b-6844-4cc5-b03c-7f063dd335db",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM employees;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.588418373,
+    "prompt_tokens": 292,
+    "prompt_time": 0.006593735,
+    "completion_tokens": 46,
+    "completion_time": 0.062429596,
+    "total_tokens": 338,
+    "total_time": 0.069023331,
+    "completion_tokens_details": {
+      "reasoning_tokens": 20
+    }
+  },
+  "seconds": 6.834
+}

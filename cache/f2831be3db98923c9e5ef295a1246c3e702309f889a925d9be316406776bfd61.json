@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to mark invoice 99 as paid. Need to inspect DB schema. Use run_sql to see tables.",
+    "tool_calls": [
+      {
+        "id": "fc_c20dc08d-3577-4258-8695-78c7f0404713",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.278966736,
+    "prompt_tokens": 168,
+    "prompt_time": 0.014343476,
+    "completion_tokens": 60,
+    "completion_time": 0.083640534,
+    "total_tokens": 228,
+    "total_time": 0.09798401,
+    "completion_tokens_details": {
+      "reasoning_tokens": 24
+    }
+  },
+  "seconds": 6.557
+}

@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3tQOc5bAb+qX8GVKGf8bitADn4r3VCW/59olqrxZDN8DrtraaH1PbzW0wBgRvzTN1Xw7W5S0Jbfw8vMy56qhEh1QsGOnXFwblRTYl1eKoYVEdj5GZSw7B9xjG0rxbjl4COPK97wBj7JJK0jlseCi434YpW3xq9htesDIuD/tSkRpU4rJXww8Q1LZzHWjEPYc9vBmTmYFA0JpBpAnNw="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"UPDATE bookings SET status = 'cancelled' WHERE guest = 'Arjun Rao';\"}",
+          "name": "run_sql"
+        },
+        "id": "call_1335097672646070502",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 498,
+    "total_tokens": 529
+  },
+  "seconds": 0.723
+}

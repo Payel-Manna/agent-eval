@@ -1,0 +1,16 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The request timeout has been updated to 60 seconds in **settings.env**. No other changes were made."
+  },
+  "usage": {
+    "queue_time": 0.319159686,
+    "prompt_tokens": 335,
+    "prompt_time": 0.007448803,
+    "completion_tokens": 26,
+    "completion_time": 0.034801334,
+    "total_tokens": 361,
+    "total_time": 0.042250137
+  },
+  "seconds": 6.54
+}

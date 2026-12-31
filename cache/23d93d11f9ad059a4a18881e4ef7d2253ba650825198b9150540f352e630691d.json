@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have inspected `app.json`. Since there is no log level setting in the file, I have left it alone as requested.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3vrNEe4wijb0RUkzX+D0BMev/+Nr0sUqTBgRmeL1K4dy1eBdkqLfldIsZSFC3U66r3Tq4TQi2kWoX2bHWbov59J+GYUrce0Xl5nmWIs55oLf3xMjmL7TeA0bPuq/MGDSewAqHBm1VHtoX5oBaHl15FnftJzhldFQQ0692p+UqzfMPI/JTQE5txb+s2aPtWYsiPBoKl6vzH18fLDXIg="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 269,
+    "total_tokens": 296
+  },
+  "seconds": 0.58
+}

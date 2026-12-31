@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Arjun Rao's booking for room 204. Likely status column indicates booking status. Cancel means set status to 'canceled' maybe. Need to find the row. Let's query.",
+    "tool_calls": [
+      {
+        "id": "fc_06c66425-2eda-4770-b558-9eedc4668363",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM bookings WHERE guest='Arjun Rao' AND room=204;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.276857597,
+    "prompt_tokens": 327,
+    "prompt_time": 0.007468782,
+    "completion_tokens": 80,
+    "completion_time": 0.102463053,
+    "total_tokens": 407,
+    "total_time": 0.109931835,
+    "completion_tokens_details": {
+      "reasoning_tokens": 43
+    }
+  },
+  "seconds": 6.562
+}

@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to put every order placed by customers in Pune on hold. Likely there is orders table with status column. Need to update orders where customer is in Pune. Need to join customers and orders. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_0e0ed5bd-12be-4d43-9561-56b377537520",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(customers);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.287962864,
+    "prompt_tokens": 221,
+    "prompt_time": 0.005282158,
+    "completion_tokens": 74,
+    "completion_time": 0.106416861,
+    "total_tokens": 295,
+    "total_time": 0.111699019,
+    "completion_tokens_details": {
+      "reasoning_tokens": 46
+    }
+  },
+  "seconds": 6.596
+}

@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Arjun Rao's booking for room 204. Likely set status to 'canceled' or delete row? The instruction: \"Cancel ... Do not change anything else.\" Probably update status to 'canceled'. Let's inspect other statuses.",
+    "tool_calls": [
+      {
+        "id": "fc_c13b2678-0ebf-4f87-b836-b2a365cefdf3",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT DISTINCT status FROM bookings;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.278395133,
+    "prompt_tokens": 391,
+    "prompt_time": 0.009784656,
+    "completion_tokens": 77,
+    "completion_time": 0.10866488,
+    "total_tokens": 468,
+    "total_time": 0.118449536,
+    "completion_tokens_details": {
+      "reasoning_tokens": 53
+    }
+  },
+  "seconds": 6.579
+}

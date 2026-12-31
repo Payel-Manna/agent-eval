@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3vEKAivuQ1YOTXIjpg2L96U1/rIwzd1ZbJTi/hT13ek4/nxar+EepfHmaWQZB4DST52gnmcfCowgOY5u3zYEx5QsgUQAx+LpnxICLksB94RacczhARIvUnZp044O0ZUiEG6sYYHUIEwk9f5ioGIl+Wo3o1ictktZgG+izB3Oj64n87qIuXCGU8/PC8hY3sxYiMlKFbLQco0SQQkUOk="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"SELECT DISTINCT status FROM tickets;\"}",
+          "name": "run_sql"
+        },
+        "id": "call_14104304283171670020",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 253,
+    "total_tokens": 274
+  },
+  "seconds": 0.735
+}

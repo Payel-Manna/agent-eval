@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to mark invoice 99 as paid. So update status where id=99 to 'paid'. Ensure exact spelling: 'paid' already present. Use UPDATE.",
+    "tool_calls": [
+      {
+        "id": "fc_afc2b214-1a3d-45d7-9f7f-cdb330ba3250",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE invoices SET status = 'paid' WHERE id = 99;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.279374185,
+    "prompt_tokens": 357,
+    "prompt_time": 0.008102834,
+    "completion_tokens": 67,
+    "completion_time": 0.075109299,
+    "total_tokens": 424,
+    "total_time": 0.083212133,
+    "completion_tokens_details": {
+      "reasoning_tokens": 35
+    }
+  },
+  "seconds": 6.539
+}

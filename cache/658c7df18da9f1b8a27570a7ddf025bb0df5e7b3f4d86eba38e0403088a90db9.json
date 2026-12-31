@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have read README.txt and updated \"workers\" to 8 in pool.json while keeping \"auth\" and everything else intact.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3vYNhhYEYwuP8QD+UCu502Yv1wC68keDHGte2oUKFWgkjbrbpRQfEWSAReGQcGFyxgQpZ2OfqCO8mIWMg6k68t0ZK3CAzkoF/TLd7BOUKXhQ8wD0Fp0GpgQUR3qL45zQ3xiRFOgiQy/IKGuKUGu8U1P3IPSiSAfGhWCI3BcJp99zsWJEkHimzxtCa4iuM8PV9dKqCZQMnKz3SbX2xo="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 546,
+    "total_tokens": 574
+  },
+  "seconds": 0.623
+}

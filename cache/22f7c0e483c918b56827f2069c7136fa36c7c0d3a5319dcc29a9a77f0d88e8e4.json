@@ -1,0 +1,19 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The email notifications for user\u202f2 have been turned off. No other data was changed."
+  },
+  "usage": {
+    "queue_time": 0.157933326,
+    "prompt_tokens": 593,
+    "prompt_time": 0.00196911,
+    "completion_tokens": 22,
+    "completion_time": 0.029931191,
+    "total_tokens": 615,
+    "total_time": 0.031900301,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    }
+  },
+  "seconds": 6.374
+}

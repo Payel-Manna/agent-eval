@@ -1,0 +1,16 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The \"workers\" value in **pool.json** has been updated to 8, with all other content unchanged."
+  },
+  "usage": {
+    "queue_time": 0.319746259,
+    "prompt_tokens": 398,
+    "prompt_time": 0.01051052,
+    "completion_tokens": 27,
+    "completion_time": 0.039072611,
+    "total_tokens": 425,
+    "total_time": 0.049583131
+  },
+  "seconds": 6.553
+}
