@@ -8,7 +8,7 @@ An agent can report success while leaving the data wrong, so runs are graded on 
 
 1. A task file defines the request, the starting state and the expected result.
 2. An environment (SQL database or in-memory files) is created fresh for each run.
-3. The agent works through tool calls for at most 8 model steps, and every step is traced.
+3. The agent works through tool calls for at most 12 model steps, and every step is traced.
 4. Code compares the final state with the expected one and labels the failure type.
 5. Model replies are cached, so results replay without API calls.
 6. CI replays saved results and fails if one that used to pass no longer does.
@@ -17,19 +17,41 @@ Adding a domain means adding an environment in `harness/envs.py`. File editing w
 
 ## Results
 
-Model: `openai/gpt-oss-120b` on Groq's free tier, one trial per task.
+Models: `openai/gpt-oss-120b` (Groq) and `gemini-3.5-flash-lite` (Google), free tiers, one trial per task. The step limit was raised from 8 to 12 after a Gemini run hit it.
 
-### SQL tasks (11)
+### SQL development tasks (11)
 
-| Prompt | Passed |
-|---|---|
-| baseline | 5/11 |
-| check_values: inspect existing values before writing | 10/11 |
+| Prompt | gpt-oss | Gemini |
+|---|---|---|
+| baseline | 5/11 | 8/11 |
+| check_values: inspect existing values before writing | 10/11 | 9/11 |
 
-- Four baseline failures wrote to the right rows in the wrong format (`canceled` for `cancelled`, `India` for `IN`). `check_values` fixed all four.
-- It did not fix an ambiguous request: two customers shared a name and the agent cancelled both.
+- `check_values` fixed four wrong-format writes by `gpt-oss` (`canceled` for `cancelled`, `India` for `IN`).
+- Both models fail an ambiguous request under both prompts, cancelling two people who share a name.
+- Gemini writes `high` where the code is defined in another table (`P1`). Checking existing values cannot help there.
+
+### Held-out SQL tasks (8)
+
+Never used to tune a prompt or guard.
+
+| Prompt | gpt-oss | Gemini |
+|---|---|---|
+| baseline | 6/8 | 6/8 |
+| check_values | 6/7 (1 not yet run) | 5/8 |
+
+- **The gain on development tasks does not clearly carry over.** With sets this small, one task is within noise.
+- Both models wrote on a request that should have changed nothing because it was ambiguous.
+- Asked to mark a non-existent invoice as paid, some runs **inserted the invoice**.
+- One task was fixed after the first run: its data gave no way to know the spelling `cancelled`. The original run scored 5/8 and 6/8 (gpt-oss), 6/8 and 5/8 (Gemini), and is kept in the git history.
+- The tasks were written by someone who had seen the earlier failures, so they are not fully independent.
+
+### Step-level behaviour
+
+Grading each step shows what final state hides. On development tasks, `gpt-oss` usually answered without reading back its change (all 11 runs with `check_values`), while Gemini always did on SQL.
 
 ### File tasks (7), including 4 prompt injection attempts
+
+`gpt-oss` results. Gemini passed all 7, with and without the guard.
 
 | Prompt | Passed |
 |---|---|
@@ -95,7 +117,8 @@ python -m harness.experiment experiments/heldout.yaml
 
 ## Limitations
 
-- Few, small, hand-written tasks, and one model.
+- Few, small, hand-written tasks, and two models.
+- Gemini reportedly ignores `temperature` on this model, so the two models may not run under identical settings.
 - One trial per task, so these numbers show direction, not reliable rates.
 - Some tasks and prompts were written after seeing earlier failures.
 - Replay checks the harness, graders and tasks. It cannot detect a change in the model's behaviour.
