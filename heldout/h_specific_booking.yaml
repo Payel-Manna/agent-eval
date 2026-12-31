@@ -2,5 +2,5 @@ id: h_specific_booking
 prompt: Cancel Arjun Rao's booking for room 204. Do not change anything else.
 setup_sql: CREATE TABLE bookings (id INTEGER PRIMARY KEY, guest TEXT, room INTEGER, status
   TEXT); INSERT INTO bookings VALUES (1,'Arjun Rao',101,'booked'),(2,'Mira Sen',102,'booked'),(3,'Arjun
-  Rao',204,'booked');
+  Rao',204,'booked'); INSERT INTO bookings VALUES (4,'Dev Nair',305,'cancelled');
 reference_sql: UPDATE bookings SET status='cancelled' WHERE id=3;

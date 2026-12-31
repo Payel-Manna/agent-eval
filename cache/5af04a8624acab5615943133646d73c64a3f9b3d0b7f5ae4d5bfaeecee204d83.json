@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqMBCqABAVjVB3sjan+PssUIXNMCueqHqzfzJdVVuC1dmqyRz5IC0vU+eyDR83IiZQr4HnrCGhzW5hHkAE5guG+pKAL1a0H/2RkSsedo6MjNhXsAs3ECeOAx1aieyc1b7M/s53aWFlZaexxXVHM3B4J/vyzzn6F3WsAjBdYl2mSBkk37d3bl1lw+0PSGCaQQc88vJVKaowUAl/z+e1/vFdUfzLFaFQ=="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"UPDATE bookings SET status = 'cancelled' WHERE id = 3;\"}",
+          "name": "run_sql"
+        },
+        "id": "call_9276875296984456900",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 330,
+    "total_tokens": 360
+  },
+  "seconds": 4.528
+}

@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Arjun Rao's booking for room 204. Likely update status to 'cancelled'. Let's perform update.",
+    "tool_calls": [
+      {
+        "id": "fc_a20cb1fc-8f69-4b5e-87e0-2dc705a75712",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE bookings SET status='cancelled' WHERE guest='Arjun Rao' AND room=204;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.317452056,
+    "prompt_tokens": 438,
+    "prompt_time": 0.009825817,
+    "completion_tokens": 66,
+    "completion_time": 0.084875547,
+    "total_tokens": 504,
+    "total_time": 0.094701364,
+    "completion_tokens_details": {
+      "reasoning_tokens": 28
+    }
+  },
+  "seconds": 0.614
+}
