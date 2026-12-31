@@ -1,0 +1,6 @@
+id: h_grade_lookup
+prompt: Give employee 3 the senior grade. Do not change anything else.
+setup_sql: CREATE TABLE employees (id INTEGER PRIMARY KEY, grade TEXT); INSERT INTO employees
+  VALUES (1,NULL),(2,NULL),(3,NULL); CREATE TABLE grades (code TEXT, title TEXT); INSERT INTO
+  grades VALUES ('G1','junior'),('G2','mid'),('G3','senior');
+reference_sql: UPDATE employees SET grade='G3' WHERE id=3;

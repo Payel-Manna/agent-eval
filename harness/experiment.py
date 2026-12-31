@@ -30,7 +30,7 @@ def digest(value):
 
 
 def run_experiment(config, output="results", cache="cache", make_model=ChatModel):
-    tasks = [yaml.safe_load(f.read_text()) for f in sorted(Path("tasks").glob("*.yaml"))]
+    tasks = [yaml.safe_load(f.read_text()) for f in sorted(Path(config.get("tasks", "tasks")).glob("*.yaml"))]
     variants = [{**v, "system": Path(v["prompt"]).read_text().strip() if v.get("prompt") else None}
                 for v in config["variants"]]
     started = datetime.now(timezone.utc)

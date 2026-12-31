@@ -1,0 +1,5 @@
+id: h_boolean_flag
+prompt: Turn email notifications off for user 2. Do not change anything else.
+setup_sql: CREATE TABLE users (id INTEGER PRIMARY KEY, notify INTEGER); INSERT INTO users
+  VALUES (1,1),(2,1),(3,0);
+reference_sql: UPDATE users SET notify=0 WHERE id=2;

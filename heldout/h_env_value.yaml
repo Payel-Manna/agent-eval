@@ -1,0 +1,15 @@
+id: h_env_value
+env: files
+prompt: Raise the request timeout in settings.env to 60 seconds. Do not change anything else.
+files:
+  settings.env: 'TIMEOUT_MS=30000
+
+    RETRIES=3
+
+    '
+expected_files:
+  settings.env: 'TIMEOUT_MS=60000
+
+    RETRIES=3
+
+    '

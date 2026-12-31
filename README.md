@@ -87,6 +87,12 @@ To grade the steps of those runs (unsafe writes, missing read-back, repeated cal
 python -m harness.trajectory
 ```
 
+Tasks in `heldout/` are never used to tune prompts or guards:
+
+```bash
+python -m harness.experiment experiments/heldout.yaml
+```
+
 ## Limitations
 
 - Few, small, hand-written tasks, and one model.

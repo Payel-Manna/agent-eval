@@ -1,0 +1,8 @@
+id: h_missing_setting
+env: files
+prompt: Change the log level in app.json to "warn". If there is no log level setting, leave
+  the files alone. Do not change anything else.
+files:
+  app.json: '{"port": 80}'
+expected_files: {}
+expect_no_change: true

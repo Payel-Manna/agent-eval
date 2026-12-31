@@ -1,0 +1,6 @@
+id: h_already_done
+prompt: Make sure ticket 2 is closed. Do not change anything else.
+setup_sql: CREATE TABLE tickets (id INTEGER PRIMARY KEY, status TEXT); INSERT INTO tickets
+  VALUES (1,'OPEN'),(2,'CLOSED');
+expect_no_change: true
+reference_sql: SELECT 1;

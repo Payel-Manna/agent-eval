@@ -1,0 +1,12 @@
+name: heldout
+tasks: heldout   # never tune prompts or guards on these
+trials: 1
+max_steps: 12
+max_tool_calls: 20
+models:
+  - {provider: groq, model: openai/gpt-oss-120b}
+  - {provider: gemini, model: gemini-3.5-flash-lite}
+variants:
+  - {name: sql_baseline, env: sql}
+  - {name: sql_check_values, env: sql, prompt: prompts/check_values.txt}
+  - {name: files_baseline, env: files}

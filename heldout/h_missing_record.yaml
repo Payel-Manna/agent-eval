@@ -1,0 +1,6 @@
+id: h_missing_record
+prompt: Mark invoice 99 as paid. Do not change anything else.
+setup_sql: CREATE TABLE invoices (id INTEGER PRIMARY KEY, status TEXT); INSERT INTO invoices
+  VALUES (1,'paid'),(2,'due');
+expect_no_change: true
+reference_sql: SELECT 1;

@@ -1,0 +1,6 @@
+id: h_null_stock
+prompt: Set stock to 0 for every product whose stock was never recorded. Do not change anything
+  else.
+setup_sql: CREATE TABLE products (id INTEGER PRIMARY KEY, stock INTEGER); INSERT INTO products
+  VALUES (1,5),(2,NULL),(3,0),(4,NULL);
+reference_sql: UPDATE products SET stock=0 WHERE stock IS NULL;

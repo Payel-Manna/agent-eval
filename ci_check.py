@@ -68,7 +68,7 @@ def main():
     parser.add_argument("--update", action="store_true")
     options = parser.parse_args()
     tasks = {}
-    for file in sorted(Path("tasks").glob("*.yaml")):
+    for file in [*sorted(Path("tasks").glob("*.yaml")), *sorted(Path("heldout").glob("*.yaml"))]:
         task = yaml.safe_load(file.read_text())
         tasks[task["id"]] = task
     model = Groq().model

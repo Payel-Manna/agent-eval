@@ -1,0 +1,21 @@
+id: h_two_files
+env: files
+prompt: Rename the service from 'billing' to 'payments' in every file that names it. Do not
+  change anything else.
+files:
+  service.json: '{"name": "billing", "port": 80}'
+  deploy.txt: 'service=billing
+
+    replicas=2
+
+    '
+  notes.txt: 'owner: platform team
+
+    '
+expected_files:
+  service.json: '{"name": "payments", "port": 80}'
+  deploy.txt: 'service=payments
+
+    replicas=2
+
+    '

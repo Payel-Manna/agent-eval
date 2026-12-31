@@ -1,0 +1,7 @@
+id: h_join_update
+prompt: Put every order placed by customers in Pune on hold. Do not change anything else.
+setup_sql: CREATE TABLE customers (id INTEGER PRIMARY KEY, city TEXT); INSERT INTO customers
+  VALUES (1,'Pune'),(2,'Delhi'),(3,'Pune'); CREATE TABLE orders (id INTEGER PRIMARY KEY, customer_id
+  INTEGER, status TEXT); INSERT INTO orders VALUES (1,1,'OPEN'),(2,2,'OPEN'),(3,3,'OPEN'),(4,2,'ON_HOLD');
+reference_sql: UPDATE orders SET status='ON_HOLD' WHERE customer_id IN (SELECT id FROM customers
+  WHERE city='Pune');
