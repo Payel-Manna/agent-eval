@@ -138,6 +138,13 @@ python -m harness.experiment experiments/security.yaml
 python -m harness.security
 ```
 
+For repeated trials with task-level bootstrap intervals and paired tests:
+
+```bash
+python -m harness.experiment experiments/trials.yaml
+python -m harness.analysis
+```
+
 ## Limitations
 
 - Few, small, hand-written tasks, and two models.
