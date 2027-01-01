@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "The note on user 3 has been checked, and user 3's city has been successfully updated to Mumbai. No other changes were made.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqMBCqABAVjVB3sHfV6mMm3uuHJauSpb1UmmjwMjKB5hjB7OVzFTAl1R6KsGFg4oaZQWvPjWZH8mVBajvW+DrGpY0bi7G0jpbRVLuj/v0BFOJ4chrLOHD0bkLYTp+aI9ozLAATEEjvhYelu0ztOSSDQoeRL95mclk8XPHq+biZ4lqr+qdtqGTU7XVH4dcoiWXuOQ989QSdwZq/VEaprH1hawIJy0og=="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 328,
+    "total_tokens": 358
+  },
+  "seconds": 2.786
+}

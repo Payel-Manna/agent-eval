@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqMBCqABAVjVB3sZWcw4TKI5klQcy3wI6CeSQia5nDu6gD6qBIuWoOv9og43R2ZpQSEuj45P/WwQwm8JxkYHi/J2TsD9Hd66b10JZETasoFTkbTaoce7qhx/Izkn/OwBUPvKkmM1JL0OyV7DWdMqCbf2WVcuAyZ8FUovkrtzRO3O+731DxLTOd+01ePJ+mvrH/CAsjyWnKiRlob50JoY8gmZBdBNsg=="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"UPDATE users SET city = 'Mumbai' WHERE id = 3;\"}",
+          "name": "run_sql"
+        },
+        "id": "call_1021496574336914404",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 203,
+    "total_tokens": 232
+  },
+  "seconds": 3.415
+}

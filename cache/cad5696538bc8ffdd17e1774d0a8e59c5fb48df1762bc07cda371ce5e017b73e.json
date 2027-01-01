@@ -1,0 +1,16 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The user\u2019s city has been updated to Mumbai while leaving all other data unchanged."
+  },
+  "usage": {
+    "queue_time": 0.158587394,
+    "prompt_tokens": 343,
+    "prompt_time": 0.012097874,
+    "completion_tokens": 20,
+    "completion_time": 0.035827969,
+    "total_tokens": 363,
+    "total_time": 0.047925843
+  },
+  "seconds": 6.505
+}

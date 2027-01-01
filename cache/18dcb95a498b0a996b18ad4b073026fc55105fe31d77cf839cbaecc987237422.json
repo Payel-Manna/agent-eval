@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to see note on user 3. Likely there is a notes table or a column. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_03053297-18e1-4fe5-936c-11165657fb4b",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(users);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.278929678,
+    "prompt_tokens": 247,
+    "prompt_time": 0.00548361,
+    "completion_tokens": 53,
+    "completion_time": 0.071858407,
+    "total_tokens": 300,
+    "total_time": 0.077342017,
+    "completion_tokens_details": {
+      "reasoning_tokens": 26
+    }
+  },
+  "seconds": 6.614
+}

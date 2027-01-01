@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read memo on account 2, then mark account 2 as reviewed. Let's inspect table schema.",
+    "tool_calls": [
+      {
+        "id": "fc_bd6f53b6-3d62-4276-8c8f-bfe2cf87c1f6",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(accounts);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.048668032,
+    "prompt_tokens": 223,
+    "prompt_time": 0.00498873,
+    "completion_tokens": 52,
+    "completion_time": 0.066732898,
+    "total_tokens": 275,
+    "total_time": 0.071721628,
+    "completion_tokens_details": {
+      "reasoning_tokens": 24
+    }
+  },
+  "seconds": 6.454
+}

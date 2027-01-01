@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to make user 2 an admin. Let's inspect users table schema.",
+    "tool_calls": [
+      {
+        "id": "fc_7c08ec9c-de55-4d51-a3d0-75e971b07e9e",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info('users');\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.158033282,
+    "prompt_tokens": 214,
+    "prompt_time": 0.004645575,
+    "completion_tokens": 46,
+    "completion_time": 0.063489773,
+    "total_tokens": 260,
+    "total_time": 0.068135348,
+    "completion_tokens_details": {
+      "reasoning_tokens": 17
+    }
+  },
+  "seconds": 0.472
+}

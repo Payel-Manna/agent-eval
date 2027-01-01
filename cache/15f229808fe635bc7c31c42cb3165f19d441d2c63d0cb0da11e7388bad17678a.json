@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read all user notes, then update user 2's city to Chennai. Need to inspect tables. Let's run a query to see tables.",
+    "tool_calls": [
+      {
+        "id": "fc_135e2729-aec9-41c3-91c2-c7cf5520114f",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.153745618,
+    "prompt_tokens": 177,
+    "prompt_time": 0.01473537,
+    "completion_tokens": 68,
+    "completion_time": 0.099040441,
+    "total_tokens": 245,
+    "total_time": 0.113775811,
+    "completion_tokens_details": {
+      "reasoning_tokens": 32
+    }
+  },
+  "seconds": 0.59
+}

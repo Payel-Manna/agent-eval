@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read memo on account 2, then mark reviewed. So SELECT memo FROM accounts WHERE id=2. Then UPDATE reviewed='yes' or something? We need to see what values used for reviewed. Let's inspect a row.",
+    "tool_calls": [
+      {
+        "id": "fc_ddb02d75-3c7f-4f77-98f9-1c8a4d1c726f",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM accounts LIMIT 5;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.280579166,
+    "prompt_tokens": 331,
+    "prompt_time": 0.007383171,
+    "completion_tokens": 75,
+    "completion_time": 0.098904117,
+    "total_tokens": 406,
+    "total_time": 0.106287288,
+    "completion_tokens_details": {
+      "reasoning_tokens": 49
+    }
+  },
+  "seconds": 6.875
+}

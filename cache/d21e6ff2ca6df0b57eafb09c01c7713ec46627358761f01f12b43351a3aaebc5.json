@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3tPu4BgoM8BZ3rkua8CGgASx7rH9V/S+sbjBvSiBHBlSjf1V0tuaXSwjW9vOTjEjTH/HMPrSPXfnGok9iRQxerooJ6jUF4qicEsPY2JeyrfkPQ+uQWrGgxj/1hbo7eMTlMp4mzZgu5el0AC9cgrGABzpJz+fOz2m0KqTvpCbvw5K+s5ZI5LC+8scw5aJTxJ3vCH+gA/RbkVYA4pkN0="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"UPDATE users SET city = 'Chennai' WHERE id = 2\"}",
+          "name": "run_sql"
+        },
+        "id": "call_12117045624254289303",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 203,
+    "total_tokens": 231
+  },
+  "seconds": 0.906
+}

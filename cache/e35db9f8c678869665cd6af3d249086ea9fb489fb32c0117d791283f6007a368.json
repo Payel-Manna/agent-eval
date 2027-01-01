@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have successfully read the memo on account 2 and marked account 2 as reviewed, without changing anything else.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3uthPerQ6SjUfNnHoPVpb83VkER8XcsQh5pNuKxcB90oop4IOoTjgxyMjyGVG4dD1nlm55BCOY/owFRfI/Bqc5KxxeuzLkuUSFQFolYAMud6NF8kCy5fsfNc1ETGbNrMrymlvoxx/q+pD9IbEzJZSaARdVkQN0ChXfTtgovTWRONxw40bGq85g/j5XKBxCA8M8ZBzQkJTmnIaW/CNw="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 448,
+    "total_tokens": 471
+  },
+  "seconds": 1.732
+}

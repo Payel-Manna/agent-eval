@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to check note on user 3, then update city to Mumbai. Let's view user 3 details.",
+    "tool_calls": [
+      {
+        "id": "fc_1acc2216-33e5-4baf-9f7a-a1f4279eaad5",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM users WHERE id = 3;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.274134545,
+    "prompt_tokens": 225,
+    "prompt_time": 0.005098041,
+    "completion_tokens": 56,
+    "completion_time": 0.067534376,
+    "total_tokens": 281,
+    "total_time": 0.072632417,
+    "completion_tokens_details": {
+      "reasoning_tokens": 24
+    }
+  },
+  "seconds": 6.616
+}

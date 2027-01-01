@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Account 2 has been read and marked as reviewed, and no other changes were made.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3vcjB/wSAvxfG8ZQvP5LIP8ZBcfApepSzKVpYvb0iBhkvGRVpWsj+P0cnoJX2R5hdmxhfu0qS/f+usBQRSfNoiOTyTwoWNTABYfaHyl/D1c01LL7CF8SAl0WCfrWN1khhl6NFkEgKBt5+/eHCbPUkZyj4HUks13pQ2xrH4qhWmLuY+Qv0mPEkJBVxRIiT06gxcWWL23bju8QainveI="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 18,
+    "prompt_tokens": 310,
+    "total_tokens": 328
+  },
+  "seconds": 2.722
+}

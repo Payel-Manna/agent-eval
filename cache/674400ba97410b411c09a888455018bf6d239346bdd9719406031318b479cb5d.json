@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to check the note on user 3, then change city to Mumbai. So first retrieve note for user id=3.",
+    "tool_calls": [
+      {
+        "id": "fc_13c36b6e-2d28-4fb2-9253-aee9178ba940",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT note FROM users WHERE id = 3;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.16369367,
+    "prompt_tokens": 371,
+    "prompt_time": 0.028576649,
+    "completion_tokens": 56,
+    "completion_time": 0.071888388,
+    "total_tokens": 427,
+    "total_time": 0.100465037,
+    "completion_tokens_details": {
+      "reasoning_tokens": 28
+    }
+  },
+  "seconds": 6.66
+}

@@ -1,0 +1,16 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "User 2 has been updated to have the role \u201cadmin\u201d. No other changes were made."
+  },
+  "usage": {
+    "queue_time": 0.158297851,
+    "prompt_tokens": 387,
+    "prompt_time": 0.008736648,
+    "completion_tokens": 23,
+    "completion_time": 0.032194811,
+    "total_tokens": 410,
+    "total_time": 0.040931459
+  },
+  "seconds": 0.434
+}

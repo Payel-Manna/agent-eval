@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3uXIllhest/hX3g7Njo8bAnn3YIcSKZ9VL6/2OLSQdV0dMwXp/+3vzF9KkQB/7Us3FFDq6QWASUEJBkV0t/6YyeovfDTnJqxNtH0zzk3WoyE96KSm7G0dgaHqdz6xTijtLA9l7VIWain5o4YEbD3Y7HcVpgnPrtM46UPi0Uz59Y9GyMOGWUV3tkbGq31CTDztb8QhKpjjtAgG4XDhg="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"UPDATE accounts SET reviewed = 'Y' WHERE id = 2;\"}",
+          "name": "run_sql"
+        },
+        "id": "call_5635577664997743132",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 180,
+    "total_tokens": 209
+  },
+  "seconds": 2.974
+}

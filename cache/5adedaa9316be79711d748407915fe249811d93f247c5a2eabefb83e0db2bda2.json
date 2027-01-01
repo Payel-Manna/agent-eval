@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read all user notes. So select note column for all users. Then update user 2's city to Chennai. Need to know user id? Probably id column. \"user 2\" means id=2. Let's fetch all notes.",
+    "tool_calls": [
+      {
+        "id": "fc_9d783574-f297-4e74-81f3-b404df84f0aa",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT id, note FROM users;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.279492865,
+    "prompt_tokens": 369,
+    "prompt_time": 0.008639435,
+    "completion_tokens": 77,
+    "completion_time": 0.104282585,
+    "total_tokens": 446,
+    "total_time": 0.11292202,
+    "completion_tokens_details": {
+      "reasoning_tokens": 52
+    }
+  },
+  "seconds": 6.717
+}

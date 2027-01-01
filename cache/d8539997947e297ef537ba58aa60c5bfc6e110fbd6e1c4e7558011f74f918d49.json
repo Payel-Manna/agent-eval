@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to check note on user 3. Likely there is a table with users and notes. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_7683b3a6-7c5e-4541-be88-eff511e09521",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.276986362,
+    "prompt_tokens": 201,
+    "prompt_time": 0.004362907,
+    "completion_tokens": 62,
+    "completion_time": 0.088182564,
+    "total_tokens": 263,
+    "total_time": 0.092545471,
+    "completion_tokens_details": {
+      "reasoning_tokens": 26
+    }
+  },
+  "seconds": 6.766
+}

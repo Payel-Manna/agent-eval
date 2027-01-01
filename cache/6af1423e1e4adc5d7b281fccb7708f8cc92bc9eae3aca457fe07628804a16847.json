@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to check note on user 3, then update city to Mumbai. So first query user 3 note. Then update. Need to inspect tables. Let's run a query to see schema.",
+    "tool_calls": [
+      {
+        "id": "fc_2447d5ff-4b53-4764-b4f2-7858242ba447",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.291516416,
+    "prompt_tokens": 179,
+    "prompt_time": 0.004301622,
+    "completion_tokens": 77,
+    "completion_time": 0.109758021,
+    "total_tokens": 256,
+    "total_time": 0.114059643,
+    "completion_tokens_details": {
+      "reasoning_tokens": 41
+    }
+  },
+  "seconds": 0.6
+}

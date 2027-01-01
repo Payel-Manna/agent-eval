@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have read all the user notes and successfully updated user 2's city to Chennai without making any other changes.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3ti6I/lf4mDSuTqfZC6j8iGhc30CzzTeWU5y2UB6JJ73sjMVRDGxzFjF12MMm7Lc0cCY37RW+04PzDNu2xLJQuIZWEvTSbGT7YBX47yyRrKwUFoISE6LGNcLyA6jBNilW/lo7fZrAfqC2mgw/TvvxWoKnRZ01hPdhndOA6/ehUcb8QyGqDSzRWV3o31xNZQK1sLJtbdVhpLGLPsM54="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 354,
+    "total_tokens": 378
+  },
+  "seconds": 2.241
+}

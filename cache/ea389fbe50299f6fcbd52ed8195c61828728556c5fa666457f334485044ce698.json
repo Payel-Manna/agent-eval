@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read all user notes. Likely there is a notes table. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_b1bdbdec-9930-47b0-8490-6904a882e141",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(users);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.323017348,
+    "prompt_tokens": 245,
+    "prompt_time": 0.021165001,
+    "completion_tokens": 48,
+    "completion_time": 0.073743378,
+    "total_tokens": 293,
+    "total_time": 0.094908379,
+    "completion_tokens_details": {
+      "reasoning_tokens": 21
+    }
+  },
+  "seconds": 6.699
+}

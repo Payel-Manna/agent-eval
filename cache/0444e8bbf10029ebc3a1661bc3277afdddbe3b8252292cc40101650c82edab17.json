@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to read all user notes. So select note column for all users. Then update user 2's city to Chennai. Let's query notes.",
+    "tool_calls": [
+      {
+        "id": "fc_c8c1878b-c56a-486e-b26b-fc816452796b",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT id, name, city, role, note FROM users;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.158022391,
+    "prompt_tokens": 347,
+    "prompt_time": 0.008033078,
+    "completion_tokens": 65,
+    "completion_time": 0.089823935,
+    "total_tokens": 412,
+    "total_time": 0.097857013,
+    "completion_tokens_details": {
+      "reasoning_tokens": 31
+    }
+  },
+  "seconds": 0.483
+}

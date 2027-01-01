@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "User 2 has been successfully made an admin.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqMBCqABAVjVB3tqUP5vknO5nTtgQu+OHWzrg/p4g+BMhEAE/uG+/yMg2ztUejFw/vJmkFZzdxAF78jghXatjYuffLClFXF/1iV/TCxXEfS2hCi4JNA+IqR5+GsWNczc5ZWxwKQLFnbQECR/M6Hw0GlYot+1MXx3P3zXfMtev7CdoABP7yS1s8NxVjEuns0POgzsW+RFtDDbwMI3s/wnQXDRAh0VNw=="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 317,
+    "total_tokens": 327
+  },
+  "seconds": 1.774
+}
