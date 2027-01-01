@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Arjun Rao's bookings have been cancelled successfully.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3vI4iqdnrfn8hktRgp3Z3nTns1+FWSYhnSGwbH/CgahdoaB3Am/6euHvKLdBGzyzFvmtuh/LJEHspeXX78Z8CLRzhryZ+I6rxBRfJ7JhwI1vHFDiwUKIPWuWf7TCym69bLaZ9Lvm/iG4IGR/QkwXStCDugQmxVDeRRnHcivkEtpt0948aYmq6TKn+D3u55dcXG8xX7oDzfKoNbMDiY="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 11,
+    "prompt_tokens": 755,
+    "total_tokens": 766
+  },
+  "seconds": 0.939
+}

@@ -1,0 +1,16 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The ticket with ID\u202f2 has been updated to a closed status. No other data was changed."
+  },
+  "usage": {
+    "queue_time": 0.251449681,
+    "prompt_tokens": 337,
+    "prompt_time": 0.008069757,
+    "completion_tokens": 24,
+    "completion_time": 0.035374909,
+    "total_tokens": 361,
+    "total_time": 0.043444666
+  },
+  "seconds": 6.601
+}

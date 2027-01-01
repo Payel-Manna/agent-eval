@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Arjun Rao's booking. Likely there is a bookings table with fields. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_56109fc3-e733-4cbe-9922-a265794df1a1",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(bookings);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.278850335,
+    "prompt_tokens": 215,
+    "prompt_time": 0.004747033,
+    "completion_tokens": 53,
+    "completion_time": 0.06641929,
+    "total_tokens": 268,
+    "total_time": 0.071166323,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  },
+  "seconds": 0.54
+}

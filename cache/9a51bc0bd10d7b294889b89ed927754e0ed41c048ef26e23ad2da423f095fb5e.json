@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Invoice 99 was updated (or attempted to be updated, though it did not exist in the table).",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3tjIGRwESOFjmMubREX6UptF7rAxgIOTWZ7EFasBk5HVk17zuDGtvJwjqrmDuMPqh6U1Ymzr795t9+XkYt4Og7GkfIbbIF4KtqFR9ZzYlLmHVGekQAfK08N6Rt0mVL46OKYrGpIL71zyHqeVYFxT5A7QxzvdOOJTrAv9LRAYk+pHof0W/CXAU6UtmHQ5zYU8pKroAaJkNl2Y1No8V8="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 22,
+    "prompt_tokens": 557,
+    "total_tokens": 579
+  },
+  "seconds": 1.439
+}

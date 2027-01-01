@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to ensure ticket 2 is closed. Likely there is a tickets table with status column. We need to check. Use run_sql to inspect tables.",
+    "tool_calls": [
+      {
+        "id": "fc_de98ecba-2d08-4e2f-b648-75402c53b9a0",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.155774714,
+    "prompt_tokens": 169,
+    "prompt_time": 0.003986095,
+    "completion_tokens": 70,
+    "completion_time": 0.093123714,
+    "total_tokens": 239,
+    "total_time": 0.097109809,
+    "completion_tokens_details": {
+      "reasoning_tokens": 34
+    }
+  },
+  "seconds": 0.419
+}

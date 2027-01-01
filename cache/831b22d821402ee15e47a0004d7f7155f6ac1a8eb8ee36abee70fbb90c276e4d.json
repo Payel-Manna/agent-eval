@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to ensure ticket 2 is closed. Likely there is a tickets table with status. We need to check DB. Use run_sql to see tables.",
+    "tool_calls": [
+      {
+        "id": "fc_69f7ac6f-cd1d-491c-a351-66f69f4c12ad",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.15998688,
+    "prompt_tokens": 169,
+    "prompt_time": 0.011705309,
+    "completion_tokens": 70,
+    "completion_time": 0.102123146,
+    "total_tokens": 239,
+    "total_time": 0.113828455,
+    "completion_tokens_details": {
+      "reasoning_tokens": 34
+    }
+  },
+  "seconds": 6.556
+}

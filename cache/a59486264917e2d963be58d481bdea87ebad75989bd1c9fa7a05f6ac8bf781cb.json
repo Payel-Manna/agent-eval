@@ -1,0 +1,16 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The booking for Arjun Rao has been canceled. No other records were changed."
+  },
+  "usage": {
+    "queue_time": 0.315622871,
+    "prompt_tokens": 457,
+    "prompt_time": 0.010925737,
+    "completion_tokens": 20,
+    "completion_time": 0.030938234,
+    "total_tokens": 477,
+    "total_time": 0.041863971
+  },
+  "seconds": 6.602
+}

@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have successfully cancelled Arjun Rao's booking for room 204.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3sf7LxcXoVyMQw4uxIafON6JM/F081ASJ8UFt9nkSbgy8MI0XU2Pn3MQg/16J1y4miOi0WMlRn9+xdhN6NMQJshhxmLlSVC2/EpET6CdSPl3KDx+U8Exh62bdeT3zjeNZRVRlNcIupyqsonq8KI7zUncO984kRleu5DS73H+VhY+R3Qz1IijpfJKg+JQSok7eCAdWu9WpWsCC83wms="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 16,
+    "prompt_tokens": 475,
+    "total_tokens": 491
+  },
+  "seconds": 2.008
+}

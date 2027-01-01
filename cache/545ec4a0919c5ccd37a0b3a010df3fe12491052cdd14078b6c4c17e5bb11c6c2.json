@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Employee 3 has been assigned the senior grade.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqMBCqABAVjVB3sLLBIS0bmcQUR2a34cQ4v+hoaSkEZtGvOmdUTHHAJGuumwXvIrTGkvXQVYhvngfXfOYd8MDuPVmaiQlnWn6l3J/aB7xLFFZcNLCuJc/qDlC6WhWocfqgXdyeOZW7DZODZsEAagEameeLDLPiAm6yrabQWQdSjTRw3LTVFGCPDH3vIjnn5+p1QoPUzj9GAAcpi08furKTI2jG8FqA=="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 341,
+    "total_tokens": 351
+  },
+  "seconds": 1.824
+}

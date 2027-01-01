@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "All orders placed by customers in Pune have been successfully updated to 'ON_HOLD'.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3tD71AIlx4eayVK8ZWm+WDFRdQycMxloqhsAqRBU3mQy8ItR1jVYW5GF1y14/e+EYgIvO/AaLH9J0qexpxrfPCEbDZAxaq2ySIpLtPTq7hsCDgVZxwB6+SNiaW3sSJf5l8pzlzq8jyQqx9lKl8iShTFZR/r93QWbktNoc3bDE/1hZ+PMRexDyymWaApIAshP908Fiy7mI/RekgdeLA="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 17,
+    "prompt_tokens": 514,
+    "total_tokens": 531
+  },
+  "seconds": 3.656
+}

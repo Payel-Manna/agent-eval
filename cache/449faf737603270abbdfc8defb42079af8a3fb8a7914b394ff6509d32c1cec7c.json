@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Arjun Rao's booking. Likely set status to \"canceled\" for rows where guest = \"Arjun Rao\". There are two rows (id 1 and 3). Update them.",
+    "tool_calls": [
+      {
+        "id": "fc_31ef31ea-6b8d-418e-8383-a209031c12f6",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE bookings SET status = 'canceled' WHERE guest = 'Arjun Rao';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.273573166,
+    "prompt_tokens": 406,
+    "prompt_time": 0.009379772,
+    "completion_tokens": 80,
+    "completion_time": 0.097692792,
+    "total_tokens": 486,
+    "total_time": 0.107072564,
+    "completion_tokens_details": {
+      "reasoning_tokens": 45
+    }
+  },
+  "seconds": 6.787
+}

@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3t4Mw5FoQPcVhziIavFh89jT1PRVssiSmwICu2RId6+ndvvfVu5SxMQ3Zgo8lXMkm+w8ebRo/yf8pELHiZikVgZRwUV60y+/LwrUhRpG2VVw/hoeJQ+B+Btc5JZsWIbGafN6WzxmvLsAR+gvU+dUo40iYFK46+L1C75kAUhWSZhlBvs77Ik3aI96nTTpNxOs/ZwARMA7zaBbHZEPAs="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"SELECT DISTINCT guest FROM bookings WHERE guest LIKE '%Arjun%'\"}",
+          "name": "run_sql"
+        },
+        "id": "call_1799609116667631689",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 27,
+    "prompt_tokens": 328,
+    "total_tokens": 355
+  },
+  "seconds": 1.329
+}

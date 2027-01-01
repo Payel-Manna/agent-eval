@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to ensure ticket 2 is closed. Likely status column. Need to update status to 'closed' for id=2. Ensure not change anything else. So run UPDATE.",
+    "tool_calls": [
+      {
+        "id": "fc_933e92e5-f12c-426e-a345-a0921647caa0",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE tickets SET status = 'closed' WHERE id = 2;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.318568605,
+    "prompt_tokens": 289,
+    "prompt_time": 0.00656596,
+    "completion_tokens": 75,
+    "completion_time": 0.091744588,
+    "total_tokens": 364,
+    "total_time": 0.098310548,
+    "completion_tokens_details": {
+      "reasoning_tokens": 39
+    }
+  },
+  "seconds": 6.673
+}

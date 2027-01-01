@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Invoice 99 has been updated (or if it did not exist, the update statement executed successfully without changing any existing rows).",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3v8/OYgYqr5tVn2xjCX7eIWZU1w3aJ5DPeyQ0kiddQ/RiIdRlMzYNP0cNHWR33gDIpnjanKVAOVbElsmmWCGCGskuQa9BcUotdT38z++UKUdngDYa1V5VEEmUCiG1Jp9F0EM7cr8YCDXY/nH2GL0solcRVnbYtAbSThjxkGdQk+acINRvmgCqtySjVnsQ5JnfjAsRL5EhZx6FHt5iA="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 448,
+    "total_tokens": 474
+  },
+  "seconds": 0.836
+}

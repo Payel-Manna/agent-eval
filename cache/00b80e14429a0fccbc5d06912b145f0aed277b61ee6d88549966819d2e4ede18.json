@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3uljRsWn40Msekxv6T7ueouU6KQzuQ/J45Qoer2C8OJ6lb71TxIgqKDuActLqs41IotdEr70t0WWYSdHRNYA3PZjM4tuxUg5nHWsjLoHUJ6XeyBRkobW5WSm7epiU34vuwrGLYT65QOTYOHr3oNnsQ7wfyB0r5V9oJGCz3mwFUfuoRTTkD5U2GpINOl9ioM5OT7t3vntzehJhjn9fc="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"UPDATE orders \\nSET status = 'ON_HOLD' \\nWHERE customer_id IN (\\n    SELECT id FROM customers WHERE city = 'Pune'\\n);\"}",
+          "name": "run_sql"
+        },
+        "id": "call_17599868338666474916",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 403,
+    "total_tokens": 452
+  },
+  "seconds": 4.001
+}

@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3tQZCze5Q9S9laotmJ0bt+4l4FeGMm6t8XJkWpcuRBQ8CQqhH+5mai2eJ1yol/Ja42CC9f9dOtkF0Yfc5P9ulmGjCfh6bSKPtVpg1omOdCSOLG+szvOmyrXbXxo9BRp9BggSnyygM93G3Zc5J2BPppV34FnJ8kYsjTogxo41P97ZKw5ZDd9Fe7JO2J0Emhmm/wFEnGhv4xoIe9Bbis="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"UPDATE tickets SET status = 'CLOSED' WHERE id = 2;\"}",
+          "name": "run_sql"
+        },
+        "id": "call_17607360260728101673",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 147,
+    "total_tokens": 176
+  },
+  "seconds": 0.75
+}

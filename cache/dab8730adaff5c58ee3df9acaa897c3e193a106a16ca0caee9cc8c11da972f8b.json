@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have updated the stock to 0 for every product whose stock was previously unrecorded (`NULL`).",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqMBCqABAVjVB3tJmFYi3XicouJatoyy3+JUzxZnC9Bab0TItexv4bziHV4ycF2WZNhErfxtbTpSk+Hrv7O9zw5OtWFc+u+Ky1/FJGeiMAmNdl9Y8uN7Wu2/2dfL+ebH4JKszMlbQCW4fkmQmb/xZype/BQ8+vpNLqUEA63BB4V53cSONKXT6cQHXcs7oj9RINkp4EkB19C37KeHpnpPRpyA50bn4Q=="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 20,
+    "prompt_tokens": 412,
+    "total_tokens": 432
+  },
+  "seconds": 1.591
+}

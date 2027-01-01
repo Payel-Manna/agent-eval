@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to ensure ticket 2 is closed. Let's inspect tickets table.",
+    "tool_calls": [
+      {
+        "id": "fc_afe0eed9-e91a-428a-b580-2eb6dd86df36",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(tickets);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.315434192,
+    "prompt_tokens": 215,
+    "prompt_time": 0.005015106,
+    "completion_tokens": 44,
+    "completion_time": 0.063611318,
+    "total_tokens": 259,
+    "total_time": 0.068626424,
+    "completion_tokens_details": {
+      "reasoning_tokens": 16
+    }
+  },
+  "seconds": 6.695
+}

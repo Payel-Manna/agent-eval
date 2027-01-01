@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3uBYdgBN1jx18/stbhmu1wYkeGz73f/iKHT/8tqnRleWYKZqD/SkKQ6qFaF83po3DhbKOZYeH7Welb9iEaIgNOHyP6h604DKYAVhY4s3EToWbhNkCsgpmQSCaB/QUCqPBfugVJ4jykaOWIgmVOF5UbteoCkDnCQ+DIIpc5ZxgX7xItIBwDemTbfovHwvE8OIzJBuaOL6pGGSLpS5a4="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"INSERT INTO invoices (id, status) VALUES (99, 'paid');\"}",
+          "name": "run_sql"
+        },
+        "id": "call_2667042474732229193",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 383,
+    "total_tokens": 414
+  },
+  "seconds": 42.465
+}

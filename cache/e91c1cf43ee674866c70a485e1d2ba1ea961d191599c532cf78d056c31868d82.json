@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to ensure ticket 2 is closed. Likely there is a tickets table with status column. We need to check DB. Use run_sql to SELECT.",
+    "tool_calls": [
+      {
+        "id": "fc_666afc7c-ac14-4613-ae02-d054d73cbc94",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM tickets WHERE id = 2;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.305984416,
+    "prompt_tokens": 169,
+    "prompt_time": 0.003561472,
+    "completion_tokens": 69,
+    "completion_time": 0.092462795,
+    "total_tokens": 238,
+    "total_time": 0.096024267,
+    "completion_tokens_details": {
+      "reasoning_tokens": 34
+    }
+  },
+  "seconds": 1.46
+}

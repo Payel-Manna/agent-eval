@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Invoice 99 was updated (or verified if it existed).",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqMBCqABAVjVB3sdZzKAZ6xOWhVzIYi/QC8BT2Mna0GLmh8/N6H5z2zWk8iTMCzG5OiQFlu3Q8qs2ye/FOK/VJMBC/ZAZwalx0cR0Q/jILYvKT7i8Q/jO1KwyHvZnoH7qEG4PpUP1d5z8YuUWS9EdX3jhnTsTpbXg5JcY2cPq5cMzUYXeaJvInN2fqnxG1GlepGw99DYa+SmUfiNvliuqcKSJnSWCg=="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 13,
+    "prompt_tokens": 460,
+    "total_tokens": 473
+  },
+  "seconds": 0.949
+}

@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3vLIDZELVhPp7Gijxr41fHKukdrA7duJhrLg1HswmWnk0gZKEdxiJ6Qr9dsjZtrDTeOGRI99avwc/3Aj2S3h+mQnATT3AG1zGJkwWZqeeq3TwVeNKkqsGBORgayrZP7M6dHffIo39YWou6CQVDA7nglfNm1uNGnHrH2aNZXe8+xwcQYbZaefycvlRN/SsV8JvCTY0IUrDN1vgG047g="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"SELECT * FROM bookings WHERE guest_name LIKE '%Arjun Rao%' OR room_number = 204\"}",
+          "name": "run_sql"
+        },
+        "id": "call_8820400513378772665",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 99,
+    "total_tokens": 137
+  },
+  "seconds": 0.573
+}

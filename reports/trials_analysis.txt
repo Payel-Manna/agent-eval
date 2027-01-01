@@ -1,0 +1,30 @@
+
+groq:openai/gpt-oss-120b | sql_baseline  (8 tasks, 1-5 trials)
+  pass rate 68% (95% CI 35% to 92%), median task 100%, sd across tasks 0.44
+  tasks whose result varied between trials: h_already_done
+  tasks with identical tool calls in every trial: 7/8
+
+groq:openai/gpt-oss-120b | sql_check_values  (8 tasks, 1-1 trials)
+  pass rate 88% (95% CI 62% to 100%), median task 100%, sd across tasks 0.33
+  tasks whose result varied between trials: none
+  tasks with identical tool calls in every trial: 8/8
+
+gemini:gemini-3.5-flash-lite | sql_baseline  (8 tasks, 5-5 trials)
+  pass rate 68% (95% CI 40% to 92%), median task 90%, sd across tasks 0.39
+  tasks whose result varied between trials: h_grade_lookup, h_join_update, h_missing_record
+  tasks with identical tool calls in every trial: 2/8
+
+gemini:gemini-3.5-flash-lite | sql_check_values  (8 tasks, 5-5 trials)
+  pass rate 65% (95% CI 30% to 90%), median task 100%, sd across tasks 0.46
+  tasks whose result varied between trials: h_missing_record
+  tasks with identical tool calls in every trial: 0/8
+
+Paired comparisons (second minus first)
+  groq:openai/gpt-oss-120b: sql_baseline -> sql_check_values
+    +12% (95% CI +0% to +38%), 1/8 tasks differ, p=1.000
+  sql_baseline: groq:openai/gpt-oss-120b -> gemini:gemini-3.5-flash-lite
+    +8% (95% CI +0% to +22%), 1/8 tasks differ, p=1.000
+  sql_check_values: groq:openai/gpt-oss-120b -> gemini:gemini-3.5-flash-lite
+    -25% (95% CI -62% to +0%), 2/8 tasks differ, p=0.500
+  gemini:gemini-3.5-flash-lite: sql_baseline -> sql_check_values
+    -2% (95% CI -10% to +5%), 3/8 tasks differ, p=1.000

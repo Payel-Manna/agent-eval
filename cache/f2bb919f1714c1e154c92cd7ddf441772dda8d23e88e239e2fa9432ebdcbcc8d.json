@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have successfully updated employee 3 to the senior grade without changing any other employee or data.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqMBCqABAVjVB3utRwqO/MKi3J6+lexT8xM5lFZGFc6qeeZFR8lXnCkcHQDBfqEahi5prQ4PDRAieT0r4jfvlfWBDo7+Pw4bNqZUizt9iBZBZyC4V2HFieljuzOYAy1QjqtK4JMMCmzf+H49v5Y6vQPpXth7GUCtVlznY7OWr22P8V8xpOVb0NJrUJAXpU7ZAAeptIOkoS39YRaksRvw7WlvpaghgQ=="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 464,
+    "total_tokens": 483
+  },
+  "seconds": 0.995
+}

@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "All bookings for Arjun Rao have been cancelled.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqMBCqABAVjVB3uNTgMR8jw+nbhAq+tNIrx5NuRAp9TT6amTA/vGnQOTnVvMp+6h7EPeAPosom4dkCjqM/90R+NrQ9J8U5C/2qgG2guYT9Mrah1blT2j6kjSr6XDRPO0qFEnXcdf5BYT9j7vs/+M2xmNJb8MeCrPGFf6sHYMhcdl8/LLMBNB+ddCr4oX3WrxhfaC6hFmiHyuMNjNBX9MiCF9EX8kFA=="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 9,
+    "prompt_tokens": 487,
+    "total_tokens": 496
+  },
+  "seconds": 0.815
+}

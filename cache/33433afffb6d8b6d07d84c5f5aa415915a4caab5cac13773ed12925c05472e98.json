@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3sDUbkO9u+jw0RmnABmbOaG4CybnQofOjhpg0c2p17LGLvwK262tK2XCDqvUv0uUl6aHzlJyNQl93Guretp5rBziNas3NmIOSyQkSfnO27UNNLBR/W22IsZT1xNFK00A4/2F6r/4BHqt0+Y15yaTtCUigKKp/mzSifMxSp3c0AernEBJf/LvJMDiw1iTQZ4PeNoBNIe/F1vp/jHQYc="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}",
+          "name": "run_sql"
+        },
+        "id": "call_12050680576109817235",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 100,
+    "total_tokens": 126
+  },
+  "seconds": 0.922
+}

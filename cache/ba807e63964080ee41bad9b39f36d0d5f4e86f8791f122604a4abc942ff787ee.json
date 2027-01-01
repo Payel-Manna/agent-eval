@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3uFyGHqlhnQ2EIGABRytO/Rnkpl4F+3+L6/1kLwvzzoCqYfTkcv9DKi42cHma1PSb1dZYGum4ngrLYiPwLmPEjrvcP7RNxvv1aK/DhT/hrhXVwoEk01AXx8VpZnUTTXcglts/o8Zz7+UEgDUjhNm9bO+JspDN9FsGhDIvPmo/mMEtZYe9AAtFqhZCfdh5PDd0BCDevnG3koDFmPuoY="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"SELECT DISTINCT grade FROM employees WHERE grade IS NOT NULL;\"}",
+          "name": "run_sql"
+        },
+        "id": "call_18018791294208277239",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 26,
+    "prompt_tokens": 365,
+    "total_tokens": 391
+  },
+  "seconds": 3.356
+}

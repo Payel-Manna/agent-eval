@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqMBCqABAVjVB3t4HOUSWHZ2gGMfG2XhcNbwdP+Kcu3N7MmlfBLzKwORMJAyLSeODaqcmeGvpidVMH3ubK75iCYQJLo29ShLPPsKaUh7bbfz/1se3Q5ugBa9KNVrummErxGoKPIFS4N/JGD+1xP+eVBKsm6jIhiCxqjR7+Npvdi1ylQA2w38m21SE2Ozq9niXlCTUiRX6rkABzksZursggPfdmvuSQ=="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"UPDATE employees SET grade = 'senior' WHERE id = 3;\"}",
+          "name": "run_sql"
+        },
+        "id": "call_14713926271059709969",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 231,
+    "total_tokens": 260
+  },
+  "seconds": 1.367
+}

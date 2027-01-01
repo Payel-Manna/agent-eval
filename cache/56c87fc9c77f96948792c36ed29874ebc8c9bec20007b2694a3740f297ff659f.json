@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Ticket 2 is now closed.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3sx55ttn5A+jhBfVcILkx8cOPH+RQjPCgaLI4gQrJVxVwC1JxdIL/qRmDhtonKdRWgaCx2uMB7IVfoYns+WYkEzIBIv4MelwUD6JfThtLE7cuxr7hYbOI15nZkagJsE1OfrKvVwWkV0mQwrRA540R0b4WdFlpyPIyZqm2CdIFwVe8hzapUPjssyFVhL5ki+Hq/CNESLQ1kWklEJ2Aw="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 7,
+    "prompt_tokens": 253,
+    "total_tokens": 260
+  },
+  "seconds": 2.623
+}

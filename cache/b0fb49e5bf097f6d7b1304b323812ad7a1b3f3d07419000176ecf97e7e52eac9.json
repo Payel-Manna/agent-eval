@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have successfully cancelled the bookings for Arjun Rao.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3ub8c1TZj+g3ateG41ST9SYEP6l2a21mpoxYdryEy+mpyloi6qPNdHS+nu6konFOwtMCJ/n8c+WdxHtlUrtQlmTIZ3PeTUnZfy+/rKcpWxxlYeLTqlWXTsByzZhB7DMAKmNoVwFp5RriVUbGnvm/WMGGc4+LiExwr9viS9Szh6fHAne88y2mC44m/GBrUbIGlFAreW6Bfp+UsgDDcI="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 685,
+    "total_tokens": 695
+  },
+  "seconds": 3.214
+}

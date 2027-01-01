@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Email notifications have been turned off for user 2.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3sZIPrrS41Zo1rVJEAxrlt11t9/70yqcg2k1vzvpneRpmcfgtPkP23drM87RwFZDsxxrxOhfasN92rlkOU+kbLuECo9AoC0Hrf+lPXjMW/82o9gelyV4CQtMMP3cjVnzjdiCAdpuOCtVhAw6qptUjnfzXxPDY04vXFcyb6sV6raQT+a1CRIfyofSUJvTuFq4J+yLogteHmFGAXfYvk="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 11,
+    "prompt_tokens": 371,
+    "total_tokens": 382
+  },
+  "seconds": 1.315
+}

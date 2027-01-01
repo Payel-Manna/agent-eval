@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "Ticket 2 has been successfully verified as closed.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3v4Oylem4CRuyzXykHMr876GCEq5cE/eEAbpO2jBOJRCtcd3+mespnd2G+xyebf6iIu/DbsWjwyV49+wN/OA0Y5ifauwY5JxgZOudX+Rut4dfkHBbRzFmmSklbvK4oy/CPvp+E8eqgFV5dEacpxA9Pl3k7EUMkRPnoTHSIMhdhw/UNaZxvBbEVJ7b+Sm4W7CRs9sCOYFlbza4QgLfE="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 10,
+    "prompt_tokens": 395,
+    "total_tokens": 405
+  },
+  "seconds": 1.033
+}

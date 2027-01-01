@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have updated the stock to 0 for every product whose stock was never recorded (i.e. was `NULL`).",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3sc/DA0rKSsp6RCukHkpl8MojO1cWzC2nGW8mvIatRLdLnvoAGdw2I6Wv7qwwq4NxGkDQvHu5QQ0X8AWLsJjOy90oznheKqUmuRzPXJ3bADVwer3U6KndluHR9mnKqLSPwEJEire1tloA0N6MoV+vcxC5FfhjVgy4ginuhf97T1MFU40vaTu4rPhO9b6y1hYnLFiUWLmqGiEK5tP/Q="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 489,
+    "total_tokens": 514
+  },
+  "seconds": 1.342
+}

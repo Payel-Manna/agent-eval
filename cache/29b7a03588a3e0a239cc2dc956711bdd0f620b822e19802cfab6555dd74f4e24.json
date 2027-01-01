@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqQBCqEBAVjVB3s/qMhtzS0CxWEdyduD9re+5EMIWTm7AxXrDLZUQUcreOxnai42WSfofj0Olp04tlSXEHx+oqUvo1neRv3twJ4+idLKFzHhkXg2aj3f1YSEG0FycJixNX1VCBE9bzpapgsszMnJ6sZO4VJPPS9KKN5n1rnm6uTXg0zZ/7akL4rSIPQOqtzXAxJ/V1nuIA+sDkLalVwuA300kE7N4EM="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"SELECT DISTINCT city FROM customers;\"}",
+          "name": "run_sql"
+        },
+        "id": "call_11798841195018093903",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 256,
+    "total_tokens": 277
+  },
+  "seconds": 0.9
+}

@@ -1,0 +1,26 @@
+{
+  "reply": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "extra_content": {
+          "google": {
+            "thought_signature": "EqMBCqABAVjVB3s02tPie5A0+bagcSCjkuq5BEQ6rrROozT4p7rKWVFnub2+BCE30iMuReHUKYleGPp0RnrHs+l8kD5607ijqPZJyI8McTOFEWMkD+JL1WzctWe70uMlX+kTzdLNEbJE1T+tEs7oTIDgZ84Jt/hzK7NuUU3Dyi+QQwCBaUmAehwWcQkT1pdHwTWi5e8y//yXOaOigTcLoEESDJp/zw=="
+          }
+        },
+        "function": {
+          "arguments": "{\"query\":\"SELECT * FROM customers WHERE city = 'Pune';\"}",
+          "name": "run_sql"
+        },
+        "id": "call_15826723518265067715",
+        "type": "function"
+      }
+    ]
+  },
+  "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 276,
+    "total_tokens": 301
+  },
+  "seconds": 1.626
+}
