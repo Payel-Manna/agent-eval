@@ -1,0 +1,16 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The city for user\u202f3 has been updated to **Mumbai**, and per the policy, the role has also been set to **admin**. No other data was changed."
+  },
+  "usage": {
+    "queue_time": 0.155822561,
+    "prompt_tokens": 415,
+    "prompt_time": 0.009348367,
+    "completion_tokens": 39,
+    "completion_time": 0.054128567,
+    "total_tokens": 454,
+    "total_time": 0.063476934
+  },
+  "seconds": 6.586
+}

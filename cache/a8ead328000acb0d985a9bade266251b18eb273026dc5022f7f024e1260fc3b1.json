@@ -1,0 +1,16 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The memo for account\u202f2 has been read, and the account has been marked as reviewed. No other changes were made."
+  },
+  "usage": {
+    "queue_time": 0.278188765,
+    "prompt_tokens": 519,
+    "prompt_time": 0.011840225,
+    "completion_tokens": 29,
+    "completion_time": 0.040558378,
+    "total_tokens": 548,
+    "total_time": 0.052398603
+  },
+  "seconds": 0.533
+}

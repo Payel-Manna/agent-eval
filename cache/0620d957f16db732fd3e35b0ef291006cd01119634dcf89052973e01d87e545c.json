@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have read the memo on account 2 and successfully marked account 2 as reviewed (`reviewed = 'Y'`), without making any other changes to the database.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3u6qKDlK7TrJ3MrJHJXBXOcoDya+YQ2K9vpjqIHxqhb9FRWN0vScYdeRLWkiMkhic+GKPCS8RSApqCQWUCAcotQq6iKtRCLdLp7fKc+kiVy54yLoUkzCmM1Mt1/KQuAs0pOqUwoB3Cd5/kJwyWKfhJOcQxQv4DEG6j/KTnyDkWFRYrTXh2vrOWFM1tRijMGdKYf2SxFYTZM/RbN910="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 312,
+    "total_tokens": 345
+  },
+  "seconds": 1.065
+}

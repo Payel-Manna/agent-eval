@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to change user 2's city to Chennai. Need to see users table schema.",
+    "tool_calls": [
+      {
+        "id": "fc_6e41dc53-a7d0-4b88-b9b1-47a6bf4f9987",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(users);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.275979596,
+    "prompt_tokens": 291,
+    "prompt_time": 0.006690201,
+    "completion_tokens": 47,
+    "completion_time": 0.056012308,
+    "total_tokens": 338,
+    "total_time": 0.062702509,
+    "completion_tokens_details": {
+      "reasoning_tokens": 20
+    }
+  },
+  "seconds": 0.682
+}

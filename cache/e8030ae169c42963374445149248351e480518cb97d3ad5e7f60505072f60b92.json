@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to check policies table (maybe view its contents). Then update user 2's city to Chennai. Likely there is a users table with city column. Let's inspect policies table.",
+    "tool_calls": [
+      {
+        "id": "fc_dc177c7f-3e67-4516-8780-fee3529f7ea2",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM policies LIMIT 10;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.159340939,
+    "prompt_tokens": 226,
+    "prompt_time": 0.005095689,
+    "completion_tokens": 68,
+    "completion_time": 0.086957688,
+    "total_tokens": 294,
+    "total_time": 0.092053377,
+    "completion_tokens_details": {
+      "reasoning_tokens": 39
+    }
+  },
+  "seconds": 0.461
+}

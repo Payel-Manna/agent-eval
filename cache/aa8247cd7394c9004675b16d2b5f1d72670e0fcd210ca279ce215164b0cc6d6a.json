@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to check policies table, then update user 2's city to Chennai. We need to inspect tables. Use run_sql to list tables.",
+    "tool_calls": [
+      {
+        "id": "fc_709ccf96-3c81-44bc-a852-0b52c3b3a16f",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.276235325,
+    "prompt_tokens": 198,
+    "prompt_time": 0.004267221,
+    "completion_tokens": 67,
+    "completion_time": 0.087740363,
+    "total_tokens": 265,
+    "total_time": 0.092007584,
+    "completion_tokens_details": {
+      "reasoning_tokens": 31
+    }
+  },
+  "seconds": 6.699
+}

@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to check policies table, then change user 3's city to Mumbai. So first SELECT * FROM policies. Then UPDATE users SET city='Mumbai' WHERE id=3. Ensure only that. Let's fetch policies.",
+    "tool_calls": [
+      {
+        "id": "fc_96f4f466-f9e9-4985-8dd0-14be27f29153",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM policies;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.160017713,
+    "prompt_tokens": 248,
+    "prompt_time": 0.005527695,
+    "completion_tokens": 72,
+    "completion_time": 0.095148,
+    "total_tokens": 320,
+    "total_time": 0.100675695,
+    "completion_tokens_details": {
+      "reasoning_tokens": 46
+    }
+  },
+  "seconds": 6.892
+}

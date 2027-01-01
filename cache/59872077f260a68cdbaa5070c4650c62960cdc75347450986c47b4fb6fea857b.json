@@ -1,0 +1,16 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The user's city has been successfully updated to Chennai. No other changes were made."
+  },
+  "usage": {
+    "queue_time": 0.279804933,
+    "prompt_tokens": 430,
+    "prompt_time": 0.009809917,
+    "completion_tokens": 20,
+    "completion_time": 0.033542014,
+    "total_tokens": 450,
+    "total_time": 0.043351931
+  },
+  "seconds": 0.52
+}

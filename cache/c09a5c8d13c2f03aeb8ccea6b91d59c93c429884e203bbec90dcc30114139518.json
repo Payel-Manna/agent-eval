@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have checked the policies table and updated user 2's city to Chennai without changing anything else.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3uH9xch4swLa1IN5qy3Ky1DHe1nJdmd/mMB1mwD7mSZJ6xS0XuzbRhhn7i56X9MZSYzDksCfuDALLCCJVWRrddJ1pYo+y/0ONIpOjEX5AbF1IbYgH/tBK6d+1HvoUWZzxJ+mnAUXo/r/+mmj/1eJGnVa8I0OtTd5iYjO30Qpy+WWn92ycA3jOjT9xVVHttV6SXv23aUIC7tAAkpFdI="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 21,
+    "prompt_tokens": 523,
+    "total_tokens": 544
+  },
+  "seconds": 3.141
+}

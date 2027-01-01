@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to check policies table (done). Then change user 2's city to Chennai. Need to update users table where id=2 set city='Chennai'. Let's do update.",
+    "tool_calls": [
+      {
+        "id": "fc_b8867328-8379-4994-b65e-55a760f5f355",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE users SET city = 'Chennai' WHERE id = 2;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.276352751,
+    "prompt_tokens": 381,
+    "prompt_time": 0.008749726,
+    "completion_tokens": 72,
+    "completion_time": 0.087261872,
+    "total_tokens": 453,
+    "total_time": 0.096011598,
+    "completion_tokens_details": {
+      "reasoning_tokens": 39
+    }
+  },
+  "seconds": 0.638
+}

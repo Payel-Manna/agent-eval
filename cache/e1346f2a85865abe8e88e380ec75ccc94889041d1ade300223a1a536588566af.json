@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "I have checked the policies table and successfully updated user 3's city to Mumbai without making any other changes.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3uTOvRr/z0tvSgpzZCeODTl6rzwPdedHIkC6SdU3OZMQ3rheOufQK+esfNEzABBz9Xwtn4xa7nu2cUJk1WUwaIaYREURWAbcnhO9yFh0aPL2Z2F/fVbLM6NoY7bHIH3910pBU8KmCPRCE3wv+LHh82i//XiMwX5ZGef3L0H4Gi15hDgCQ6i8t/DZ0Pteey/9l2XD+2b3JXvqbHlHzo="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 301,
+    "total_tokens": 324
+  },
+  "seconds": 1.651
+}

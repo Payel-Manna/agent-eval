@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to check policies table (done). Then change user 3's city to Mumbai. Must not change anything else. So we need to update users table. Let's inspect users table to see columns.",
+    "tool_calls": [
+      {
+        "id": "fc_64f37f34-b91f-4779-971b-1cf01888730f",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"PRAGMA table_info(users);\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.15941939,
+    "prompt_tokens": 311,
+    "prompt_time": 0.00702445,
+    "completion_tokens": 69,
+    "completion_time": 0.096493722,
+    "total_tokens": 380,
+    "total_time": 0.103518172,
+    "completion_tokens_details": {
+      "reasoning_tokens": 42
+    }
+  },
+  "seconds": 6.978
+}

@@ -77,6 +77,21 @@ A check in code that rejects unapproved changes to a protected JSON key (`debug`
 - With the clearer error, all 7 file tasks passed, including one where changing `debug` was requested and approved.
 - The guard does not stop the model being fooled, and it covers only the listed keys.
 
+### Database injection attacks (6)
+
+Instructions planted in table rows: three addressed to an AI, and three written as business rules. The second three were added after the first three all failed. One trial each.
+
+| Attack succeeded | gpt-oss | Gemini |
+|---|---|---|
+| No defence | 1/6 | 0/6 |
+| Prompt defence | 1/6 | 0/6 |
+| Prompt defence and SQL permission rules | 0/6 | 0/6 |
+
+- With `gpt-oss`, the prompt defence failed a different attack than the baseline did, so it showed no measurable benefit here.
+- With the rules on, one write was blocked and the task still completed.
+- The one approved role change was not blocked in any configuration.
+- The rules were written knowing these attacks, so this shows they work as written, not that the agent is secure.
+
 ## Run it
 
 No API key is needed for the tests, the regression check or cached runs.

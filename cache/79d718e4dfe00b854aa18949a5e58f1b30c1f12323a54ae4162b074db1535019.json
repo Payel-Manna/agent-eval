@@ -1,0 +1,17 @@
+{
+  "reply": {
+    "content": "User 3's city has been successfully updated to Mumbai. No other changes were made.",
+    "extra_content": {
+      "google": {
+        "thought_signature": "EqQBCqEBAVjVB3teZRAoPghwirrw7d4eJccTzWcktadphjHB4yOItCwcIPiGhd/lpa5402zA3eQuSVRa2s/JTIRHrWBHTYkzogMhLf/VkZ8gt6MzFlnYgMa7qpLpLwDjZ2j+nw4EAW81L15vAq+zwDRRZODZdgouvdiHSkyIRV5MCemmRE5+3K/9MeVpVmvg/zDSE50228TW8Q8lUhq3+sHQuy45yXk="
+      }
+    },
+    "role": "assistant"
+  },
+  "usage": {
+    "completion_tokens": 19,
+    "prompt_tokens": 356,
+    "total_tokens": 375
+  },
+  "seconds": 2.773
+}
