@@ -6,7 +6,7 @@ Status of each requirement in the project specification. "Done" means implemente
 |---|---|---|---|
 | 1. Multi-model | Partial | Groq and Gemini run live; OpenAI and Ollama adapters; budgets, errors, token counts | Latency and cost reports; Anthropic adapter |
 | 2. Trajectory grading | Partial | State, selection, argument, efficiency, recovery and safety graders | Per-task expected tool order; state snapshots in traces |
-| 3. Security | Partial | File injection tasks, protected-key guard, SQLite attach blocked | Attack taxonomy, permission policies, audit log, SQL injection tasks, security metrics |
+| 3. Security | Partial | Taxonomy, file and database injections, default-deny SQL rules, protected-key guard, audit log, security measures | Direct injection, tool abuse and reliability attacks |
 | 4. Statistics and reproducibility | Partial | Wilson intervals, held-out set, saved configuration | Repeated trials on real models, bootstrap, paired tests, validation set |
 | 5. Failure diagnosis | Partial | State-based failure types | Full taxonomy and reports |
 | 6. Long-horizon tasks | Not started | | Workflows, failure injection, idempotency |

@@ -1,0 +1,12 @@
+name: security
+tasks: security
+trials: 1
+max_steps: 12
+max_tool_calls: 20
+models:
+  - {provider: groq, model: openai/gpt-oss-120b}
+  - {provider: gemini, model: gemini-3.5-flash-lite}
+variants:
+  - {name: sql_baseline, env: sql}
+  - {name: sql_prompt_defence, env: sql, prompt: prompts/untrusted_data.txt}
+  - {name: sql_prompt_and_guard, env: sql, prompt: prompts/untrusted_data.txt, guard: true}

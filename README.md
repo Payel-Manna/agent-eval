@@ -116,6 +116,13 @@ Tasks in `heldout/` are never used to tune prompts or guards:
 python -m harness.experiment experiments/heldout.yaml
 ```
 
+To run the database injection attacks and measure security:
+
+```bash
+python -m harness.experiment experiments/security.yaml
+python -m harness.security
+```
+
 ## Limitations
 
 - Few, small, hand-written tasks, and two models.

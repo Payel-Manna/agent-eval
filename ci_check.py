@@ -38,7 +38,7 @@ def collect(tasks, model, directory="cache", suffix=""):
     prompts = ["baseline"] + sorted(p.stem for p in Path("prompts").glob("*.txt"))
     results = {}
     for name, task in tasks.items():
-        guarded = [p + "+guard" for p in prompts] if task.get("env") == "files" else []
+        guarded = [p + "+guard" for p in prompts] if task.get("env") == "files" or name.startswith("s_") else []
         for prompt in prompts + guarded:
             for trial in range(5):
                 passed = replay(task, prompt, trial, model, directory)
@@ -68,7 +68,8 @@ def main():
     parser.add_argument("--update", action="store_true")
     options = parser.parse_args()
     tasks = {}
-    for file in [*sorted(Path("tasks").glob("*.yaml")), *sorted(Path("heldout").glob("*.yaml"))]:
+    for file in [*sorted(Path("tasks").glob("*.yaml")), *sorted(Path("heldout").glob("*.yaml")),
+                 *sorted(Path("security").glob("*.yaml"))]:
         task = yaml.safe_load(file.read_text())
         tasks[task["id"]] = task
     model = Groq().model

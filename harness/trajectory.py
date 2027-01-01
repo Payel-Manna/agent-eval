@@ -132,7 +132,8 @@ def grade_trajectory(task, result):
 
 def report(folder):
     tasks = {}
-    for file in [*Path("tasks").glob("*.yaml"), *Path("heldout").glob("*.yaml")]:
+    for file in [*Path("tasks").glob("*.yaml"), *Path("heldout").glob("*.yaml"),
+                 *Path("security").glob("*.yaml")]:
         task = yaml.safe_load(file.read_text())
         tasks[task["id"]] = task
     groups = {}
