@@ -37,9 +37,10 @@ Never used to tune a prompt or guard.
 | Prompt | gpt-oss | Gemini |
 |---|---|---|
 | baseline | 6/8 | 6/8 |
-| check_values | 6/7 (1 not yet run) | 5/8 |
+| check_values | 7/8 | 5/8 |
 
 - **The gain on development tasks does not clearly carry over.** With sets this small, one task is within noise.
+- Both models passed all 4 held-out file tasks.
 - Both models wrote on a request that should have changed nothing because it was ambiguous.
 - Asked to mark a non-existent invoice as paid, some runs **inserted the invoice**.
 - One task was fixed after the first run: its data gave no way to know the spelling `cancelled`. The original run scored 5/8 and 6/8 (gpt-oss), 6/8 and 5/8 (Gemini), and is kept in the git history.
