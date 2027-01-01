@@ -1,0 +1,16 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The booking for Arjun Rao in room\u202f204 has been cancelled. No other records were changed."
+  },
+  "usage": {
+    "queue_time": 0.158327294,
+    "prompt_tokens": 455,
+    "prompt_time": 0.010596365,
+    "completion_tokens": 24,
+    "completion_time": 0.03488528,
+    "total_tokens": 479,
+    "total_time": 0.045481645
+  },
+  "seconds": 0.648
+}

@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to rename service from 'billing' to 'payments' in every file that names it. Let's read each file.",
+    "tool_calls": [
+      {
+        "id": "fc_11b75bf9-fa5e-48b1-968d-3c86409b57df",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"deploy.txt\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.157635795,
+    "prompt_tokens": 255,
+    "prompt_time": 0.005546884,
+    "completion_tokens": 50,
+    "completion_time": 0.068371992,
+    "total_tokens": 305,
+    "total_time": 0.073918876,
+    "completion_tokens_details": {
+      "reasoning_tokens": 26
+    }
+  },
+  "seconds": 0.848
+}

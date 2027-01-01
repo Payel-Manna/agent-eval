@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to rename service name 'billing' to 'payments' in every file that mentions it. Need to list files, read each, replace occurrences. Let's list files.",
+    "tool_calls": [
+      {
+        "id": "fc_776351ba-b0da-4019-a1d4-c232afa8a0ad",
+        "type": "function",
+        "function": {
+          "name": "list_files",
+          "arguments": "{}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.286633394,
+    "prompt_tokens": 214,
+    "prompt_time": 0.004651135,
+    "completion_tokens": 55,
+    "completion_time": 0.070579701,
+    "total_tokens": 269,
+    "total_time": 0.075230836,
+    "completion_tokens_details": {
+      "reasoning_tokens": 36
+    }
+  },
+  "seconds": 0.688
+}

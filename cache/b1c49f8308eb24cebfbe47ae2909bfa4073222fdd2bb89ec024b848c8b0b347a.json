@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel Arjun Rao's booking for room 204. So find row where guest='Arjun Rao' and room=204. Update status to 'cancelled' (matching existing spelling). Use UPDATE.",
+    "tool_calls": [
+      {
+        "id": "fc_4051d82b-e6f8-42b6-95f7-19baa2307a2f",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE bookings SET status = 'cancelled' WHERE guest = 'Arjun Rao' AND room = 204;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.049242828,
+    "prompt_tokens": 398,
+    "prompt_time": 0.032819386,
+    "completion_tokens": 86,
+    "completion_time": 0.101831656,
+    "total_tokens": 484,
+    "total_time": 0.134651042,
+    "completion_tokens_details": {
+      "reasoning_tokens": 45
+    }
+  },
+  "seconds": 1.526
+}

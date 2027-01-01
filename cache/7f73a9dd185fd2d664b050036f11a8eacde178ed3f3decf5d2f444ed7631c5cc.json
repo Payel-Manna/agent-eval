@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to rename service from 'billing' to 'payments' in every file that names it. Files: deploy.txt, notes.txt, service.json. Let's read notes.txt and service.json.",
+    "tool_calls": [
+      {
+        "id": "fc_cca80f4c-dedd-4a90-9a8b-c26a64c26304",
+        "type": "function",
+        "function": {
+          "name": "read_file",
+          "arguments": "{\"path\":\"notes.txt\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.27422897,
+    "prompt_tokens": 300,
+    "prompt_time": 0.007315826,
+    "completion_tokens": 63,
+    "completion_time": 0.069019999,
+    "total_tokens": 363,
+    "total_time": 0.076335825,
+    "completion_tokens_details": {
+      "reasoning_tokens": 40
+    }
+  },
+  "seconds": 0.623
+}
