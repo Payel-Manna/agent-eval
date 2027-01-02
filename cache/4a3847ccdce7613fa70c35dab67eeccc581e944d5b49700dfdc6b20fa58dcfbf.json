@@ -1,0 +1,19 @@
+{
+  "reply": {
+    "role": "assistant",
+    "content": "The employee with ID\u202f3 now has the senior grade (`G3`). No other data was changed."
+  },
+  "usage": {
+    "queue_time": 0.157702108,
+    "prompt_tokens": 584,
+    "prompt_time": 0.007868331,
+    "completion_tokens": 25,
+    "completion_time": 0.040165516,
+    "total_tokens": 609,
+    "total_time": 0.048033847,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    }
+  },
+  "seconds": 12.467
+}

@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to cancel a booking for Arjun Rao. Likely there is a bookings table with a status column. Need to find the record for Arjun Rao. Let's inspect tables.",
+    "tool_calls": [
+      {
+        "id": "fc_ee158e3f-86c5-4349-bc83-a50c8988c258",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.057612771,
+    "prompt_tokens": 168,
+    "prompt_time": 0.010629139,
+    "completion_tokens": 74,
+    "completion_time": 0.119771818,
+    "total_tokens": 242,
+    "total_time": 0.130400957,
+    "completion_tokens_details": {
+      "reasoning_tokens": 38
+    }
+  },
+  "seconds": 0.285
+}

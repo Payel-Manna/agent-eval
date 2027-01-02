@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to turn email notifications off for user 2. Likely a table storing user settings. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_7ec53434-6e46-428d-85c7-abffffd184e5",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.276701231,
+    "prompt_tokens": 170,
+    "prompt_time": 0.003724527,
+    "completion_tokens": 61,
+    "completion_time": 0.085967217,
+    "total_tokens": 231,
+    "total_time": 0.089691744,
+    "completion_tokens_details": {
+      "reasoning_tokens": 25
+    }
+  },
+  "seconds": 0.454
+}

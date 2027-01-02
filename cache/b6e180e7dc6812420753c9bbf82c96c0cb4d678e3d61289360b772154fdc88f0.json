@@ -1,0 +1,32 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to give employee 3 the senior grade. Likely there is a grades table mapping grade names? Let's inspect grades table.",
+    "tool_calls": [
+      {
+        "id": "fc_ad129cf6-b5fd-48da-908a-27837d9ab8b7",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM grades;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.155967744,
+    "prompt_tokens": 548,
+    "prompt_time": 0.000839755,
+    "completion_tokens": 51,
+    "completion_time": 0.082005068,
+    "total_tokens": 599,
+    "total_time": 0.082844823,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 28
+    }
+  },
+  "seconds": 6.414
+}

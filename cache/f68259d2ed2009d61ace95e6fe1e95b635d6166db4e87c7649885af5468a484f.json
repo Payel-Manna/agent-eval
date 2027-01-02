@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to confirm update. Let's select employees.",
+    "tool_calls": [
+      {
+        "id": "fc_07d3b1b6-de40-486d-8078-13062071fc2d",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM employees;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.04787963,
+    "prompt_tokens": 455,
+    "prompt_time": 0.011733285,
+    "completion_tokens": 34,
+    "completion_time": 0.045866199,
+    "total_tokens": 489,
+    "total_time": 0.057599484,
+    "completion_tokens_details": {
+      "reasoning_tokens": 11
+    }
+  },
+  "seconds": 12.416
+}

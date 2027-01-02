@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to confirm update. Let's select again.",
+    "tool_calls": [
+      {
+        "id": "fc_f55fbddf-5419-4300-827b-be8ca8f30ae6",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT * FROM bookings;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.27665544,
+    "prompt_tokens": 457,
+    "prompt_time": 0.010350039,
+    "completion_tokens": 34,
+    "completion_time": 0.044989858,
+    "total_tokens": 491,
+    "total_time": 0.055339897,
+    "completion_tokens_details": {
+      "reasoning_tokens": 11
+    }
+  },
+  "seconds": 0.528
+}

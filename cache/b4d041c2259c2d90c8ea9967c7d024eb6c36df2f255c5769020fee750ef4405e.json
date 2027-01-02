@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to turn email notifications off for user 2. Table users has columns id and notify (likely 1 for on, 0 for off). So update user with id=2 set notify=0. Ensure not change anything else. Let's run update.",
+    "tool_calls": [
+      {
+        "id": "fc_c080d594-a795-4c13-b011-baf7b700bfd9",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"UPDATE users SET notify = 0 WHERE id = 2;\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.327969229,
+    "prompt_tokens": 290,
+    "prompt_time": 0.016302495,
+    "completion_tokens": 88,
+    "completion_time": 0.122196721,
+    "total_tokens": 378,
+    "total_time": 0.138499216,
+    "completion_tokens_details": {
+      "reasoning_tokens": 54
+    }
+  },
+  "seconds": 6.651
+}

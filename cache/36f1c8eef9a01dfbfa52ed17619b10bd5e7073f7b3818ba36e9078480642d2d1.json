@@ -1,0 +1,29 @@
+{
+  "reply": {
+    "role": "assistant",
+    "reasoning": "We need to update orders placed by customers in Pune. Need to find tables. Let's inspect schema.",
+    "tool_calls": [
+      {
+        "id": "fc_2a05c72f-9564-41bc-ab25-84d90bb4cce6",
+        "type": "function",
+        "function": {
+          "name": "run_sql",
+          "arguments": "{\"query\":\"SELECT name FROM sqlite_master WHERE type='table';\"}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.159243116,
+    "prompt_tokens": 172,
+    "prompt_time": 0.003779262,
+    "completion_tokens": 57,
+    "completion_time": 0.090827393,
+    "total_tokens": 229,
+    "total_time": 0.094606655,
+    "completion_tokens_details": {
+      "reasoning_tokens": 21
+    }
+  },
+  "seconds": 6.447
+}
